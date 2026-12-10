@@ -1,8 +1,8 @@
 {
   "title": "HoldingsIntel Smart Money Open Data",
   "upload_type": "dataset",
-  "version": "13f-2026-Q2",
-  "description": "Holdings, insider trades and ownership filings disclosed to the SEC, as clean CSV files with a link to the source filing on every row. Published by HoldingsIntel (https://www.holdingsintel.com).",
+  "version": "13f-2026-Q3-r2",
+  "description": "Quarterly SEC EDGAR 13F holdings, active-manager flows, versioned CIK filer classifications, equity-only top-holding weights, and SEC-only Form 4 and initial Schedule 13D overlap counts across reconciled funds tracked by HoldingsIntel (https://www.holdingsintel.com). Supersedes prior October and November 2026 editions under concept DOI 10.5281/zenodo.23606240.",
   "creators": [
     {
       "name": "HoldingsIntel"
@@ -12,7 +12,10 @@
   "keywords": [
     "SEC",
     "13F",
+    "Form 4",
+    "Schedule 13D",
     "hedge funds",
-    "institutional ownership"
+    "institutional ownership",
+    "active managers"
   ]
 }

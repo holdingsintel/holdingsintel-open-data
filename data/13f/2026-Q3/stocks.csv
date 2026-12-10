@@ -1,0 +1,1001 @@
+quarter,period_end,grain,issuer_cik,cusip,included_cusips,ticker,issuer,all_funds_holding,all_funds_opened,all_funds_added,all_funds_trimmed,all_funds_exited,active_funds_holding,active_funds_opened,active_funds_added,active_funds_trimmed,active_funds_exited,flows_withheld,reported_value_usd,sec_insider_net_buyers,sec_initial_13d_count,sec_multi_source_overlap,holdingsintel_url
+2026-Q3,2026-09-30,issuer_level_merged,0001045810,67066G104,67066G104,NVDA,NVIDIA Corporation,492,11,249,228,8,204,7,99,92,0,,3509468195917,0,0,1,https://www.holdingsintel.com/stocks/NVDA
+2026-Q3,2026-09-30,issuer_level_merged,0000320193,037833100,037833100,AAPL,Apple Inc.,467,11,192,254,11,188,5,63,109,4,,2917225841796,0,0,0,https://www.holdingsintel.com/stocks/AAPL
+2026-Q3,2026-09-30,issuer_level_merged,0000789019,594918104,594918104,MSFT,Microsoft Corporation,507,12,254,231,14,224,10,99,104,4,,2582792125467,0,0,1,https://www.holdingsintel.com/stocks/MSFT
+2026-Q3,2026-09-30,issuer_level_merged,0001652044,02079K305,02079K107|02079K305,GOOGL,Alphabet Inc.,511,8,245,246,17,228,3,86,130,14,,2488494064730,0,0,0,https://www.holdingsintel.com/stocks/GOOGL
+2026-Q3,2026-09-30,issuer_level_merged,0001018724,023135106,023135106,AMZN,"Amazon.com, Inc.",513,13,282,207,11,228,10,109,97,8,,1621740197785,0,0,1,https://www.holdingsintel.com/stocks/AMZN
+2026-Q3,2026-09-30,issuer_level_merged,0001730168,11135F101,11135F101,AVGO,Broadcom Inc.,467,11,235,216,8,182,6,79,92,4,,1199175539910,0,0,0,https://www.holdingsintel.com/stocks/AVGO
+2026-Q3,2026-09-30,issuer_level_merged,0001326801,30303M102,30303M102,META,"Meta Platforms, Inc.",499,15,264,214,11,214,13,104,90,5,,1141541831020,0,0,1,https://www.holdingsintel.com/stocks/META
+2026-Q3,2026-09-30,issuer_level_merged,0000723125,595112103,595112103,MU,"Micron Technology, Inc.",457,14,268,172,11,165,7,90,65,6,,858431248737,0,0,1,https://www.holdingsintel.com/stocks/MU
+2026-Q3,2026-09-30,issuer_level_merged,0000059478,532457108,532457108,LLY,Eli Lilly and Company,446,5,245,184,10,172,1,81,80,6,,846382732160,0,0,0,https://www.holdingsintel.com/stocks/LLY
+2026-Q3,2026-09-30,issuer_level_merged,0000002488,007903107,007903107,AMD,"Advanced Micro Devices, Inc.",441,10,224,201,17,168,7,81,74,10,,664023966590,0,0,1,https://www.holdingsintel.com/stocks/AMD
+2026-Q3,2026-09-30,issuer_level_merged,0000019617,46625H100,46625H100,JPM,JPMorgan Chase & Co.,460,11,225,213,5,185,6,80,90,3,,571595665933,0,0,0,https://www.holdingsintel.com/stocks/JPM
+2026-Q3,2026-09-30,issuer_level_merged,0001318605,88160R101,88160R101,TSLA,"Tesla, Inc.",430,9,236,180,13,154,3,70,77,7,,566728117101,0,0,0,https://www.holdingsintel.com/stocks/TSLA
+2026-Q3,2026-09-30,issuer_level_merged,0001181412,84615Q103,84615Q103,SPCX,Space Exploration Technologies Corp.,398,64,268,60,16,153,32,83,34,9,,538854224044,0,0,1,https://www.holdingsintel.com/stocks/SPCX
+2026-Q3,2026-09-30,issuer_level_merged,0001403161,92826C839,92826C839,V,Visa Inc.,462,13,221,215,14,196,4,78,103,7,,485476868182,0,0,0,https://www.holdingsintel.com/stocks/V
+2026-Q3,2026-09-30,issuer_level_merged,0001067983,084670702,084670108|084670702,BRK/B,Berkshire Hathaway Inc.,438,12,210,202,7,177,8,65,91,4,,443950659726,1,0,1,https://www.holdingsintel.com/stocks/BRK-B
+2026-Q3,2026-09-30,issuer_level_merged,0000200406,478160104,478160104,JNJ,Johnson & Johnson,433,9,201,214,6,167,2,65,91,4,,430871747021,0,0,0,https://www.holdingsintel.com/stocks/JNJ
+2026-Q3,2026-09-30,issuer_level_merged,0000050863,458140100,458140100,INTC,Intel Corporation,446,17,293,128,6,169,11,109,43,3,,424597303396,1,0,2,https://www.holdingsintel.com/stocks/INTC
+2026-Q3,2026-09-30,issuer_level_merged,0002115436,30233Q108,30233Q108,XOM,ExxonMobil Holdings Corporation,390,29,188,164,25,149,16,66,60,9,,403371485778,0,0,1,https://www.holdingsintel.com/stocks/XOM
+2026-Q3,2026-09-30,issuer_level_merged,0001141391,57636Q104,57636Q104,MA,Mastercard Incorporated,456,16,206,223,6,185,8,70,96,4,,385170062721,0,0,0,https://www.holdingsintel.com/stocks/MA
+2026-Q3,2026-09-30,issuer_level_merged,0000707549,512807306,512807108|512807306,LRCX,Lam Research Corporation,428,10,222,192,15,158,5,75,72,9,,322197549968,0,0,0,https://www.holdingsintel.com/stocks/LRCX
+2026-Q3,2026-09-30,issuer_level_merged,0001551152,00287Y109,00287Y109,ABBV,AbbVie Inc.,416,10,203,196,10,154,3,66,76,4,,314237057614,0,0,0,https://www.holdingsintel.com/stocks/ABBV
+2026-Q3,2026-09-30,issuer_level_merged,0000858877,17275R102,17275R102,CSCO,"Cisco Systems, Inc.",424,13,201,206,9,155,7,71,74,7,,305093322947,0,0,0,https://www.holdingsintel.com/stocks/CSCO
+2026-Q3,2026-09-30,issuer_level_merged,0000006951,038222105,038222105,AMAT,"Applied Materials, Inc.",434,12,221,191,15,162,6,78,67,11,,302117154858,0,0,1,https://www.holdingsintel.com/stocks/AMAT
+2026-Q3,2026-09-30,issuer_level_merged,0001046179,874039100,874039100,TSM,Taiwan Semiconductor Manufacturing Company Ltd.,431,14,203,204,9,198,11,85,95,4,,297272582009,31,0,1,https://www.holdingsintel.com/stocks/TSM
+2026-Q3,2026-09-30,issuer_level_merged,0000104169,931142103,931142103,WMT,Walmart Inc.,418,12,196,203,19,151,6,58,81,10,,275018361772,0,0,0,https://www.holdingsintel.com/stocks/WMT
+2026-Q3,2026-09-30,issuer_level_merged,0000093410,166764100,166751107|166764100,CVX,Chevron Corporation,405,8,222,166,15,148,5,71,65,5,,272265613487,0,0,1,https://www.holdingsintel.com/stocks/CVX
+2026-Q3,2026-09-30,issuer_level_merged,0000731766,91324P102,91324P102,UNH,UnitedHealth Group Incorporated,448,11,238,191,9,169,5,80,77,6,,264604510427,0,0,1,https://www.holdingsintel.com/stocks/UNH
+2026-Q3,2026-09-30,cusip,,060505104,060505104,BAC,Bank of America Corporation,433,11,194,219,12,162,8,55,91,10,,263687558780,0,0,0,https://www.holdingsintel.com/stocks/BAC
+2026-Q3,2026-09-30,issuer_level_merged,0000909832,22160K105,22160K105,COST,Costco Wholesale Corporation,419,7,206,197,8,152,5,65,75,5,,259432511690,0,0,0,https://www.holdingsintel.com/stocks/COST
+2026-Q3,2026-09-30,issuer_level_merged,0000021344,191216100,191216100,KO,The Coca-Cola Company,414,7,220,174,10,155,1,71,71,4,,257929845599,0,0,0,https://www.holdingsintel.com/stocks/KO
+2026-Q3,2026-09-30,issuer_level_merged,0000310158,58933Y105,58933Y105,MRK,"Merck & Company, Inc.",424,13,198,206,9,156,5,57,89,4,,256592129720,0,0,0,https://www.holdingsintel.com/stocks/MRK
+2026-Q3,2026-09-30,issuer_level_merged,0001321655,69608A108,69608A108,PLTR,Palantir Technologies Inc.,402,19,229,146,16,134,13,76,39,5,,254449983660,0,0,1,https://www.holdingsintel.com/stocks/PLTR
+2026-Q3,2026-09-30,issuer_level_merged,0000018230,149123101,149123101,CAT,"Caterpillar, Inc.",411,21,205,177,12,144,10,59,67,8,,246807601619,0,0,0,https://www.holdingsintel.com/stocks/CAT
+2026-Q3,2026-09-30,issuer_level_merged,0001327567,697435105,697435105,PANW,"Palo Alto Networks, Inc.",401,20,184,192,11,137,9,51,73,7,,238254592921,0,0,0,https://www.holdingsintel.com/stocks/PANW
+2026-Q3,2026-09-30,cusip,,369604301,369604301,GE,GE Aerospace,414,12,203,189,13,149,7,56,74,9,,236888688118,0,0,0,https://www.holdingsintel.com/stocks/GE
+2026-Q3,2026-09-30,issuer_level_merged,0000895421,617446448,617446448,MS,Morgan Stanley,425,16,193,209,4,159,11,54,87,2,,235684488527,0,0,0,https://www.holdingsintel.com/stocks/MS
+2026-Q3,2026-09-30,issuer_level_merged,0001413329,718172109,718172109,PM,Philip Morris International Inc,372,9,202,147,9,138,6,57,64,4,,235636271171,0,0,0,https://www.holdingsintel.com/stocks/PM
+2026-Q3,2026-09-30,issuer_level_merged,0000080424,742718109,742718109,PG,The Procter & Gamble Company,411,10,193,202,10,151,5,63,78,5,,213022939786,0,0,0,https://www.holdingsintel.com/stocks/PG
+2026-Q3,2026-09-30,issuer_level_merged,0000097476,882508104,882508104,TXN,Texas Instruments Incorporated,420,10,226,175,16,158,8,73,70,11,,209836316684,0,0,0,https://www.holdingsintel.com/stocks/TXN
+2026-Q3,2026-09-30,issuer_level_merged,0000319201,482480100,482480100,KLAC,KLA Corporation,407,15,178,204,13,143,8,47,79,6,,209185021799,0,0,0,https://www.holdingsintel.com/stocks/KLAC
+2026-Q3,2026-09-30,issuer_level_merged,0001065280,64110L106,64110L106,NFLX,"Netflix, Inc.",447,14,195,229,4,168,8,65,88,1,,208773790524,0,0,0,https://www.holdingsintel.com/stocks/NFLX
+2026-Q3,2026-09-30,issuer_level_merged,0000097745,883556102,883556102,TMO,Thermo Fisher Scientific Inc,421,14,190,210,22,167,10,65,84,9,,208276939993,0,0,0,https://www.holdingsintel.com/stocks/TMO
+2026-Q3,2026-09-30,issuer_level_merged,0000354950,437076102,437076102,HD,"The Home Depot, Inc.",425,22,184,212,7,148,7,57,79,5,,191086255494,0,0,0,https://www.holdingsintel.com/stocks/HD
+2026-Q3,2026-09-30,issuer_level_merged,0001535527,22788C105,22788C105,CRWD,"CrowdStrike Holdings, Inc.",400,24,362,14,10,136,14,55,4,7,,187828240947,0,0,1,https://www.holdingsintel.com/stocks/CRWD
+2026-Q3,2026-09-30,issuer_level_merged,0000101829,75513E101,75513E101|75513E105|75513E109,RTX,RTX Corporation,389,19,201,158,11,138,6,63,60,9,,185334166454,0,0,0,https://www.holdingsintel.com/stocks/RTX
+2026-Q3,2026-09-30,issuer_level_merged,0001996810,36828A101,36828A101,GEV,GE Vernova Inc.,422,19,196,198,7,151,8,64,73,6,,177831118329,0,0,0,https://www.holdingsintel.com/stocks/GEV
+2026-Q3,2026-09-30,issuer_level_merged,0000820313,032095101,032095101,APH,Amphenol Corporation,418,22,378,18,11,158,13,71,6,8,,176368448101,0,0,1,https://www.holdingsintel.com/stocks/APH
+2026-Q3,2026-09-30,issuer_level_merged,0002023554,80004C200,80004C200,SNDK,Sandisk Corporation,391,31,223,134,22,128,15,72,40,12,,174448953848,0,0,1,https://www.holdingsintel.com/stocks/SNDK
+2026-Q3,2026-09-30,issuer_level_merged,0000886982,38141G104,38141G104,GS,"The Goldman Sachs Group, Inc.",411,9,203,193,8,139,8,52,73,5,,172162326878,0,0,0,https://www.holdingsintel.com/stocks/GS
+2026-Q3,2026-09-30,issuer_level_merged,0000318154,031162100,031162100,AMGN,Amgen Inc.,390,16,196,171,4,132,10,55,61,3,,171756521809,0,0,1,https://www.holdingsintel.com/stocks/AMGN
+2026-Q3,2026-09-30,issuer_level_merged,0001707925,G54950103,53223L109|G54950103,LIN,Linde plc,395,18,197,167,17,144,8,65,61,12,,171403623778,1,0,1,https://www.holdingsintel.com/stocks/LIN
+2026-Q3,2026-09-30,issuer_level_merged,0000072971,949746101,949746101,WFC,Wells Fargo & Company,417,11,221,177,11,152,6,74,65,6,,171031886059,0,0,1,https://www.holdingsintel.com/stocks/WFC
+2026-Q3,2026-09-30,issuer_level_merged,0001341439,68389X105,68389X105,ORCL,Oracle Corporation,433,15,211,198,13,154,12,64,70,9,,168875643626,1,0,1,https://www.holdingsintel.com/stocks/ORCL
+2026-Q3,2026-09-30,issuer_level_merged,0001596532,040413205,040413106|040413205,ANET,"Arista Networks, Inc.",401,18,197,175,12,139,9,58,60,9,,165271749231,0,0,0,https://www.holdingsintel.com/stocks/ANET
+2026-Q3,2026-09-30,issuer_level_merged,0001137789,G7997R103,G7997R103,STX,Seagate Technology Holdings PLC,384,17,217,140,12,132,11,70,44,5,,164273877809,0,0,1,https://www.holdingsintel.com/stocks/STX
+2026-Q3,2026-09-30,issuer_level_merged,0001835632,573874104,573874104,MRVL,"Marvell Technology, Inc.",388,13,215,151,13,126,6,61,52,8,,163391044495,0,0,1,https://www.holdingsintel.com/stocks/MRVL
+2026-Q3,2026-09-30,issuer_level_merged,0000004962,025816109,025816109,AXP,American Express Company,411,14,192,196,13,149,10,65,66,6,,158867110124,0,0,1,https://www.holdingsintel.com/stocks/AXP
+2026-Q3,2026-09-30,issuer_level_merged,0000006281,032654105,032654105,ADI,"Analog Devices, Inc.",398,15,202,173,18,140,9,63,61,12,,156551560066,0,0,0,https://www.holdingsintel.com/stocks/ADI
+2026-Q3,2026-09-30,issuer_level_merged,0000831001,172967424,172967101|172967424,C,"Citigroup, Inc.",412,7,206,194,7,146,6,65,73,3,,153506783651,0,0,0,https://www.holdingsintel.com/stocks/C
+2026-Q3,2026-09-30,issuer_level_merged,0000882095,375558103,375558103,GILD,"Gilead Sciences, Inc.",401,15,207,173,12,138,10,63,59,5,,151366350717,0,0,1,https://www.holdingsintel.com/stocks/GILD
+2026-Q3,2026-09-30,issuer_level_merged,0000766704,95040Q104,95040Q104,WELL,Welltower Inc.,367,11,211,135,8,123,4,60,50,2,,147731598450,1,0,2,https://www.holdingsintel.com/stocks/WELL
+2026-Q3,2026-09-30,issuer_level_merged,0000901832,G0593M107,G0593M107,AZN,AstraZeneca PLC,321,20,157,136,9,114,10,52,45,4,,147039994118,1,0,2,https://www.holdingsintel.com/stocks/AZN
+2026-Q3,2026-09-30,issuer_level_merged,0001108524,79466L302,79466L302,CRM,"Salesforce, Inc.",418,18,183,206,15,147,14,57,68,11,,140622105198,1,0,1,https://www.holdingsintel.com/stocks/CRM
+2026-Q3,2026-09-30,issuer_level_merged,0000106040,958102105,958102105,WDC,Western Digital Corporation,395,14,211,167,15,130,8,65,55,9,,139650968158,0,0,1,https://www.holdingsintel.com/stocks/WDC
+2026-Q3,2026-09-30,issuer_level_merged,0000804328,747525103,747525103,QCOM,QUALCOMM Incorporated,398,10,185,193,25,132,8,60,57,16,,136201050949,0,0,0,https://www.holdingsintel.com/stocks/QCOM
+2026-Q3,2026-09-30,issuer_level_merged,0000100885,907818108,907818108,UNP,Union Pacific Corporation,407,10,217,172,12,152,4,73,68,9,,129545631003,0,0,0,https://www.holdingsintel.com/stocks/UNP
+2026-Q3,2026-09-30,issuer_level_merged,0001551182,G29183103,G29183103,ETN,"Eaton Corporation, PLC",366,22,183,153,8,117,11,50,48,5,,128911796055,1,0,2,https://www.holdingsintel.com/stocks/ETN
+2026-Q3,2026-09-30,issuer_level_merged,0000316709,808513105,808513105,SCHW,The Charles Schwab Corporation,403,13,213,172,12,145,10,64,67,8,,126728217328,0,0,0,https://www.holdingsintel.com/stocks/SCHW
+2026-Q3,2026-09-30,issuer_level_merged,0001744489,254687106,254687106,DIS,The Walt Disney Company,418,16,190,208,7,152,13,62,73,4,,123891134612,0,0,0,https://www.holdingsintel.com/stocks/DIS
+2026-Q3,2026-09-30,issuer_level_merged,0000001800,002824100,002824100,ABT,Abbott Laboratories,410,20,200,179,9,147,11,64,62,5,,123684234088,0,0,1,https://www.holdingsintel.com/stocks/ABT
+2026-Q3,2026-09-30,issuer_level_merged,0000315189,244199105,244199105,DE,Deere & Company,391,17,178,181,8,137,9,47,67,4,,123616803902,0,0,0,https://www.holdingsintel.com/stocks/DE
+2026-Q3,2026-09-30,issuer_level_merged,0000753308,65339F101,65339F101,NEE,"NextEra Energy, Inc.",395,13,206,162,8,141,8,64,60,7,,121891140318,0,0,1,https://www.holdingsintel.com/stocks/NEE
+2026-Q3,2026-09-30,issuer_level_merged,0000109198,872540109,872540109,TJX,"The TJX Companies, Inc.",409,14,186,206,13,148,7,68,71,5,,120367189808,0,0,0,https://www.holdingsintel.com/stocks/TJX
+2026-Q3,2026-09-30,issuer_level_merged,0000875320,92532F100,92532F100,VRTX,Vertex Pharmaceuticals Incorporated,382,11,209,154,8,131,8,62,56,2,,118982156121,0,0,1,https://www.holdingsintel.com/stocks/VRTX
+2026-Q3,2026-09-30,issuer_level_merged,0000051143,459200101,459200101,IBM,International Business Machines Corporation,394,14,191,186,12,126,4,55,65,7,,118855372825,0,0,0,https://www.holdingsintel.com/stocks/IBM
+2026-Q3,2026-09-30,issuer_level_merged,0001163165,20825C104,20825C104,COP,ConocoPhillips,383,11,187,176,10,136,7,60,60,3,,118835843341,0,0,1,https://www.holdingsintel.com/stocks/COP
+2026-Q3,2026-09-30,issuer_level_merged,0000077476,713448108,713448108,PEP,"PepsiCo, Inc.",400,8,171,213,15,138,3,58,70,11,,118522789516,0,0,0,https://www.holdingsintel.com/stocks/PEP
+2026-Q3,2026-09-30,issuer_level_merged,0000732712,92343V104,92343V104,VZ,Verizon Communications Inc.,408,16,194,185,10,144,10,61,64,2,,117555053633,0,0,1,https://www.holdingsintel.com/stocks/VZ
+2026-Q3,2026-09-30,issuer_level_merged,0000937966,N07059210,N07059210,ASML,ASML Holding N.V.,343,15,166,155,15,127,9,50,64,12,,117420149637,0,0,0,https://www.holdingsintel.com/stocks/ASML
+2026-Q3,2026-09-30,issuer_level_merged,0000313616,235851102,235851102,DHR,Danaher Corporation,419,23,191,192,20,163,16,67,70,12,,117139976191,0,0,1,https://www.holdingsintel.com/stocks/DHR
+2026-Q3,2026-09-30,issuer_level_merged,0001594805,82509L107,82509L107,SHOP,Shopify Inc.,368,26,170,158,11,132,21,49,56,5,,116562439258,0,0,1,https://www.holdingsintel.com/stocks/SHOP
+2026-Q3,2026-09-30,issuer_level_merged,0002012383,09290D101,09290D101,BLK,"BlackRock, Inc.",391,13,205,164,10,139,10,69,53,4,,115972471984,0,0,1,https://www.holdingsintel.com/stocks/BLK
+2026-Q3,2026-09-30,issuer_level_merged,0001000275,780087102,780087102,RY,Royal Bank Of Canada,262,18,120,113,6,73,6,30,31,3,,111869203640,0,0,1,https://www.holdingsintel.com/stocks/RY
+2026-Q3,2026-09-30,issuer_level_merged,0001571996,24703L202,24703L202,DELL,Dell Technologies Inc.,390,15,199,168,10,127,6,53,61,7,,109537855063,0,0,0,https://www.holdingsintel.com/stocks/DELL
+2026-Q3,2026-09-30,issuer_level_merged,0001045609,74340W103,74340W103,PLD,"Prologis, Inc.",389,15,234,130,12,138,8,88,35,10,,109456158912,0,0,1,https://www.holdingsintel.com/stocks/PLD
+2026-Q3,2026-09-30,issuer_level_merged,0001035267,46120E602,46120E602,ISRG,"Intuitive Surgical, Inc.",410,11,191,202,16,147,7,57,79,8,,109322782909,0,0,0,https://www.holdingsintel.com/stocks/ISRG
+2026-Q3,2026-09-30,issuer_level_merged,0000063908,580135101,580135101,MCD,McDonald's Corporation,398,7,173,208,8,131,3,55,66,6,,107892293859,0,0,0,https://www.holdingsintel.com/stocks/MCD
+2026-Q3,2026-09-30,issuer_level_merged,0000012927,097023105,097023105,BA,The Boeing Company,366,14,177,168,15,108,7,45,51,10,,104243872538,0,0,0,https://www.holdingsintel.com/stocks/BA
+2026-Q3,2026-09-30,issuer_level_merged,0001075531,09857L108,09857L108,BKNG,Booking Holdings Inc.,412,18,188,202,11,147,9,64,70,8,,102891293557,0,0,0,https://www.holdingsintel.com/stocks/BKNG
+2026-Q3,2026-09-30,issuer_level_merged,0000896159,H1467J104,H1467J104,CB,Chubb Limited,377,21,169,179,11,135,12,52,65,5,,101783134380,0,0,0,https://www.holdingsintel.com/stocks/CB
+2026-Q3,2026-09-30,issuer_level_merged,0001543151,90353T100,90353T100,UBER,"Uber Technologies, Inc.",417,15,189,201,15,153,12,60,74,6,,100607715383,2,0,1,https://www.holdingsintel.com/stocks/UBER
+2026-Q3,2026-09-30,issuer_level_merged,0001373715,81762P102,81762P102,NOW,"ServiceNow, Inc.",415,22,206,179,16,147,13,71,56,10,,100037698438,0,0,1,https://www.holdingsintel.com/stocks/NOW
+2026-Q3,2026-09-30,issuer_level_merged,0000732717,00206R102,001957406|001957505|00206R102,T,AT&T Inc.,387,13,176,193,7,125,7,51,64,5,,99772461568,0,0,0,https://www.holdingsintel.com/stocks/T
+2026-Q3,2026-09-30,issuer_level_merged,0000078003,717081103,717081103,PFE,"Pfizer, Inc.",395,14,204,171,15,137,8,55,69,6,,98837290704,3,0,1,https://www.holdingsintel.com/stocks/PFE
+2026-Q3,2026-09-30,issuer_level_merged,0000076334,701094104,701094104,PH,Parker-Hannifin Corporation,395,12,195,177,13,142,9,57,70,11,,96977996056,0,0,0,https://www.holdingsintel.com/stocks/PH
+2026-Q3,2026-09-30,issuer_level_merged,0000080661,743315103,743315103,PGR,The Progressive Corporation,399,11,193,183,10,145,5,68,64,5,,95016594596,0,0,1,https://www.holdingsintel.com/stocks/PGR
+2026-Q3,2026-09-30,issuer_level_merged,0000014272,110122108,110122108,BMY,Bristol-Myers Squibb Company,399,17,196,177,8,140,9,61,62,4,,94395579522,0,0,1,https://www.holdingsintel.com/stocks/BMY
+2026-Q3,2026-09-30,issuer_level_merged,0000927628,14040H105,14040H105,COF,Capital One Financial Corporation,413,14,206,181,9,151,7,69,64,5,,92025101716,0,0,1,https://www.holdingsintel.com/stocks/COF
+2026-Q3,2026-09-30,issuer_level_merged,0001477333,18915M107,18915M107,NET,"Cloudflare, Inc.",360,20,198,139,12,125,12,58,52,6,,91514927683,0,0,1,https://www.holdingsintel.com/stocks/NET
+2026-Q3,2026-09-30,issuer_level_merged,0000064040,78409V104,78409V104,SPGI,S&P Global Inc.,410,14,168,212,14,157,7,61,75,8,,90016359384,0,0,0,https://www.holdingsintel.com/stocks/SPGI
+2026-Q3,2026-09-30,issuer_level_merged,0000064803,126650100,126650100,CVS,CVS Health Corporation,392,17,207,158,11,136,8,67,52,6,,89372830938,0,0,1,https://www.holdingsintel.com/stocks/CVS
+2026-Q3,2026-09-30,issuer_level_merged,0001613103,G5960L103,G5960L103,MDT,Medtronic plc.,378,19,211,141,10,132,9,69,47,4,,88929190316,0,0,1,https://www.holdingsintel.com/stocks/MDT
+2026-Q3,2026-09-30,issuer_level_merged,0001101239,29444U700,29444U700,EQIX,"Equinix, Inc.",364,10,191,147,12,128,6,62,51,8,,88099343077,0,0,1,https://www.holdingsintel.com/stocks/EQIX
+2026-Q3,2026-09-30,issuer_level_merged,0001640147,833445109,833445109,SNOW,Snowflake Inc.,386,30,191,158,11,146,21,65,56,5,,86751671285,0,0,1,https://www.holdingsintel.com/stocks/SNOW
+2026-Q3,2026-09-30,issuer_level_merged,0000947263,891160509,891160509|891160954,TD,The Toronto Dominion Bank,261,15,122,109,9,75,9,30,29,5,,86602498410,0,0,1,https://www.holdingsintel.com/stocks/TD
+2026-Q3,2026-09-30,issuer_level_merged,0000024741,219350105,219350105,GLW,Corning Incorporated,393,17,211,158,12,128,7,65,49,10,,85568905736,0,0,1,https://www.holdingsintel.com/stocks/GLW
+2026-Q3,2026-09-30,issuer_level_merged,0000829224,855244109,855244109,SBUX,Starbucks Corporation,380,19,191,160,14,128,11,60,52,7,,85134144400,0,0,1,https://www.holdingsintel.com/stocks/SBUX
+2026-Q3,2026-09-30,issuer_level_merged,0001164727,651639106,651639106,NEM,Newmont Corporation,388,16,194,173,7,124,10,61,51,4,,84798308488,0,0,1,https://www.holdingsintel.com/stocks/NEM
+2026-Q3,2026-09-30,issuer_level_merged,0001262039,34959E109,34959E109|34959E113,FTNT,"Fortinet, Inc.",378,25,204,143,8,124,13,59,46,5,,82003727521,0,0,1,https://www.holdingsintel.com/stocks/FTNT
+2026-Q3,2026-09-30,issuer_level_merged,0001467373,G1151C101,G1150G111|G1151C101,ACN,Accenture plc,369,19,159,186,23,122,10,40,69,14,,81424507546,0,0,0,https://www.holdingsintel.com/stocks/ACN
+2026-Q3,2026-09-30,issuer_level_merged,0001035002,91913Y100,91913Y100,VLO,Valero Energy Corporation,367,6,166,184,9,120,4,43,67,6,,81300709255,0,0,0,https://www.holdingsintel.com/stocks/VLO
+2026-Q3,2026-09-30,issuer_level_merged,0000879764,F92124100,F92124100,TTE,TotalEnergies SE,265,13,131,113,11,86,6,38,36,4,,81235687404,0,0,1,https://www.holdingsintel.com/stocks/TTE
+2026-Q3,2026-09-30,issuer_level_merged,0001466258,G8994E103,G8994E103,TT,Trane Technologies plc,358,9,182,159,13,121,5,52,58,6,,80547795470,0,0,0,https://www.holdingsintel.com/stocks/TT
+2026-Q3,2026-09-30,issuer_level_merged,0000936468,539830109,539830109,LMT,Lockheed Martin Corporation,368,11,198,145,7,126,6,63,48,3,,80185260458,0,0,1,https://www.holdingsintel.com/stocks/LMT
+2026-Q3,2026-09-30,issuer_level_merged,0000008670,053015103,053015103,ADP,"Automatic Data Processing, Inc.",383,19,163,192,7,130,12,49,63,5,,80162131466,0,0,0,https://www.holdingsintel.com/stocks/ADP
+2026-Q3,2026-09-30,issuer_level_merged,0000831259,35671D857,356714105|35671D857,FCX,"Freeport-McMoRan, Inc.",392,20,224,143,8,134,10,74,47,7,,78960359067,0,0,1,https://www.holdingsintel.com/stocks/FCX
+2026-Q3,2026-09-30,issuer_level_merged,0000927653,58155Q103,58155Q103,MCK,McKesson Corporation,383,7,185,183,9,130,3,60,61,4,,78242449945,0,0,0,https://www.holdingsintel.com/stocks/MCK
+2026-Q3,2026-09-30,issuer_level_merged,0001156375,12572Q105,12572Q105,CME,CME Group Inc.,402,11,180,198,8,147,5,60,72,5,,75918217681,1,0,1,https://www.holdingsintel.com/stocks/CME
+2026-Q3,2026-09-30,issuer_level_merged,0000833444,G51502105,G51502105,JCI,Johnson Controls International plc,355,13,155,178,10,118,9,41,62,5,,75637221445,0,0,0,https://www.holdingsintel.com/stocks/JCI
+2026-Q3,2026-09-30,issuer_level_merged,0001510295,56585A102,56585A102,MPC,Marathon Petroleum Corporation,357,27,175,153,7,113,17,46,48,3,,75460429922,0,0,1,https://www.holdingsintel.com/stocks/MPC
+2026-Q3,2026-09-30,issuer_level_merged,0001561550,23804L103,23804L103,DDOG,"Datadog, Inc.",378,25,188,161,10,126,14,58,51,4,,75319558754,0,0,1,https://www.holdingsintel.com/stocks/DDOG
+2026-Q3,2026-09-30,issuer_level_merged,0000004281,443201108,443201108,HWM,Howmet Aerospace Inc.,380,17,178,179,11,127,11,55,57,5,,75200008485,0,0,1,https://www.holdingsintel.com/stocks/HWM
+2026-Q3,2026-09-30,cusip,,064058100,064058100,BK,BANK OF NY MELLON CORP,392,15,184,186,11,145,10,58,71,4,,75149742921,0,0,0,https://www.holdingsintel.com/stocks/BK
+2026-Q3,2026-09-30,issuer_level_merged,0000310764,863667101,863667101,SYK,Stryker Corporation,391,18,186,180,12,130,9,54,63,7,,73530233197,0,0,0,https://www.holdingsintel.com/stocks/SYK
+2026-Q3,2026-09-30,issuer_level_merged,0001050915,74762E102,74762E102,PWR,"Quanta Services, Inc.",380,23,194,155,14,138,18,56,56,6,,72966725104,0,0,1,https://www.holdingsintel.com/stocks/PWR
+2026-Q3,2026-09-30,issuer_level_merged,0000060667,548661107,548661107,LOW,"Lowe's Companies, Inc.",384,12,175,189,14,128,5,63,56,10,,72905795210,0,0,1,https://www.holdingsintel.com/stocks/LOW
+2026-Q3,2026-09-30,issuer_level_merged,0000813672,127387108,127387108,CDNS,"Cadence Design Systems, Inc.",376,15,175,181,14,127,8,54,62,7,,72600946767,0,0,0,https://www.holdingsintel.com/stocks/CDNS
+2026-Q3,2026-09-30,issuer_level_merged,0001534701,718546104,718546104,PSX,Phillips 66,371,23,173,163,10,126,12,50,54,4,,71870092158,0,0,1,https://www.holdingsintel.com/stocks/PSX
+2026-Q3,2026-09-30,issuer_level_merged,0000040533,369550108,369550108,GD,General Dynamics Corporation,371,14,182,159,8,126,5,58,53,4,,71711439726,0,0,1,https://www.holdingsintel.com/stocks/GD
+2026-Q3,2026-09-30,issuer_level_merged,0001633978,55024U109,55024U109,LITE,Lumentum Holdings Inc.,389,22,248,115,19,134,13,84,34,9,,71327785433,0,0,1,https://www.holdingsintel.com/stocks/LITE
+2026-Q3,2026-09-30,issuer_level_merged,0000796343,00724F101,00724F101,ADBE,Adobe Inc.,408,20,156,222,9,138,10,47,72,7,,70885441993,0,0,0,https://www.holdingsintel.com/stocks/ADBE
+2026-Q3,2026-09-30,issuer_level_merged,0001571949,45866F104,45866F104,ICE,Intercontinental Exchange Inc.,379,13,169,186,23,135,8,57,64,11,,70492247330,0,0,0,https://www.holdingsintel.com/stocks/ICE
+2026-Q3,2026-09-30,issuer_level_merged,0001156039,036752103,036752103,ELV,"Elevance Health, Inc.",381,19,197,156,16,129,8,61,53,11,,68999453509,2,0,2,https://www.holdingsintel.com/stocks/ELV
+2026-Q3,2026-09-30,issuer_level_merged,0000883241,871607107,871607107,SNPS,"Synopsys, Inc.",395,18,165,203,12,146,13,60,67,5,,68951752789,0,0,1,https://www.holdingsintel.com/stocks/SNPS
+2026-Q3,2026-09-30,issuer_level_merged,0000062709,571748102,571748102,MRSH,Marsh,381,16,179,176,14,142,8,66,62,8,,68371287712,0,0,1,https://www.holdingsintel.com/stocks/MRSH
+2026-Q3,2026-09-30,issuer_level_merged,0000107263,969457100,969457100,WMB,"The Williams Companies, Inc.",372,9,198,159,13,131,4,59,64,3,,67399595498,0,0,0,https://www.holdingsintel.com/stocks/WMB
+2026-Q3,2026-09-30,issuer_level_merged,0001674101,92537N108,92537N108,VRT,"Vertiv Holdings, LLC",394,18,209,161,16,131,7,62,56,13,,67335685702,0,0,0,https://www.holdingsintel.com/stocks/VRT
+2026-Q3,2026-09-30,issuer_level_merged,0001645590,42824C109,42824C109,HPE,Hewlett Packard Enterprise Company,377,21,192,156,10,123,11,59,49,5,,67290415556,0,0,1,https://www.holdingsintel.com/stocks/HPE
+2026-Q3,2026-09-30,issuer_level_merged,0000713676,693475105,693475105,PNC,"The PNC Financial Services Group, Inc.",381,19,188,166,13,130,12,57,56,8,,66324699419,0,0,1,https://www.holdingsintel.com/stocks/PNC
+2026-Q3,2026-09-30,issuer_level_merged,0001283699,872590104,872590104,TMUS,"T-Mobile US, Inc.",370,10,188,167,13,118,6,64,47,6,,66261542055,0,0,1,https://www.holdingsintel.com/stocks/TMUS
+2026-Q3,2026-09-30,issuer_level_merged,0000036104,902973304,902973304,USB,U.S. Bancorp,372,11,201,148,14,122,7,52,56,5,,65393666352,0,0,0,https://www.holdingsintel.com/stocks/USB
+2026-Q3,2026-09-30,issuer_level_merged,0001937926,113004105,113004105|113004956,BAM,Brookfield Asset Management Inc,232,17,105,96,14,73,11,26,27,8,,65209205077,0,0,1,https://www.holdingsintel.com/stocks/BAM
+2026-Q3,2026-09-30,issuer_level_merged,0001868275,21037T109,210371100|21037T109,CEG,Constellation Energy Corporation,370,10,218,138,13,106,2,60,42,10,,65051759010,1,0,2,https://www.holdingsintel.com/stocks/CEG
+2026-Q3,2026-09-30,issuer_level_merged,0001059556,615369105,615369105,MCO,Moody's Corporation,377,13,175,175,14,136,4,53,67,11,,64760018792,0,0,0,https://www.holdingsintel.com/stocks/MCO
+2026-Q3,2026-09-30,issuer_level_merged,0000764180,02209S103,02209S103,MO,"Altria Group, Inc.",360,12,202,135,9,120,4,56,52,5,,64745582472,1,0,2,https://www.holdingsintel.com/stocks/MO
+2026-Q3,2026-09-30,issuer_level_merged,0001053507,03027X100,029912201|03027X100,AMT,American Tower Corporation,384,12,180,187,16,135,7,57,68,10,,64433445906,2,0,1,https://www.holdingsintel.com/stocks/AMT
+2026-Q3,2026-09-30,issuer_level_merged,0000092122,842587107,842587107,SO,The Southern Company,355,18,203,127,8,112,8,57,42,5,,63777475469,0,0,1,https://www.holdingsintel.com/stocks/SO
+2026-Q3,2026-09-30,cusip,,26875P101,26875P101,EOG,"EOG Resources, Inc.",365,14,166,179,7,127,7,53,60,6,,63678989684,0,0,0,https://www.holdingsintel.com/stocks/EOG
+2026-Q3,2026-09-30,issuer_level_merged,0001792789,25809K105,25809K105,DASH,"DoorDash, Inc.",355,27,188,130,8,118,12,53,46,2,,63010711476,0,0,1,https://www.holdingsintel.com/stocks/DASH
+2026-Q3,2026-09-30,issuer_level_merged,0000032604,291011104,291011104,EMR,Emerson Electric Company,374,14,192,157,4,122,6,47,60,2,,62957421028,0,0,0,https://www.holdingsintel.com/stocks/EMR
+2026-Q3,2026-09-30,issuer_level_merged,0000872589,75886F107,75886F107,REGN,"Regeneron Pharmaceuticals, Inc.",368,22,181,159,10,115,9,51,52,5,,62889543653,0,0,1,https://www.holdingsintel.com/stocks/REGN
+2026-Q3,2026-09-30,issuer_level_merged,0000745732,778296103,778296103,ROST,"Ross Stores, Inc.",368,14,170,179,16,127,9,59,57,6,,62859674732,0,0,1,https://www.holdingsintel.com/stocks/ROST
+2026-Q3,2026-09-30,issuer_level_merged,0000277948,126408103,126408103,CSX,CSX Corporation,379,15,210,144,12,130,9,66,47,8,,62634571571,0,0,1,https://www.holdingsintel.com/stocks/CSX
+2026-Q3,2026-09-30,issuer_level_merged,0001017413,136385101,136385101|136385952,CNQ,Canadian Natural Resources Limited,248,16,121,104,9,77,8,24,40,5,,62574447053,0,0,0,https://www.holdingsintel.com/stocks/CNQ
+2026-Q3,2026-09-30,issuer_level_merged,0001783879,770700102,770700102,HOOD,"Robinhood Markets, Inc.",363,17,209,130,15,112,8,69,30,8,,62528549461,0,0,1,https://www.holdingsintel.com/stocks/HOOD
+2026-Q3,2026-09-30,issuer_level_merged,0001639920,L8681T102,L8681T102,SPOT,Spotify Technology S.A.,360,15,174,161,17,127,6,51,62,8,,60830004632,0,0,0,https://www.holdingsintel.com/stocks/SPOT
+2026-Q3,2026-09-30,issuer_level_merged,0001166691,20030N101,20030N101,CMCSA,Comcast Corporation,393,18,179,185,13,138,9,68,55,7,,60672708680,0,0,1,https://www.holdingsintel.com/stocks/CMCSA
+2026-Q3,2026-09-30,issuer_level_merged,0001585689,43300A203,43300A203,HLT,Hilton Worldwide Holdings Inc.,374,18,148,200,10,133,8,59,61,7,,60560140985,0,0,0,https://www.holdingsintel.com/stocks/HLT
+2026-Q3,2026-09-30,issuer_level_merged,0000823768,94106L109,941063109|94106L109,WM,"Waste Management, Inc.",387,16,178,185,11,135,7,55,67,7,,58955163474,0,0,0,https://www.holdingsintel.com/stocks/WM
+2026-Q3,2026-09-30,issuer_level_merged,0001739940,125523100,125523100,CI,The Cigna Group,378,11,186,169,13,124,5,62,50,6,,58810712880,0,0,1,https://www.holdingsintel.com/stocks/CI
+2026-Q3,2026-09-30,issuer_level_merged,0000066740,88579Y101,88579Y101,MMM,3M Company,388,13,212,151,7,132,8,71,42,2,,58771499075,0,0,1,https://www.holdingsintel.com/stocks/MMM
+2026-Q3,2026-09-30,issuer_level_merged,0000068505,620076307,620076307,MSI,"Motorola Solutions, Inc.",362,15,157,180,6,126,8,52,60,4,,58518126285,0,0,0,https://www.holdingsintel.com/stocks/MSI
+2026-Q3,2026-09-30,issuer_level_merged,0001103982,609207105,609207105,MDLZ,"Mondelez International, Inc.",376,15,198,152,8,129,9,52,59,3,,58318204495,0,0,0,https://www.holdingsintel.com/stocks/MDLZ
+2026-Q3,2026-09-30,issuer_level_merged,0000086312,89417E109,89417E109,TRV,"The Travelers Companies, Inc.",359,19,152,177,12,119,11,47,53,8,,58091773469,0,0,0,https://www.holdingsintel.com/stocks/TRV
+2026-Q3,2026-09-30,issuer_level_merged,0000087347,806857108,806857108,SLB,SLB Limited,379,10,184,177,14,131,4,62,60,5,,58004151212,0,0,1,https://www.holdingsintel.com/stocks/SLB
+2026-Q3,2026-09-30,issuer_level_merged,0001099590,58733R102,58733R102,MELI,"MercadoLibre, Inc.",380,15,171,171,9,142,7,47,71,6,,57777860422,0,0,0,https://www.holdingsintel.com/stocks/MELI
+2026-Q3,2026-09-30,issuer_level_merged,0000089800,824348106,824348106,SHW,The Sherwin-Williams Company,384,16,175,181,11,135,9,50,66,6,,57685208648,0,0,0,https://www.holdingsintel.com/stocks/SHW
+2026-Q3,2026-09-30,issuer_level_merged,0000896878,461202103,461202103,INTU,Intuit Inc.,388,11,164,209,15,129,7,46,73,11,,57439844350,0,0,0,https://www.holdingsintel.com/stocks/INTU
+2026-Q3,2026-09-30,issuer_level_merged,0001280452,609839105,609839105,MPWR,"Monolithic Power Systems, Inc.",359,20,170,167,15,123,13,45,63,11,,57378182153,0,0,0,https://www.holdingsintel.com/stocks/MPWR
+2026-Q3,2026-09-30,issuer_level_merged,0001751008,03831W108,03831W108,APP,Applovin Corporation,372,25,148,192,19,119,11,40,62,11,,57165399702,0,0,0,https://www.holdingsintel.com/stocks/APP
+2026-Q3,2026-09-30,cusip,,934423104,934423104,WBD,WARNER BROS DISCOVERY INC,333,15,168,141,20,93,7,46,35,9,,56835712328,0,0,1,https://www.holdingsintel.com/stocks/WBD
+2026-Q3,2026-09-30,issuer_level_merged,0000026172,231021106,231021106,CMI,Cummins Inc.,371,13,193,160,17,128,8,63,52,11,,56817432535,0,0,1,https://www.holdingsintel.com/stocks/CMI
+2026-Q3,2026-09-30,issuer_level_merged,0000031462,278865100,278865100,ECL,Ecolab Inc.,378,5,184,175,8,135,4,56,64,4,,56799271388,1,0,1,https://www.holdingsintel.com/stocks/ECL
+2026-Q3,2026-09-30,issuer_level_merged,0001326160,26441C204,264399106|26441C204,DUK,Duke Energy Corporation,359,13,199,134,10,116,6,61,41,5,,56713435516,0,0,1,https://www.holdingsintel.com/stocks/DUK
+2026-Q3,2026-09-30,issuer_level_merged,0000027419,87612E106,00876E110|87612E106|87612E110,TGT,Target Corporation,382,,,,,129,,,,,debut,56624676505,0,0,0,https://www.holdingsintel.com/stocks/TGT
+2026-Q3,2026-09-30,issuer_level_merged,0000884887,V7780T103,V7780T103,RCL,Royal Caribbean Cruises Ltd.,337,15,155,163,14,108,10,45,49,7,,56024798294,0,0,0,https://www.holdingsintel.com/stocks/RCL
+2026-Q3,2026-09-30,issuer_level_merged,0001664703,093712107,093712107,BE,Bloom Energy Corporation,364,33,222,101,19,120,14,61,41,11,,55920191295,0,0,1,https://www.holdingsintel.com/stocks/BE
+2026-Q3,2026-09-30,issuer_level_merged,0001063761,828806109,828806109,SPG,"Simon Property Group, Inc.",345,16,167,150,8,109,4,52,44,4,,55690962426,11,0,2,https://www.holdingsintel.com/stocks/SPG
+2026-Q3,2026-09-30,issuer_level_merged,0001682852,60770K107,60770K107,MRNA,"Moderna, Inc.",305,34,159,110,7,79,17,39,21,6,,55113045196,0,0,1,https://www.holdingsintel.com/stocks/MRNA
+2026-Q3,2026-09-30,issuer_level_merged,0001559720,009066101,009066101,ABNB,"Airbnb, Inc.",369,20,194,146,14,122,10,55,52,9,,55057940626,0,0,1,https://www.holdingsintel.com/stocks/ABNB
+2026-Q3,2026-09-30,cusip,,025537101,025537101,AEP,"American Electric Power Company, Inc.",348,10,186,137,14,114,6,56,43,10,,54969249724,0,0,1,https://www.holdingsintel.com/stocks/AEP
+2026-Q3,2026-09-30,issuer_level_merged,0000097210,880770102,880770102,TER,"Teradyne, Inc.",370,13,180,168,12,124,7,61,51,8,,54416857622,0,0,1,https://www.holdingsintel.com/stocks/TER
+2026-Q3,2026-09-30,cusip,,67103H107,67103H107,ORLY,"O'Reilly Automotive, Inc.",378,10,160,205,7,139,5,58,74,5,,54268836491,0,0,0,https://www.holdingsintel.com/stocks/ORLY
+2026-Q3,2026-09-30,issuer_level_merged,0000885725,101137107,101137107,BSX,Boston Scientific Corporation,386,12,174,195,25,134,9,60,63,16,,54237724650,4,0,1,https://www.holdingsintel.com/stocks/BSX
+2026-Q3,2026-09-30,issuer_level_merged,0001297996,253868103,253868103,DLR,"Digital Realty Trust, Inc.",340,14,208,109,21,111,6,60,40,11,,53727928723,0,0,1,https://www.holdingsintel.com/stocks/DLR
+2026-Q3,2026-09-30,issuer_level_merged,0001393818,09260D107,09260D107,BX,Blackstone Inc.,373,17,199,142,19,115,7,53,44,14,,53450289178,1,0,2,https://www.holdingsintel.com/stocks/BX
+2026-Q3,2026-09-30,issuer_level_merged,0001413447,N6596X109,N6596X109,NXPI,NXP Semiconductors N.V.,342,14,208,113,13,105,8,62,33,6,,53377352397,0,0,1,https://www.holdingsintel.com/stocks/NXPI
+2026-Q3,2026-09-30,issuer_level_merged,0000002809,008474108,008474108|008474959,AEM,Agnico Eagle Mines Limited,284,14,137,122,22,77,5,30,37,10,,53105548285,0,0,0,https://www.holdingsintel.com/stocks/AEM
+2026-Q3,2026-09-30,issuer_level_merged,0001133421,666807102,666807102,NOC,Northrop Grumman Corporation,359,8,183,160,13,122,2,56,57,5,,53083380387,0,0,0,https://www.holdingsintel.com/stocks/NOC
+2026-Q3,2026-09-30,issuer_level_merged,0000002969,009158106,009158106,APD,"Air Products and Chemicals, Inc.",367,16,182,161,9,123,6,58,56,8,,53042976187,0,0,0,https://www.holdingsintel.com/stocks/APD
+2026-Q3,2026-09-30,issuer_level_merged,0000021665,194162103,194162103,CL,Colgate-Palmolive Company,379,6,180,183,14,129,1,61,59,9,,52447961105,0,0,0,https://www.holdingsintel.com/stocks/CL
+2026-Q3,2026-09-30,issuer_level_merged,0001385157,G87052109,G87052109|H84989104,TEL,TE Connectivity plc,353,13,153,174,10,121,6,38,67,6,,52282864824,0,0,0,https://www.holdingsintel.com/stocks/TEL
+2026-Q3,2026-09-30,issuer_level_merged,0001610520,H42097107,H42097107|H8928X127,UBS,UBS Group AG Registered,238,14,142,76,11,66,4,33,26,3,,52234725626,0,0,1,https://www.holdingsintel.com/stocks/UBS
+2026-Q3,2026-09-30,issuer_level_merged,0001604821,632307104,632307104,NTRA,"Natera, Inc.",321,22,158,135,15,110,11,43,53,8,,51886845149,0,0,0,https://www.holdingsintel.com/stocks/NTRA
+2026-Q3,2026-09-30,cusip,,37045V100,37045V100,GM,General Motors Company,374,12,176,176,5,116,6,54,50,5,,51541393909,0,0,1,https://www.holdingsintel.com/stocks/GM
+2026-Q3,2026-09-30,issuer_level_merged,0001048286,571903202,571900109|571903103|571903202,MAR,Marriott International,368,14,154,188,12,119,9,41,60,4,,51208433966,0,0,0,https://www.holdingsintel.com/stocks/MAR
+2026-Q3,2026-09-30,issuer_level_merged,0000865752,61174X109,61174X109,MNST,Monster Beverage Corporation,368,14,327,26,6,120,7,49,9,2,,51188969002,0,0,1,https://www.holdingsintel.com/stocks/MNST
+2026-Q3,2026-09-30,issuer_level_merged,0000049826,452308109,452308109|740459102,ITW,Illinois Tool Works Inc.,362,15,188,145,6,116,7,51,48,2,,51174321786,0,0,1,https://www.holdingsintel.com/stocks/ITW
+2026-Q3,2026-09-30,issuer_level_merged,0000927971,063671101,063671101|063671952,BMO,Bank Of Montreal,225,21,113,80,9,56,7,26,19,4,,50738625822,0,0,1,https://www.holdingsintel.com/stocks/BMO
+2026-Q3,2026-09-30,issuer_level_merged,0001067701,911363109,911363109,URI,"United Rentals, Inc.",371,14,192,155,8,124,8,58,51,6,,50594483193,0,0,1,https://www.holdingsintel.com/stocks/URI
+2026-Q3,2026-09-30,issuer_level_merged,0001260221,893641100,893641100,TDG,Transdigm Group Incorporated,341,16,166,146,11,111,8,49,43,7,,50386110235,0,0,1,https://www.holdingsintel.com/stocks/TDG
+2026-Q3,2026-09-30,issuer_level_merged,0001601046,49338L103,49338L103,KEYS,Keysight Technologies Inc.,374,20,198,152,8,128,13,64,50,6,,49836817742,0,0,1,https://www.holdingsintel.com/stocks/KEYS
+2026-Q3,2026-09-30,issuer_level_merged,0000311337,867224107,867224107|867224958,SU,Suncor Energy Inc.,256,20,119,109,10,77,9,29,33,6,,49757445763,0,0,0,https://www.holdingsintel.com/stocks/SU
+2026-Q3,2026-09-30,issuer_level_merged,0001389170,87612G101,87612G101,TRGP,"Targa Resources, Inc.",340,15,177,139,10,115,9,53,47,3,,49519801060,0,0,1,https://www.holdingsintel.com/stocks/TRGP
+2026-Q3,2026-09-30,issuer_level_merged,0000315293,G0403H108,G0403H108,AON,Aon plc,338,14,129,184,15,114,7,34,64,9,,49437882192,1,0,1,https://www.holdingsintel.com/stocks/AON
+2026-Q3,2026-09-30,issuer_level_merged,0000773840,438516205,438516106|438516205,HON,Honeywell International Inc.,374,38,161,169,21,123,17,48,53,15,,49389835697,0,0,0,https://www.holdingsintel.com/stocks/HON
+2026-Q3,2026-09-30,issuer_level_merged,0000354190,363576109,363576109,AJG,Arthur J. Gallagher & Co.,352,12,174,157,10,124,9,50,57,3,,49169948907,0,0,0,https://www.holdingsintel.com/stocks/AJG
+2026-Q3,2026-09-30,issuer_level_merged,0001035983,199908104,199908104,FIX,"Comfort Systems USA, Inc.",368,14,186,164,13,124,7,62,51,9,,49087391802,0,0,1,https://www.holdingsintel.com/stocks/FIX
+2026-Q3,2026-09-30,issuer_level_merged,0001001085,11271J107,11271J107,BN,Brookfield Corporation,267,13,124,112,19,88,8,28,42,11,,48950007591,0,0,0,https://www.holdingsintel.com/stocks/BN
+2026-Q3,2026-09-30,issuer_level_merged,0001701605,05722G100,05722G100,BKR,Baker Hughes Company,353,15,190,143,9,119,7,62,46,9,,48708757947,0,0,1,https://www.holdingsintel.com/stocks/BKR
+2026-Q3,2026-09-30,issuer_level_merged,0001048911,31428X106,31428X106,FDX,FedEx Corporation,379,8,188,175,14,120,2,60,52,13,,48079118039,0,0,0,https://www.holdingsintel.com/stocks/FDX
+2026-Q3,2026-09-30,issuer_level_merged,0001404912,48251W104,48248M102|48251W104|48251W500,KKR,KKR & Co. Inc.,374,19,185,156,14,123,11,54,48,8,,47732503110,0,0,1,https://www.holdingsintel.com/stocks/KKR
+2026-Q3,2026-09-30,issuer_level_merged,0001140859,03073E105,03073E105|03073E108,COR,"Cencora, Inc.",353,21,159,166,12,114,9,51,49,8,,47589148706,0,0,1,https://www.holdingsintel.com/stocks/COR
+2026-Q3,2026-09-30,issuer_level_merged,0000723254,172908105,172908105,CTAS,Cintas Corporation,360,11,185,154,13,120,4,57,50,8,,47584000600,0,0,1,https://www.holdingsintel.com/stocks/CTAS
+2026-Q3,2026-09-30,issuer_level_merged,0000895728,29250N105,29250N105|29250N956,ENB,Enbridge Inc,280,12,161,92,11,84,7,42,27,3,,46703659929,0,0,1,https://www.holdingsintel.com/stocks/ENB
+2026-Q3,2026-09-30,issuer_level_merged,0000860730,40412C101,40412C101,HCA,"HCA Healthcare, Inc.",357,17,135,199,13,122,10,43,64,9,,46272347715,0,0,0,https://www.holdingsintel.com/stocks/HCA
+2026-Q3,2026-09-30,issuer_level_merged,0000016875,13646K108,13646K108|13646K959,CP,Canadian Pacific Kansas City Limited,283,21,143,102,12,99,11,33,43,6,,45674801273,0,0,0,https://www.holdingsintel.com/stocks/CP
+2026-Q3,2026-09-30,issuer_level_merged,0000009631,064149107,064149107|064149958,BNS,Bank Nova Scotia Halifax Pfd 3,203,15,102,77,13,54,4,22,26,6,,45511180208,0,0,0,https://www.holdingsintel.com/stocks/BNS
+2026-Q3,2026-09-30,issuer_level_merged,0000702165,655844108,655844108,NSC,Norfolk Southern Corporation,364,13,194,147,5,128,6,63,54,3,,45437823247,0,0,1,https://www.holdingsintel.com/stocks/NSC
+2026-Q3,2026-09-30,issuer_level_merged,0000003570,16411R208,16411R208,LNG,"Cheniere Energy, Inc.",355,13,176,157,6,127,9,53,57,3,,45385724679,0,0,1,https://www.holdingsintel.com/stocks/LNG
+2026-Q3,2026-09-30,issuer_level_merged,0001032208,816851109,816851109,SRE,Sempra,345,14,185,132,17,110,7,60,38,10,,44917339390,0,0,1,https://www.holdingsintel.com/stocks/SRE
+2026-Q3,2026-09-30,issuer_level_merged,0000797468,674599105,674599105,OXY,Occidental Petroleum Corporation,332,15,189,116,10,101,9,50,34,1,,44755687851,0,0,1,https://www.holdingsintel.com/stocks/OXY
+2026-Q3,2026-09-30,issuer_level_merged,0001037868,031100100,031100100,AME,"AMETEK, Inc.",367,13,192,151,16,129,6,58,58,12,,44744673827,1,0,1,https://www.holdingsintel.com/stocks/AME
+2026-Q3,2026-09-30,issuer_level_merged,0001090727,911312106,911312106,UPS,"United Parcel Service, Inc.",360,9,185,155,11,109,5,45,52,5,,44603488351,0,0,0,https://www.holdingsintel.com/stocks/UPS
+2026-Q3,2026-09-30,issuer_level_merged,0000815556,311900104,311900104,FAST,Fastenal Company,357,17,186,147,9,120,11,55,48,5,,44375495988,0,0,1,https://www.holdingsintel.com/stocks/FAST
+2026-Q3,2026-09-30,issuer_level_merged,0000740260,92276F100,92276F100,VTR,"Ventas, Inc.",329,14,192,114,6,105,6,49,44,4,,44355027205,0,0,1,https://www.holdingsintel.com/stocks/VTR
+2026-Q3,2026-09-30,issuer_level_merged,0000016868,136375102,136375102|136375961,CNI,Canadian National Railway Company,271,18,124,108,12,84,11,29,36,5,,44278027454,0,0,0,https://www.holdingsintel.com/stocks/CNI
+2026-Q3,2026-09-30,issuer_level_merged,0000820318,19247G107,192479103|19247G107,COHR,Coherent Corp.,369,19,181,166,20,122,7,65,47,12,,44110902656,0,0,1,https://www.holdingsintel.com/stocks/COHR
+2026-Q3,2026-09-30,issuer_level_merged,0000027904,247361702,247361702,DAL,"Delta Air Lines, Inc.",352,18,163,161,12,108,8,46,49,5,,43149515650,0,0,0,https://www.holdingsintel.com/stocks/DAL
+2026-Q3,2026-09-30,issuer_level_merged,0000010795,075887109,075887109,BDX,"Becton, Dickinson and Company",365,25,145,190,12,130,15,48,64,5,,43050925429,0,0,0,https://www.holdingsintel.com/stocks/BDX
+2026-Q3,2026-09-30,issuer_level_merged,0001755672,22052L104,22052L104,CTVA,"Corteva, Inc.",356,16,150,178,13,125,10,49,58,8,,42810332099,0,0,0,https://www.holdingsintel.com/stocks/CTVA
+2026-Q3,2026-09-30,issuer_level_merged,0000936395,171779309,171779309,CIEN,Ciena Corporation,367,14,201,147,15,121,5,71,41,11,,42710633861,0,0,1,https://www.holdingsintel.com/stocks/CIEN
+2026-Q3,2026-09-30,issuer_level_merged,0000849395,G25508105,12626K203|G25508105,CRH,CRH PLC,339,18,171,142,14,114,8,62,42,11,,42142499900,0,0,1,https://www.holdingsintel.com/stocks/CRH
+2026-Q3,2026-09-30,issuer_level_merged,0001045520,136069101,136069101|136069952,CM,Canadian Imperial Bank of Commerce,219,16,105,87,12,56,8,24,20,5,,42027128988,0,0,1,https://www.holdingsintel.com/stocks/CM
+2026-Q3,2026-09-30,issuer_level_merged,0001090012,25179M103,25179M103,DVN,Devon Energy Corporation,350,20,139,184,17,113,12,44,51,8,,42021354359,1,0,1,https://www.holdingsintel.com/stocks/DVN
+2026-Q3,2026-09-30,issuer_level_merged,0001393311,74460D109,74460D109,PSA,Public Storage,322,22,209,84,12,100,12,62,21,8,,41820525473,0,0,1,https://www.holdingsintel.com/stocks/PSA
+2026-Q3,2026-09-30,issuer_level_merged,0001099219,59156R108,59156R108|59156R116|59156R504,MET,"MetLife, Inc.",356,13,181,152,8,116,8,54,50,4,,41705052272,0,0,1,https://www.holdingsintel.com/stocks/MET
+2026-Q3,2026-09-30,issuer_level_merged,0001736297,04626A103,04626A103,ALAB,"Astera Labs, Inc.",335,25,189,115,15,106,9,58,34,8,,41503957206,0,0,1,https://www.holdingsintel.com/stocks/ALAB
+2026-Q3,2026-09-30,issuer_level_merged,0000899051,020002101,020002101|020002812,ALL,The Allstate Corporation,364,20,171,160,11,118,13,55,41,9,,41393653003,0,0,1,https://www.holdingsintel.com/stocks/ALL
+2026-Q3,2026-09-30,issuer_level_merged,0000721371,14149Y108,14149Y108,CAH,"Cardinal Health, Inc.",360,12,186,152,13,115,8,57,43,8,,41358680662,0,0,1,https://www.holdingsintel.com/stocks/CAH
+2026-Q3,2026-09-30,cusip,,929740108,929740108,WAB,Westinghouse Air Brake Technologies Corporation,332,13,159,149,16,111,9,45,49,11,,41178809929,0,0,0,https://www.holdingsintel.com/stocks/WAB
+2026-Q3,2026-09-30,issuer_level_merged,0001099800,28176E108,00282E112|28176E108|28176E112,EW,Edwards Lifesciences Corporation,365,19,171,162,6,123,10,61,43,5,,41161245448,0,0,1,https://www.holdingsintel.com/stocks/EW
+2026-Q3,2026-09-30,issuer_level_merged,0001506307,49456B101,49456B101,KMI,"Kinder Morgan, Inc.",350,13,176,150,11,118,8,57,44,4,,41109627463,0,0,1,https://www.holdingsintel.com/stocks/KMI
+2026-Q3,2026-09-30,issuer_level_merged,0001418135,49271V100,49271V100,KDP,Keurig Dr Pepper Inc.,314,16,185,105,13,98,7,52,34,6,,40969011639,1,0,2,https://www.holdingsintel.com/stocks/KDP
+2026-Q3,2026-09-30,issuer_level_merged,0000065984,29364G103,29364F105|29364G103,ETR,Entergy Corporation,348,19,186,131,13,117,9,65,38,10,,40707573618,1,0,2,https://www.holdingsintel.com/stocks/ETR
+2026-Q3,2026-09-30,issuer_level_merged,0001110803,452327109,452327109,ILMN,"Illumina, Inc.",338,31,161,141,8,114,12,46,54,4,,40705205127,0,0,0,https://www.holdingsintel.com/stocks/ILMN
+2026-Q3,2026-09-30,issuer_level_merged,0000715957,25746U109,25746U109,D,"Dominion Energy, Inc.",338,11,156,153,6,106,7,42,45,2,,40471653974,0,0,1,https://www.holdingsintel.com/stocks/D
+2026-Q3,2026-09-30,issuer_level_merged,0001120193,631103108,631103108,NDAQ,"Nasdaq, Inc.",334,17,162,147,12,110,10,54,40,8,,40386370125,0,0,1,https://www.holdingsintel.com/stocks/NDAQ
+2026-Q3,2026-09-30,issuer_level_merged,0000072903,98389B100,98389B100,XEL,Xcel Energy Inc.,331,15,165,139,8,109,6,49,47,3,,40255620933,0,0,1,https://www.holdingsintel.com/stocks/XEL
+2026-Q3,2026-09-30,issuer_level_merged,0001090872,00846U101,00846U101,A,"Agilent Technologies, Inc.",364,20,182,151,11,131,12,54,57,6,,39993016926,0,0,1,https://www.holdingsintel.com/stocks/A
+2026-Q3,2026-09-30,issuer_level_merged,0000049071,444859102,444859102,HUM,Humana Inc.,354,33,175,132,11,115,18,49,40,6,,39880333975,0,0,1,https://www.holdingsintel.com/stocks/HUM
+2026-Q3,2026-09-30,cusip,,384802104,384802104,GWW,"W.W. Grainger, Inc.",355,14,176,147,10,117,8,55,42,8,,39793163958,0,0,1,https://www.holdingsintel.com/stocks/GWW
+2026-Q3,2026-09-30,issuer_level_merged,0002011641,31488V107,31488V107,FERG,Ferguson Enterprises Inc.,325,27,176,115,31,117,10,57,45,18,,39485477196,0,0,1,https://www.holdingsintel.com/stocks/FERG
+2026-Q3,2026-09-30,issuer_level_merged,0000092230,89832Q109,89832Q109,TFC,Truist Financial Corporation,353,13,148,179,12,118,7,45,58,4,,39469271975,1,0,1,https://www.holdingsintel.com/stocks/TFC
+2026-Q3,2026-09-30,issuer_level_merged,0000769397,052769106,052769106,ADSK,"Autodesk, Inc.",355,22,149,179,20,118,15,42,59,13,,39442076444,0,0,0,https://www.holdingsintel.com/stocks/ADSK
+2026-Q3,2026-09-30,issuer_level_merged,0001039684,30609A109,30609A109,OKE,"ONEOK, Inc.",331,16,164,139,21,103,6,45,44,10,,39317617373,0,0,0,https://www.holdingsintel.com/stocks/OKE
+2026-Q3,2026-09-30,issuer_level_merged,0000827054,595017104,595017104|595017302,MCHP,Microchip Technology Incorporated,359,15,195,136,22,124,9,57,46,11,,39057094290,0,0,1,https://www.holdingsintel.com/stocks/MCHP
+2026-Q3,2026-09-30,issuer_level_merged,0001447669,90138F102,90138F102,TWLO,Twilio Inc.,346,27,165,147,6,114,13,52,46,3,,39047859149,0,0,1,https://www.holdingsintel.com/stocks/TWLO
+2026-Q3,2026-09-30,issuer_level_merged,0000906107,29476L107,29476L107,VMRK,VIVMARK RESIDENTIAL,324,15,140,165,20,108,11,37,58,13,,38950925417,0,0,0,https://www.holdingsintel.com/stocks/VMRK
+2026-Q3,2026-09-30,issuer_level_merged,0000075362,693718108,693718108,PCAR,PACCAR Inc.,340,19,175,133,8,110,10,61,32,2,,38859104279,0,0,1,https://www.holdingsintel.com/stocks/PCAR
+2026-Q3,2026-09-30,issuer_level_merged,0001000697,941848103,941848103,WAT,Waters Corporation,348,20,154,165,14,124,12,51,56,7,,38806697612,0,0,0,https://www.holdingsintel.com/stocks/WAT
+2026-Q3,2026-09-30,issuer_level_merged,0000866787,053332102,053332102,AZO,"AutoZone, Inc.",352,14,139,188,13,117,9,44,56,7,,38484251565,0,0,0,https://www.holdingsintel.com/stocks/AZO
+2026-Q3,2026-09-30,issuer_level_merged,0000035527,316773100,316773100,FITB,Fifth Third Bancorp,335,16,158,152,12,106,7,47,46,8,,38351417166,0,0,0,https://www.holdingsintel.com/stocks/FITB
+2026-Q3,2026-09-30,issuer_level_merged,0001024478,773903109,773903109,ROK,"Rockwell Automation, Inc.",366,20,173,166,12,123,10,58,51,7,,37968559411,0,0,1,https://www.holdingsintel.com/stocks/ROK
+2026-Q3,2026-09-30,issuer_level_merged,0000093751,857477103,857477103,STT,State Street Corporation,367,20,173,161,6,130,8,56,58,3,,37901705214,0,0,1,https://www.holdingsintel.com/stocks/STT
+2026-Q3,2026-09-30,issuer_level_merged,0001232384,87807B107,87807B107|87807B909,TRP,TC Energy Corporation,246,12,130,94,11,77,6,35,29,7,,37900703965,0,0,1,https://www.holdingsintel.com/stocks/TRP
+2026-Q3,2026-09-30,issuer_level_merged,0001858681,03769M106,03769M106,APO,"Apollo Global Management, Inc.",341,12,182,134,13,111,7,50,43,8,,37883031844,0,1,2,https://www.holdingsintel.com/stocks/APO
+2026-Q3,2026-09-30,issuer_level_merged,0001075124,884903881,884903881,TRI,Thomson Reuters Corp,221,35,96,79,9,62,14,24,21,5,,37878522403,0,0,1,https://www.holdingsintel.com/stocks/TRI
+2026-Q3,2026-09-30,issuer_level_merged,0000073309,670346105,670346105,NUE,Nucor Corporation,352,17,179,147,8,107,10,48,43,7,,37726928243,0,0,1,https://www.holdingsintel.com/stocks/NUE
+2026-Q3,2026-09-30,issuer_level_merged,0000756894,06849F108,06849F108,B,Barrick Mining Corporation,288,16,143,113,11,85,7,35,36,4,,37689569944,0,0,1,https://www.holdingsintel.com/stocks/B
+2026-Q3,2026-09-30,issuer_level_merged,0001783180,14448C104,14448C104,CARR,Carrier Global Corporation,365,22,198,138,15,119,11,62,40,11,,37454101131,0,0,1,https://www.holdingsintel.com/stocks/CARR
+2026-Q3,2026-09-30,issuer_level_merged,0001478242,46266C105,46266C105,IQV,"IQVIA Holdings, Inc.",359,33,161,158,7,129,19,58,47,2,,37276884419,0,0,1,https://www.holdingsintel.com/stocks/IQV
+2026-Q3,2026-09-30,issuer_level_merged,0001690820,146869102,146869102,CVNA,Carvana Co.,321,25,157,131,17,99,11,44,40,10,,36942741467,1,0,2,https://www.holdingsintel.com/stocks/CVNA
+2026-Q3,2026-09-30,issuer_level_merged,0000726728,756109104,756109104,O,Realty Income Corporation,330,20,155,142,7,92,7,38,40,5,,36740626714,0,0,0,https://www.holdingsintel.com/stocks/O
+2026-Q3,2026-09-30,issuer_level_merged,0000202058,502431109,502431109,LHX,"L3Harris Technologies, Inc.",364,16,182,156,8,130,10,51,62,5,,35890742771,0,0,0,https://www.holdingsintel.com/stocks/LHX
+2026-Q3,2026-09-30,issuer_level_merged,0002089271,43849R105,43849R105,HONA,Honeywell Aerospace Inc.,361,49,115,192,28,124,28,33,59,18,,35632140642,1,0,1,https://www.holdingsintel.com/stocks/HONA
+2026-Q3,2026-09-30,issuer_level_merged,0001323404,962879102,962879102,WPM,Wheaton Precious Metals Corp,264,18,125,115,14,80,10,27,39,6,,35536437033,0,0,0,https://www.holdingsintel.com/stocks/WPM
+2026-Q3,2026-09-30,issuer_level_merged,0000866374,Y2573F102,Y2573F102,FLEX,Flex Ltd.,336,22,171,137,24,116,13,46,54,11,,35525122644,0,0,0,https://www.holdingsintel.com/stocks/FLEX
+2026-Q3,2026-09-30,issuer_level_merged,0001109357,30161N101,30161N101,EXC,Exelon Corporation,344,12,181,144,9,107,7,54,42,4,,35352904744,0,0,1,https://www.holdingsintel.com/stocks/EXC
+2026-Q3,2026-09-30,issuer_level_merged,0001539838,25278X109,25278X109,FANG,"Diamondback Energy, Inc.",341,24,183,127,15,116,18,53,38,7,,34818425788,0,0,1,https://www.holdingsintel.com/stocks/FANG
+2026-Q3,2026-09-30,issuer_level_merged,0001002047,64110D104,64110D104,NTAP,"NetApp, Inc.",334,24,161,139,17,101,8,44,44,12,,34662718062,0,0,0,https://www.holdingsintel.com/stocks/NTAP
+2026-Q3,2026-09-30,issuer_level_merged,0000005272,026874784,026874784,AIG,"American International Group, Inc.",342,14,173,144,22,111,9,44,51,14,,34247037063,0,0,0,https://www.holdingsintel.com/stocks/AIG
+2026-Q3,2026-09-30,issuer_level_merged,0000874716,45168D104,45168D104,IDXX,"IDEXX Laboratories, Inc.",360,14,159,176,11,128,8,57,57,7,,34083060460,0,0,1,https://www.holdingsintel.com/stocks/IDXX
+2026-Q3,2026-09-30,issuer_level_merged,0000820027,03076C106,03076C106,AMP,"Ameriprise Financial, Inc.",356,11,169,166,5,118,5,56,51,4,,33960702952,0,0,1,https://www.holdingsintel.com/stocks/AMP
+2026-Q3,2026-09-30,issuer_level_merged,0001628171,76155X100,76155X100,RVMD,"Revolution Medicines, Inc.",297,26,173,91,13,106,8,48,48,7,,33886369447,0,0,1,https://www.holdingsintel.com/stocks/RVMD
+2026-Q3,2026-09-30,issuer_level_merged,0001065088,278642103,278642103,EBAY,eBay Inc.,352,20,130,194,12,116,13,41,58,4,,33650234689,0,0,0,https://www.holdingsintel.com/stocks/EBAY
+2026-Q3,2026-09-30,issuer_level_merged,0001058090,169656105,169656105,CMG,"Chipotle Mexican Grill, Inc.",361,21,164,168,8,113,10,50,49,4,,33563554665,0,0,1,https://www.holdingsintel.com/stocks/CMG
+2026-Q3,2026-09-30,issuer_level_merged,0001060391,760759100,760759100,RSG,"Republic Services, Inc.",341,10,151,168,11,112,6,48,51,10,,33462038938,0,0,0,https://www.holdingsintel.com/stocks/RSG
+2026-Q3,2026-09-30,cusip,,74624M102,74624M102,PSTG,EVERPURE INC,328,29,171,123,15,100,8,48,40,8,,33347910319,0,0,1,https://www.holdingsintel.com/stocks/PSTG
+2026-Q3,2026-09-30,issuer_level_merged,0001692819,92840M102,92840M102,VST,Vistra Corp.,369,21,178,161,12,120,6,54,53,7,,33180114281,1,0,1,https://www.holdingsintel.com/stocks/VST
+2026-Q3,2026-09-30,issuer_level_merged,0001393052,922475108,922475108,VEEV,Veeva Systems Inc.,347,37,143,163,11,108,16,36,55,9,,33044405346,0,0,0,https://www.holdingsintel.com/stocks/VEEV
+2026-Q3,2026-09-30,issuer_level_merged,0001327811,98138H101,98138H101,WDAY,"Workday, Inc.",340,30,138,169,15,106,15,32,55,7,,32947870564,0,0,0,https://www.holdingsintel.com/stocks/WDAY
+2026-Q3,2026-09-30,issuer_level_merged,0001138118,12504L109,12504L109,CBRE,CBRE Group Inc,348,14,160,162,17,125,7,51,60,7,,32879368519,0,0,0,https://www.holdingsintel.com/stocks/CBRE
+2026-Q3,2026-09-30,issuer_level_merged,0000882835,776696106,776696106,ROP,"Roper Technologies, Inc.",332,20,134,169,14,113,11,40,57,5,,32248333870,0,0,0,https://www.holdingsintel.com/stocks/ROP
+2026-Q3,2026-09-30,issuer_level_merged,0001306965,780259305,780259305,SHEL,Shell PLC,256,11,127,108,15,93,3,37,44,4,,31945582872,0,0,0,https://www.holdingsintel.com/stocks/SHEL
+2026-Q3,2026-09-30,issuer_level_merged,0001050446,594972408,594972408,MSTR,Strategy Inc,302,28,181,87,16,76,8,47,18,6,,31769179727,0,0,1,https://www.holdingsintel.com/stocks/MSTR
+2026-Q3,2026-09-30,issuer_level_merged,0002120882,78392B206,78392B206,SKHY,SK hynix Inc.,242,,,,,93,,,,,debut,31692435391,0,0,0,https://www.holdingsintel.com/stocks/SKHY
+2026-Q3,2026-09-30,issuer_level_merged,0000320187,654106103,654106103,NKE,"Nike, Inc.",372,16,158,182,23,115,8,48,48,15,,31274704867,0,0,0,https://www.holdingsintel.com/stocks/NKE
+2026-Q3,2026-09-30,issuer_level_merged,0000946581,874054109,874054109,TTWO,"Take-Two Interactive Software, Inc.",344,16,182,138,19,107,10,47,46,10,,30874769022,0,0,1,https://www.holdingsintel.com/stocks/TTWO
+2026-Q3,2026-09-30,issuer_level_merged,0001408198,55354G100,55354G100,MSCI,MSCI Inc.,353,9,145,189,13,123,4,45,70,9,,30668555537,1,0,1,https://www.holdingsintel.com/stocks/MSCI
+2026-Q3,2026-09-30,issuer_level_merged,0001456346,351858105,351858105|351858956,FNV,Franco-Nevada Corporation,243,15,114,102,14,68,6,23,34,11,,30563482489,0,0,0,https://www.holdingsintel.com/stocks/FNV
+2026-Q3,2026-09-30,issuer_level_merged,0001513845,N97284108,N97284108,NBIS,Nebius Group N.V.,312,27,181,90,17,89,12,44,25,8,,30473802093,0,0,1,https://www.holdingsintel.com/stocks/NBIS
+2026-Q3,2026-09-30,issuer_level_merged,0000007084,039483102,039483102,ADM,Archer-Daniels-Midland Company,344,23,167,140,9,108,13,42,46,2,,30417361196,0,0,1,https://www.holdingsintel.com/stocks/ADM
+2026-Q3,2026-09-30,issuer_level_merged,0001691493,G6683N103,G6683N103,NU,Nu Holdings Ltd.,325,23,175,112,9,112,11,47,46,5,,30365444992,0,0,1,https://www.holdingsintel.com/stocks/NU
+2026-Q3,2026-09-30,issuer_level_merged,0001178670,02043Q107,02043Q107,ALNY,"Alnylam Pharmaceuticals, Inc.",296,10,149,132,31,99,4,39,55,18,,30160908708,0,0,0,https://www.holdingsintel.com/stocks/ALNY
+2026-Q3,2026-09-30,issuer_level_merged,0001335258,538034109,538034109,LYV,"Live Nation Entertainment, Inc.",319,15,150,138,10,110,8,48,42,4,,30120527829,0,0,1,https://www.holdingsintel.com/stocks/LYV
+2026-Q3,2026-09-30,issuer_level_merged,0001086888,56501R106,56501R106|56501R957,MFC,Manulife Financial Corporation,240,9,111,106,15,61,4,21,31,7,,30098817644,0,0,0,https://www.holdingsintel.com/stocks/MFC
+2026-Q3,2026-09-30,issuer_level_merged,0001512673,852234103,852234103,XYZ,"Block, Inc.",341,13,184,132,14,101,7,54,33,11,,30080507416,0,0,1,https://www.holdingsintel.com/stocks/XYZ
+2026-Q3,2026-09-30,issuer_level_merged,0001703399,81141R100,81141R100,SE,Sea Limited,304,22,154,120,12,95,10,38,44,5,,29990568491,0,0,0,https://www.holdingsintel.com/stocks/SE
+2026-Q3,2026-09-30,issuer_level_merged,0000875045,09062X103,09062X103,BIIB,Biogen Inc.,327,16,164,138,16,103,11,48,39,10,,29901935504,0,0,1,https://www.holdingsintel.com/stocks/BIIB
+2026-Q3,2026-09-30,issuer_level_merged,0001041061,988498101,988498101,YUM,"Yum! Brands, Inc.",334,14,140,168,14,102,4,47,44,10,,29901902077,0,0,0,https://www.holdingsintel.com/stocks/YUM
+2026-Q3,2026-09-30,issuer_level_merged,0000037996,345370860,345370100|345370860,F,Ford Motor Company,355,19,196,131,8,101,10,47,39,4,,29838587670,0,0,1,https://www.holdingsintel.com/stocks/F
+2026-Q3,2026-09-30,issuer_level_merged,0001769628,21873S108,21873S108,CRWV,"CoreWeave, Inc.",310,19,200,82,17,84,8,48,22,9,,29608771741,0,0,1,https://www.holdingsintel.com/stocks/CRWV
+2026-Q3,2026-09-30,issuer_level_merged,0001093557,252131107,252131107,DXCM,"DexCom, Inc.",348,16,162,161,13,112,11,51,46,6,,29383426986,0,0,1,https://www.holdingsintel.com/stocks/DXCM
+2026-Q3,2026-09-30,cusip,,910047109,910047109,UAL,"United Airlines Holdings, Inc.",334,21,168,132,21,97,8,45,39,10,,29337071222,0,0,1,https://www.holdingsintel.com/stocks/UAL
+2026-Q3,2026-09-30,issuer_level_merged,0000096021,871829107,871829107,SYY,Sysco Corporation,371,14,181,163,11,128,10,58,49,9,,29285892684,0,0,1,https://www.holdingsintel.com/stocks/SYY
+2026-Q3,2026-09-30,issuer_level_merged,0000882184,23331A109,23331A109,DHI,"D.R. Horton, Inc.",355,16,140,189,8,119,11,44,57,7,,29122584334,0,0,0,https://www.holdingsintel.com/stocks/DHI
+2026-Q3,2026-09-30,issuer_level_merged,0001944048,49177J102,49177J102,KVUE,KENVUE INC,332,13,171,138,11,108,6,52,44,7,,28976001012,0,0,1,https://www.holdingsintel.com/stocks/KVUE
+2026-Q3,2026-09-30,issuer_level_merged,0001660134,679295105,679295105,OKTA,"Okta, Inc.",333,48,130,150,9,110,25,32,50,4,,28914736202,0,0,1,https://www.holdingsintel.com/stocks/OKTA
+2026-Q3,2026-09-30,issuer_level_merged,0001318220,94106B101,94106B101,WCN,"Waste Connections, Inc.",285,11,118,145,13,99,6,38,50,5,,28890135630,0,0,0,https://www.holdingsintel.com/stocks/WCN
+2026-Q3,2026-09-30,issuer_level_merged,0000055785,494368103,494368103,KMB,Kimberly-Clark Corporation,351,20,168,151,15,118,8,52,51,7,,28879277632,0,0,1,https://www.holdingsintel.com/stocks/KMB
+2026-Q3,2026-09-30,issuer_level_merged,0001097864,682189105,682189105,ON,ON Semiconductor Corporation,327,17,168,134,26,98,11,48,36,16,,28807748970,0,0,1,https://www.holdingsintel.com/stocks/ON
+2026-Q3,2026-09-30,issuer_level_merged,0001121788,H2906T109,H2906T109,GRMN,Garmin Ltd.,316,13,168,127,5,99,9,51,35,2,,28554509863,0,0,1,https://www.holdingsintel.com/stocks/GRMN
+2026-Q3,2026-09-30,issuer_level_merged,0000004977,001055102,001055102,AFL,AFLAC Incorporated,334,18,135,163,11,98,10,32,44,7,,28479674596,0,0,0,https://www.holdingsintel.com/stocks/AFL
+2026-Q3,2026-09-30,issuer_level_merged,0001030894,15101Q207,15101Q108|15101Q207|15101Q967,CLS,"Celestica, Inc.",292,26,156,107,11,95,13,51,30,4,,28302054248,0,0,1,https://www.holdingsintel.com/stocks/CLS
+2026-Q3,2026-09-30,issuer_level_merged,0000874766,416515104,416515104,HIG,"The Hartford Insurance Group, Inc.",336,11,167,149,11,110,7,54,45,6,,27899026929,0,0,1,https://www.holdingsintel.com/stocks/HIG
+2026-Q3,2026-09-30,issuer_level_merged,0001633917,70450Y103,70450Y103,PYPL,"PayPal Holdings, Inc.",359,16,144,194,14,104,8,42,51,9,,27886839216,0,0,0,https://www.holdingsintel.com/stocks/PYPL
+2026-Q3,2026-09-30,issuer_level_merged,0001381197,45841N107,45841N107,IBKR,"Interactive Brokers Group, Inc.",340,19,186,128,18,108,11,55,37,12,,27798626991,1,0,2,https://www.holdingsintel.com/stocks/IBKR
+2026-Q3,2026-09-30,issuer_level_merged,0001071739,15135B101,15135B101,CNC,Centene Corporation,339,19,212,100,17,108,9,64,30,7,,27639566285,0,0,1,https://www.holdingsintel.com/stocks/CNC
+2026-Q3,2026-09-30,issuer_level_merged,0001699150,45687V106,45687V106,IR,Ingersoll Rand Inc.,311,11,167,122,8,99,6,48,38,4,,27519619897,1,0,2,https://www.holdingsintel.com/stocks/IR
+2026-Q3,2026-09-30,issuer_level_merged,0000105634,29084Q100,29084Q100,EME,"EMCOR Group, Inc.",348,14,174,156,8,118,8,58,52,4,,27213621608,1,0,2,https://www.holdingsintel.com/stocks/EME
+2026-Q3,2026-09-30,issuer_level_merged,0000056873,501044101,501044101,KR,The Kroger Company,340,10,178,145,17,101,5,39,54,8,,27112861930,0,0,0,https://www.holdingsintel.com/stocks/KR
+2026-Q3,2026-09-30,issuer_level_merged,0001037646,592688105,592688105,MTD,"Mettler-Toledo International, Inc.",330,19,138,158,4,112,10,44,51,1,,26976567826,0,0,1,https://www.holdingsintel.com/stocks/MTD
+2026-Q3,2026-09-30,issuer_level_merged,0002046386,58507V107,58507V107,MDLN,Medline Inc.,225,27,114,71,22,77,16,32,23,14,,26561192591,0,0,1,https://www.holdingsintel.com/stocks/MDLN
+2026-Q3,2026-09-30,issuer_level_merged,0001069183,05464C101,05464C101,AXON,"Axon Enterprise, Inc.",346,25,180,134,11,109,15,49,41,7,,26526982360,0,0,1,https://www.holdingsintel.com/stocks/AXON
+2026-Q3,2026-09-30,issuer_level_merged,0001396009,929160109,929160109,VMC,Vulcan Materials Company,333,21,135,163,15,102,7,38,48,9,,26388806875,0,0,0,https://www.holdingsintel.com/stocks/VMC
+2026-Q3,2026-09-30,issuer_level_merged,0001324424,30212P303,30212P105|30212P303,EXPE,"Expedia Group, Inc.",344,18,168,148,12,106,7,43,51,8,,26303747858,0,0,0,https://www.holdingsintel.com/stocks/EXPE
+2026-Q3,2026-09-30,issuer_level_merged,0001047862,209115104,209115104,ED,"Consolidated Edison, Inc.",334,11,176,140,9,102,6,50,41,4,,26256559235,1,0,2,https://www.holdingsintel.com/stocks/ED
+2026-Q3,2026-09-30,issuer_level_merged,0000783325,92939U106,92939U106,WEC,"WEC Energy Group, Inc.",310,8,159,133,16,97,4,45,42,10,,26223240372,0,0,0,https://www.holdingsintel.com/stocks/WEC
+2026-Q3,2026-09-30,issuer_level_merged,0000878927,679580100,679580100,ODFL,"Old Dominion Freight Line, Inc.",336,14,183,131,13,111,11,56,40,7,,26111646815,0,0,1,https://www.holdingsintel.com/stocks/ODFL
+2026-Q3,2026-09-30,issuer_level_merged,0000033213,26884L109,26884L109,EQT,EQT Corporation,325,16,175,123,27,102,10,53,32,12,,26090839250,0,0,1,https://www.holdingsintel.com/stocks/EQT
+2026-Q3,2026-09-30,issuer_level_merged,0000916076,573284106,572900108|573275104|573284106,MLM,"Martin Marietta Materials, Inc.",324,20,149,145,20,108,13,46,43,9,,25539619639,0,1,2,https://www.holdingsintel.com/stocks/MLM
+2026-Q3,2026-09-30,issuer_level_merged,0000723531,704326107,704326107,PAYX,"Paychex, Inc.",348,26,165,149,10,109,14,41,50,4,,25524153842,0,0,1,https://www.holdingsintel.com/stocks/PAYX
+2026-Q3,2026-09-30,issuer_level_merged,0001020569,46284V101,46284V101,IRM,Iron Mountain Incorporated,333,15,174,128,8,101,9,45,35,5,,25475844415,0,0,1,https://www.holdingsintel.com/stocks/IRM
+2026-Q3,2026-09-30,issuer_level_merged,0001140536,G96629103,G96629103,WTW,Willis Towers Watson Public Limited Company,300,25,128,134,9,96,13,40,35,4,,25450025615,0,0,1,https://www.holdingsintel.com/stocks/WTW
+2026-Q3,2026-09-30,issuer_level_merged,0000818686,M8769Q102,M8769Q102,TEVA,Teva Pharmaceutical Industries Limited,239,20,134,78,48,75,11,31,28,18,,25409214952,0,0,0,https://www.holdingsintel.com/stocks/TEVA
+2026-Q3,2026-09-30,issuer_level_merged,0001475260,15135U109,15135U109|15135U950,CVE,Cenovus Energy Inc,226,27,111,81,8,63,11,28,22,6,,25173785657,0,0,1,https://www.holdingsintel.com/stocks/CVE
+2026-Q3,2026-09-30,issuer_level_merged,0001709048,G39387108,G39387108,GFS,GlobalFoundries Inc.,195,24,101,60,19,52,10,27,15,8,,25106160454,0,0,1,https://www.holdingsintel.com/stocks/GFS
+2026-Q3,2026-09-30,issuer_level_merged,0001737806,722304102,722304102,PDD,PDD Holdings Inc.,243,14,99,120,12,73,7,29,32,4,,25091890331,0,0,0,https://www.holdingsintel.com/stocks/PDD
+2026-Q3,2026-09-30,issuer_level_merged,0000898293,466313103,466313103,JBL,Jabil Inc.,341,19,168,147,20,113,8,52,49,10,,25019468779,1,0,2,https://www.holdingsintel.com/stocks/JBL
+2026-Q3,2026-09-30,cusip,,030420103,030420103,AWK,"American Water Works Company, Inc.",325,21,164,129,17,105,13,49,38,10,,24976383055,0,0,1,https://www.holdingsintel.com/stocks/AWK
+2026-Q3,2026-09-30,issuer_level_merged,0000947484,G0450A105,03939A107|03939A404|G0450A105,ACGL,Arch Capital Group Ltd.,325,21,149,147,8,110,13,46,44,3,,24903951765,0,0,1,https://www.holdingsintel.com/stocks/ACGL
+2026-Q3,2026-09-30,issuer_level_merged,0000036270,55261F104,55261F104,MTB,M&T Bank Corporation,326,14,161,140,10,106,10,54,37,4,,24798197108,0,0,1,https://www.holdingsintel.com/stocks/MTB
+2026-Q3,2026-09-30,issuer_level_merged,0001697862,04016X101,04016X101,ARGX,argenx SE,220,22,122,73,8,75,10,32,30,4,,24696957171,0,0,1,https://www.holdingsintel.com/stocks/ARGX
+2026-Q3,2026-09-30,issuer_level_merged,0001807794,G25457105,G25457105,CRDO,Credo Technology Group Holding Ltd,312,16,164,130,24,100,8,50,42,11,,24528378992,0,0,1,https://www.holdingsintel.com/stocks/CRDO
+2026-Q3,2026-09-30,issuer_level_merged,0000046619,422806208,422806109|422806208,HEI/A,Heico Corporation,319,12,143,151,9,120,9,52,53,6,,24486804528,0,0,1,https://www.holdingsintel.com/stocks/HEI-A
+2026-Q3,2026-09-30,issuer_level_merged,0000049196,446150104,446150104,HBAN,Huntington Bancshares Incorporated,333,15,149,153,11,107,7,48,44,4,,24415869898,0,0,1,https://www.holdingsintel.com/stocks/HBAN
+2026-Q3,2026-09-30,issuer_level_merged,0001932393,36266G107,36266G107,GEHC,GE HealthCare Technologies Inc.,329,12,161,142,14,103,6,47,39,8,,24387983795,0,0,1,https://www.holdingsintel.com/stocks/GEHC
+2026-Q3,2026-09-30,issuer_level_merged,0001094285,879360105,879360105,TDY,Teledyne Technologies Incorporated,324,20,146,143,11,109,13,45,44,4,,24374756962,0,0,1,https://www.holdingsintel.com/stocks/TDY
+2026-Q3,2026-09-30,issuer_level_merged,0001051470,22822V101,22822V101,CCI,Crown Castle Inc.,328,20,139,163,12,97,6,49,39,8,,24112264815,0,0,1,https://www.holdingsintel.com/stocks/CCI
+2026-Q3,2026-09-30,issuer_level_merged,0001058290,192446102,192441103|192446102,CTSH,Cognizant Technology Solutions Corporation,324,25,128,163,13,106,9,46,48,5,,24066480562,0,0,1,https://www.holdingsintel.com/stocks/CTSH
+2026-Q3,2026-09-30,issuer_level_merged,0001973239,042068205,042068205,ARM,Arm Holdings plc,268,30,134,95,18,81,14,27,33,7,,24033706395,0,0,1,https://www.holdingsintel.com/stocks/ARM
+2026-Q3,2026-09-30,issuer_level_merged,0000073124,665859104,665859104,NTRS,Northern Trust Corporation,329,14,150,150,12,113,6,44,54,6,,23985202621,1,0,1,https://www.holdingsintel.com/stocks/NTRS
+2026-Q3,2026-09-30,issuer_level_merged,0001022671,858119100,858119100,STLD,"Steel Dynamics, Inc.",325,14,159,147,15,101,9,54,34,6,,23801029228,0,0,1,https://www.holdingsintel.com/stocks/STLD
+2026-Q3,2026-09-30,issuer_level_merged,0001650372,049468101,049468101,TEAM,Atlassian Corporation,297,34,115,146,13,91,16,31,43,8,,23747260976,0,0,0,https://www.holdingsintel.com/stocks/TEAM
+2026-Q3,2026-09-30,issuer_level_merged,0001555280,98978V103,98978V103,ZTS,Zoetis Inc.,366,15,136,203,23,126,9,44,66,10,,23691480383,0,0,0,https://www.holdingsintel.com/stocks/ZTS
+2026-Q3,2026-09-30,issuer_level_merged,0000759944,174610105,174610105,CFG,"Citizens Financial Group, Inc.",333,11,174,141,12,115,7,50,53,7,,23685743890,0,0,0,https://www.holdingsintel.com/stocks/CFG
+2026-Q3,2026-09-30,issuer_level_merged,0001004980,69331C108,69331C108,PCG,PG&E Corporation,317,11,147,153,19,102,6,54,37,8,,23662150183,1,0,2,https://www.holdingsintel.com/stocks/PCG
+2026-Q3,2026-09-30,issuer_level_merged,0001679788,19260Q107,19260Q107,COIN,"Coinbase Global, Inc.",339,15,188,132,13,87,6,54,24,9,,23639090676,0,0,1,https://www.holdingsintel.com/stocks/COIN
+2026-Q3,2026-09-30,issuer_level_merged,0000731802,049560105,049560105,ATO,Atmos Energy Corporation,320,11,170,128,11,103,6,46,46,7,,23611844031,1,0,1,https://www.holdingsintel.com/stocks/ATO
+2026-Q3,2026-09-30,issuer_level_merged,0000788784,744573106,744573106,PEG,Public Service Enterprise Group Incorporated,338,12,182,134,10,105,7,60,34,8,,23514830203,0,0,1,https://www.holdingsintel.com/stocks/PEG
+2026-Q3,2026-09-30,issuer_level_merged,0001137774,744320102,744320102,PRU,"Prudential Financial, Inc.",337,16,181,132,3,99,10,60,25,3,,23398955845,0,0,1,https://www.holdingsintel.com/stocks/PRU
+2026-Q3,2026-09-30,issuer_level_merged,0001681459,G87110105,G87110105,FTI,TechnipFMC plc,282,17,119,138,16,91,8,32,48,9,,23286061302,1,0,1,https://www.holdingsintel.com/stocks/FTI
+2026-Q3,2026-09-30,issuer_level_merged,0000105770,955306105,955306105,WST,"West Pharmaceutical Services, Inc.",322,15,153,142,6,105,4,54,40,4,,23150425104,0,0,1,https://www.holdingsintel.com/stocks/WST
+2026-Q3,2026-09-30,issuer_level_merged,0001441816,60937P106,60937P106,MDB,"MongoDB, Inc.",340,27,182,119,17,116,12,63,34,9,,22842591390,0,0,1,https://www.holdingsintel.com/stocks/MDB
+2026-Q3,2026-09-30,issuer_level_merged,0001101302,29362U104,29362U104,ENTG,"Entegris, Inc.",287,18,134,126,20,95,10,40,41,8,,22833768089,0,0,1,https://www.holdingsintel.com/stocks/ENTG
+2026-Q3,2026-09-30,issuer_level_merged,0001289490,30225T102,30225T102,EXR,Extra Space Storage Inc,307,14,160,118,13,99,6,52,33,7,,22688045783,0,0,1,https://www.holdingsintel.com/stocks/EXR
+2026-Q3,2026-09-30,issuer_level_merged,0001705696,925652109,925652109,VICI,VICI Properties Inc.,320,13,164,136,10,102,2,53,42,5,,22655350882,0,0,1,https://www.holdingsintel.com/stocks/VICI
+2026-Q3,2026-09-30,issuer_level_merged,0000047217,40434L105,40434L105,HPQ,HP Inc.,338,26,177,130,12,102,16,46,36,5,,22592277019,0,0,1,https://www.holdingsintel.com/stocks/HPQ
+2026-Q3,2026-09-30,issuer_level_merged,0002083785,866966104,866966104|BW5TBS908,SUNB,"Sunbelt Rentals Holdings, Inc.",274,63,116,89,14,107,39,32,35,5,,22528969730,0,0,1,https://www.holdingsintel.com/stocks/SUNB
+2026-Q3,2026-09-30,issuer_level_merged,0001014473,92343E102,00923E106|92343E102|92343E106,VRSN,"VeriSign, Inc.",320,20,147,144,9,102,6,45,47,4,,22493885699,1,0,1,https://www.holdingsintel.com/stocks/VRSN
+2026-Q3,2026-09-30,issuer_level_merged,0001637459,500754106,500754106,KHC,The Kraft Heinz Company,331,16,181,124,13,97,7,47,38,10,,22447531270,0,0,1,https://www.holdingsintel.com/stocks/KHC
+2026-Q3,2026-09-30,issuer_level_merged,0001374310,12503M108,12503M108,CBOE,"Cboe Global Markets, Inc.",324,18,137,160,18,105,7,45,48,8,,22373977633,0,0,0,https://www.holdingsintel.com/stocks/CBOE
+2026-Q3,2026-09-30,issuer_level_merged,0000029534,256677105,256677105,DG,Dollar General Corporation,350,21,165,154,14,111,12,37,56,9,,22250453023,0,0,0,https://www.holdingsintel.com/stocks/DG
+2026-Q3,2026-09-30,issuer_level_merged,0001104506,457669307,457669307,INSM,Insmed Incorporated,293,23,137,121,13,104,6,53,38,6,,22163075283,0,0,1,https://www.holdingsintel.com/stocks/INSM
+2026-Q3,2026-09-30,issuer_level_merged,0001018963,01741R102,01741R102,ATI,ATI Inc.,318,46,151,115,20,115,24,46,40,9,,22100631021,0,0,1,https://www.holdingsintel.com/stocks/ATI
+2026-Q3,2026-09-30,issuer_level_merged,0000879169,45337C102,45337C102,INCY,Incyte Corporation,312,15,167,122,9,96,8,35,48,7,,22046425137,0,0,0,https://www.holdingsintel.com/stocks/INCY
+2026-Q3,2026-09-30,issuer_level_merged,0000719955,969904101,969904101,WSM,"Williams-Sonoma, Inc.",326,24,172,122,9,104,13,51,35,5,,21924543631,0,0,1,https://www.holdingsintel.com/stocks/WSM
+2026-Q3,2026-09-30,issuer_level_merged,0001022079,74834L100,74834L100,DGX,Quest Diagnostics Incorporated,322,20,148,146,14,100,12,41,44,7,,21907233186,0,0,1,https://www.holdingsintel.com/stocks/DGX
+2026-Q3,2026-09-30,issuer_level_merged,0001754301,35137L105,35137L105|35137L204,FOXA,Fox Corporation,326,22,144,153,7,114,9,54,49,1,,21900910791,0,0,1,https://www.holdingsintel.com/stocks/FOXA
+2026-Q3,2026-09-30,issuer_level_merged,0001002910,023608102,023608102,AEE,Ameren Corporation,299,14,151,123,12,95,9,44,38,5,,21878768977,0,0,1,https://www.holdingsintel.com/stocks/AEE
+2026-Q3,2026-09-30,issuer_level_merged,0001175454,219948106,219948106,CPAY,"Corpay, Inc.",297,18,160,106,12,87,7,40,33,7,,21828664151,0,0,1,https://www.holdingsintel.com/stocks/CPAY
+2026-Q3,2026-09-30,issuer_level_merged,0001048695,315616102,315616102,FFIV,"F5, Inc.",310,14,162,128,15,95,10,40,43,6,,21691693317,0,0,1,https://www.holdingsintel.com/stocks/FFIV
+2026-Q3,2026-09-30,issuer_level_merged,0001315098,771049103,771049103,RBLX,Roblox Corporation,293,27,148,109,20,92,13,45,29,7,,21484079985,0,0,1,https://www.holdingsintel.com/stocks/RBLX
+2026-Q3,2026-09-30,issuer_level_merged,0001159508,D18190898,D18190898,DB,Deutsche Bank AG,210,16,107,79,10,56,5,24,24,5,,21468790634,0,0,0,https://www.holdingsintel.com/stocks/DB
+2026-Q3,2026-09-30,issuer_level_merged,0001031296,337932107,337932107,FE,FirstEnergy Corp.,290,11,143,124,14,88,5,37,42,7,,21452839129,0,0,0,https://www.holdingsintel.com/stocks/FE
+2026-Q3,2026-09-30,issuer_level_merged,0000029905,260003108,260003108,DOV,Dover Corporation,330,13,144,153,17,100,11,45,33,10,,21429937644,0,0,1,https://www.holdingsintel.com/stocks/DOV
+2026-Q3,2026-09-30,issuer_level_merged,0000720005,754730109,754730109,RJF,"Raymond James Financial, Inc.",311,17,136,145,12,99,10,43,39,7,,21334626033,0,0,1,https://www.holdingsintel.com/stocks/RJF
+2026-Q3,2026-09-30,issuer_level_merged,0001720635,G6700G107,G6700G107,NVT,nVent Electric plc,315,26,148,133,18,106,14,44,41,13,,21241945061,0,0,1,https://www.holdingsintel.com/stocks/NVT
+2026-Q3,2026-09-30,issuer_level_merged,0001130310,15189T107,15189T107,CNP,"CenterPoint Energy, Inc",291,11,142,124,22,92,8,43,35,14,,21214412134,1,0,2,https://www.holdingsintel.com/stocks/CNP
+2026-Q3,2026-09-30,issuer_level_merged,0001601712,87165B103,87165B103,SYF,Synchrony Financial,314,8,149,151,12,93,2,44,45,7,,21086417445,0,0,0,https://www.holdingsintel.com/stocks/SYF
+2026-Q3,2026-09-30,issuer_level_merged,0001648416,N3167Y103,N3167Y103,RACE,Ferrari N.V.,250,14,129,98,10,74,4,27,38,5,,21072754572,0,0,0,https://www.holdingsintel.com/stocks/RACE
+2026-Q3,2026-09-30,issuer_level_merged,0001819994,773121108,773121108|773122106,RKLB,Rocket Lab Corporation,316,14,193,107,26,90,3,47,39,13,,20974712197,0,0,0,https://www.holdingsintel.com/stocks/RKLB
+2026-Q3,2026-09-30,issuer_level_merged,0000045012,406216101,406216101,HAL,Halliburton Company,349,13,167,155,14,114,4,53,49,8,,20950791817,0,0,0,https://www.holdingsintel.com/stocks/HAL
+2026-Q3,2026-09-30,issuer_level_merged,0001781335,68902V107,68902V107,OTIS,Otis Worldwide Corporation,346,10,154,172,19,114,6,46,57,13,,20812797682,0,0,0,https://www.holdingsintel.com/stocks/OTIS
+2026-Q3,2026-09-30,issuer_level_merged,0001397911,50212V100,50212V100,LPLA,LPL Financial Holdings Inc.,301,22,136,127,7,112,15,51,36,3,,20799669463,0,0,1,https://www.holdingsintel.com/stocks/LPLA
+2026-Q3,2026-09-30,issuer_level_merged,0001176948,03990B101,03990B101,ARES,Ares Management Corporation,301,15,169,106,13,85,7,40,31,8,,20755497791,0,0,1,https://www.holdingsintel.com/stocks/ARES
+2026-Q3,2026-09-30,issuer_level_merged,0000920148,504922105,504922105,LH,Labcorp Holdings Inc.,338,23,152,153,12,116,13,45,51,4,,20667848275,0,0,1,https://www.holdingsintel.com/stocks/LH
+2026-Q3,2026-09-30,issuer_level_merged,0000922224,69351T106,69351T106|69351T866,PPL,PPL Corporation,315,13,177,114,16,105,8,52,39,10,,20571156800,0,0,1,https://www.holdingsintel.com/stocks/PPL
+2026-Q3,2026-09-30,issuer_level_merged,0000746515,302130109,302130109,EXPD,"Expeditors International of Washington, Inc.",327,18,142,160,9,108,9,44,50,7,,20545034098,0,0,0,https://www.holdingsintel.com/stocks/EXPD
+2026-Q3,2026-09-30,issuer_level_merged,0001973832,G0378L100,G0378L100,AU,AngloGold Ashanti PLC,241,24,124,86,13,71,9,31,28,7,,20519927706,0,0,1,https://www.holdingsintel.com/stocks/AU
+2026-Q3,2026-09-30,issuer_level_merged,0001116132,876030107,876030107,TPR,"Tapestry, Inc.",341,15,153,163,11,112,4,53,46,9,,20508232224,0,0,1,https://www.holdingsintel.com/stocks/TPR
+2026-Q3,2026-09-30,issuer_level_merged,0001576280,40131M109,40131M109,GH,"Guardant Health, Inc.",264,28,125,102,19,100,11,41,45,7,,20327464439,0,0,0,https://www.holdingsintel.com/stocks/GH
+2026-Q3,2026-09-30,issuer_level_merged,0000048898,443510607,443510607,HUBB,Hubbell Inc,330,15,151,151,16,113,6,46,53,9,,20286970395,0,0,0,https://www.holdingsintel.com/stocks/HUBB
+2026-Q3,2026-09-30,issuer_level_merged,0001082554,91307C102,91307C102,UTHR,United Therapeutics Corporation,304,12,133,148,25,101,6,44,46,13,,20277348315,0,0,0,https://www.holdingsintel.com/stocks/UTHR
+2026-Q3,2026-09-30,issuer_level_merged,0001725964,67077M108,67077M108|67077M959,NTR,Nutrien Ltd.,257,19,125,103,19,74,7,34,29,11,,20061575044,0,0,1,https://www.holdingsintel.com/stocks/NTR
+2026-Q3,2026-09-30,issuer_level_merged,0001403568,90384S303,90384S303,ULTA,"Ulta Beauty, Inc.",331,21,137,165,14,104,8,37,56,7,,19923668585,0,0,0,https://www.holdingsintel.com/stocks/ULTA
+2026-Q3,2026-09-30,issuer_level_merged,0001001250,518439104,518439104,EL,"The Estee Lauder Companies, Inc.",329,21,165,131,12,100,12,44,38,4,,19908689467,0,0,1,https://www.holdingsintel.com/stocks/EL
+2026-Q3,2026-09-30,issuer_level_merged,0000935703,256746108,256746108,DLTR,"Dollar Tree, Inc.",322,17,190,111,12,99,6,53,37,7,,19872077820,0,0,1,https://www.holdingsintel.com/stocks/DLTR
+2026-Q3,2026-09-30,issuer_level_merged,0001618756,76131D103,76131D103|76131D954,QSR,Restaurant Brands International Inc.,231,14,119,85,16,64,6,29,21,10,,19776819948,0,0,1,https://www.holdingsintel.com/stocks/QSR
+2026-Q3,2026-09-30,issuer_level_merged,0000940944,237194105,237194105,DRI,"Darden Restaurants, Inc.",315,13,149,137,18,90,9,41,31,12,,19770379321,0,0,1,https://www.holdingsintel.com/stocks/DRI
+2026-Q3,2026-09-30,issuer_level_merged,0001009001,13321L108,13321L108,CCJ,Cameco Corporation,283,11,126,132,15,86,7,25,47,11,,19744824265,0,0,0,https://www.holdingsintel.com/stocks/CCJ
+2026-Q3,2026-09-30,issuer_level_merged,0001577552,01609W102,01609W102,BABA,Alibaba Group Holding Limited,309,21,143,129,11,101,15,34,38,5,,19625713204,2,0,2,https://www.holdingsintel.com/stocks/BABA
+2026-Q3,2026-09-30,issuer_level_merged,0002005951,G8267P108,G8267P108,SW,Smurfit WestRock plc,269,15,140,105,8,80,7,33,38,3,,19622939270,0,0,0,https://www.holdingsintel.com/stocks/SW
+2026-Q3,2026-09-30,issuer_level_merged,0000798354,337738108,337738108,FISV,"Fiserv, Inc.",332,12,151,161,16,104,7,44,48,9,,19618372238,1,0,1,https://www.holdingsintel.com/stocks/FISV
+2026-Q3,2026-09-30,issuer_level_merged,0000886986,878742204,878742204|878742956,TECK,Teck Resources Ltd,221,11,115,78,14,67,2,36,23,7,,19590532768,0,0,1,https://www.holdingsintel.com/stocks/TECK
+2026-Q3,2026-09-30,issuer_level_merged,0001001290,G2519Y108,G2519Y108,BAP,Credicorp Ltd.,241,17,99,112,12,89,7,40,41,4,,19390735392,0,0,1,https://www.holdingsintel.com/stocks/BAP
+2026-Q3,2026-09-30,issuer_level_merged,0000936340,233331107,233331107|233331826|233331859,DTE,DTE Energy Company,299,10,150,126,18,92,6,55,27,10,,19370616682,0,0,1,https://www.holdingsintel.com/stocks/DTE
+2026-Q3,2026-09-30,issuer_level_merged,0001802768,G7709Q104,G7709Q104,RPRX,Royalty Pharma plc,283,27,143,104,6,100,13,47,36,4,,19363553738,0,0,1,https://www.holdingsintel.com/stocks/RPRX
+2026-Q3,2026-09-30,issuer_level_merged,0000072741,30040W108,30040W108,ES,Eversource Energy,330,16,174,125,9,104,11,51,35,6,,19259226180,0,0,1,https://www.holdingsintel.com/stocks/ES
+2026-Q3,2026-09-30,cusip,,693506107,693506107,PPG,"PPG Industries, Inc.",335,21,161,139,9,105,10,47,40,6,,19231855500,0,0,1,https://www.holdingsintel.com/stocks/PPG
+2026-Q3,2026-09-30,issuer_level_merged,0001665918,912008109,912008109,USFD,US Foods Holding Corp.,250,13,112,109,14,80,7,28,39,7,,19084879232,0,0,0,https://www.holdingsintel.com/stocks/USFD
+2026-Q3,2026-09-30,issuer_level_merged,0001524472,98419M100,98419M100,XYL,Xylem Inc.,340,18,140,174,12,112,11,42,56,6,,19065765133,0,0,0,https://www.holdingsintel.com/stocks/XYL
+2026-Q3,2026-09-30,issuer_level_merged,0000815097,G2004J103,G2004J103,CCL,Carnival Corporation Ltd.,316,28,139,145,23,86,15,37,30,11,,18994608870,0,0,1,https://www.holdingsintel.com/stocks/CCL
+2026-Q3,2026-09-30,issuer_level_merged,0000822416,745867101,745867101,PHM,"PulteGroup, Inc.",326,14,159,141,11,107,8,48,42,6,,18930897032,0,0,1,https://www.holdingsintel.com/stocks/PHM
+2026-Q3,2026-09-30,issuer_level_merged,0000811156,125896100,125896100|125896837|125896845,CMS,CMS Energy Corporation,296,14,167,105,14,90,10,44,31,8,,18899721706,1,0,2,https://www.holdingsintel.com/stocks/CMS
+2026-Q3,2026-09-30,issuer_level_merged,0000943819,761152107,761152107,RMD,ResMed Inc.,304,13,116,168,21,84,7,35,39,15,,18780013264,0,0,0,https://www.holdingsintel.com/stocks/RMD
+2026-Q3,2026-09-30,issuer_level_merged,0000029989,681919106,681919106,OMC,Omnicom Group Inc.,326,12,130,166,9,105,6,45,43,5,,18702174383,0,0,1,https://www.holdingsintel.com/stocks/OMC
+2026-Q3,2026-09-30,issuer_level_merged,0001493594,55405Y100,55405Y100,MTSI,"MACOM Technology Solutions Holdings, Inc.",271,21,142,100,19,88,12,46,26,8,,18698439145,0,0,1,https://www.holdingsintel.com/stocks/MTSI
+2026-Q3,2026-09-30,issuer_level_merged,0001967680,92338C103,92338C103,VLTO,Veralto Corp,333,8,159,158,9,115,5,55,50,4,,18579016141,0,0,1,https://www.holdingsintel.com/stocks/VLTO
+2026-Q3,2026-09-30,issuer_level_merged,0001442145,92345Y106,92345Y106,VRSK,"Verisk Analytics, Inc.",344,17,159,156,15,125,9,62,44,8,,18546559021,0,0,1,https://www.holdingsintel.com/stocks/VRSK
+2026-Q3,2026-09-30,issuer_level_merged,0000313927,171340102,171340102,CHD,"Church & Dwight Company, Inc.",332,18,139,162,11,104,8,48,44,8,,18510559226,0,0,1,https://www.holdingsintel.com/stocks/CHD
+2026-Q3,2026-09-30,issuer_level_merged,0002058873,74743L100,74743L100,Q,"Qnity Electronics, Inc.",345,7,162,164,20,120,4,62,47,12,,18461196759,1,0,2,https://www.holdingsintel.com/stocks/Q
+2026-Q3,2026-09-30,issuer_level_merged,0000051253,459506101,459506101,IFF,"International Flavors & Fragrances, Inc.",292,12,145,117,5,90,3,43,36,5,,18378238537,0,0,1,https://www.holdingsintel.com/stocks/IFF
+2026-Q3,2026-09-30,issuer_level_merged,0000900075,217204106,217204106,CPRT,"Copart, Inc.",337,21,118,190,15,113,12,44,51,7,,18363460341,0,0,0,https://www.holdingsintel.com/stocks/CPRT
+2026-Q3,2026-09-30,issuer_level_merged,0001560385,531229755,530322106|530718105|531229755|531229771|531229854|531229870,FWONK,Liberty Media Corporation,280,18,138,108,12,100,5,48,39,6,,18324378874,0,0,1,https://www.holdingsintel.com/stocks/FWONK
+2026-Q3,2026-09-30,issuer_level_merged,0001113169,74144T108,74144T108,TROW,"T. Rowe Price Group, Inc.",317,11,158,133,7,95,6,45,36,5,,18294742559,0,0,1,https://www.holdingsintel.com/stocks/TROW
+2026-Q3,2026-09-30,issuer_level_merged,0001757898,G8473T100,G8473T100,STE,STERIS plc,308,17,137,140,12,100,4,44,44,8,,18211938130,0,0,0,https://www.holdingsintel.com/stocks/STE
+2026-Q3,2026-09-30,issuer_level_merged,0000075677,695156109,695156109,PKG,Packaging Corporation of America,308,15,142,137,7,96,9,42,40,3,,18080097220,0,0,1,https://www.holdingsintel.com/stocks/PKG
+2026-Q3,2026-09-30,issuer_level_merged,0001281761,7591EP100,7591EP100|7591EP704|7591EP860|7591EP886,RF,Regions Financial Corporation,317,16,162,129,21,100,10,32,51,11,,18012145178,0,0,0,https://www.holdingsintel.com/stocks/RF
+2026-Q3,2026-09-30,issuer_level_merged,0001119639,71654V408,71654V101|71654V408,PBR,Petroleo Brasileiro S.A. Petrobras,235,24,118,75,9,74,10,29,28,4,,17993900284,0,0,1,https://www.holdingsintel.com/stocks/PBR
+2026-Q3,2026-09-30,issuer_level_merged,0000047111,427866108,427866108,HSY,The Hershey Company,340,11,149,168,20,104,5,47,45,11,,17960042663,0,0,0,https://www.holdingsintel.com/stocks/HSY
+2026-Q3,2026-09-30,issuer_level_merged,0000726958,147528103,147528103,CASY,"Caseys General Stores, Inc.",322,18,148,148,22,106,15,43,44,14,,17922833467,0,0,0,https://www.holdingsintel.com/stocks/CASY
+2026-Q3,2026-09-30,issuer_level_merged,0001635088,G76279101,G76279101,ROIV,Roivant Sciences Ltd.,234,33,128,70,20,70,9,30,29,13,,17905960633,0,0,0,https://www.holdingsintel.com/stocks/ROIV
+2026-Q3,2026-09-30,issuer_level_merged,0000092380,844741108,844741108,LUV,Southwest Airlines Company,277,13,140,114,18,66,4,32,26,12,,17902175774,0,0,0,https://www.holdingsintel.com/stocks/LUV
+2026-Q3,2026-09-30,issuer_level_merged,0001713445,75734B100,75734B100,RDDT,"Reddit, Inc.",329,39,183,95,18,105,12,53,33,12,,17869979930,0,0,1,https://www.holdingsintel.com/stocks/RDDT
+2026-Q3,2026-09-30,issuer_level_merged,0001097362,866796105,866796105|866796956,SLF,Sun Life Financial Inc.,206,9,109,77,9,51,5,19,24,3,,17374560352,0,0,0,https://www.holdingsintel.com/stocks/SLF
+2026-Q3,2026-09-30,issuer_level_merged,0000827052,281020107,281020107,EIX,Edison International,308,15,140,144,18,92,6,48,37,8,,17319444703,0,0,1,https://www.holdingsintel.com/stocks/EIX
+2026-Q3,2026-09-30,issuer_level_merged,0000091576,493267108,493267108|493267843|493267876,KEY,KeyCorp,309,9,132,153,12,95,4,46,40,5,,17158804724,0,0,1,https://www.holdingsintel.com/stocks/KEY
+2026-Q3,2026-09-30,issuer_level_merged,0000070318,88033G407,88033G100|88033G407,THC,Tenet Healthcare Corporation,279,32,98,139,10,88,16,25,43,5,,17076171617,0,0,0,https://www.holdingsintel.com/stocks/THC
+2026-Q3,2026-09-30,issuer_level_merged,0001166003,983793100,983793100,XPO,"XPO, Inc.",303,22,138,124,9,109,9,49,46,4,,16956903599,0,0,1,https://www.holdingsintel.com/stocks/XPO
+2026-Q3,2026-09-30,issuer_level_merged,0000920760,526057104,526057104|526057302,LEN,Lennar Corporation,306,13,132,150,17,96,10,41,39,8,,16834934287,0,0,1,https://www.holdingsintel.com/stocks/LEN
+2026-Q3,2026-09-30,issuer_level_merged,0001820953,00827B106,00827B106,AFRM,"Affirm Holdings, Inc.",274,28,145,87,13,89,10,44,31,7,,16790906496,0,0,1,https://www.holdingsintel.com/stocks/AFRM
+2026-Q3,2026-09-30,issuer_level_merged,0001792044,92556V106,92556V106,VTRS,Viatris Inc.,302,17,158,117,10,89,11,37,34,7,,16743972064,0,0,1,https://www.holdingsintel.com/stocks/VTRS
+2026-Q3,2026-09-30,issuer_level_merged,0001013871,629377508,629377508,NRG,"NRG Energy, Inc.",316,18,155,135,25,90,8,42,35,16,,16662442193,0,0,0,https://www.holdingsintel.com/stocks/NRG
+2026-Q3,2026-09-30,issuer_level_merged,0001375365,86800U302,86800U302,SMCI,"Super Micro Computer, Inc.",314,21,184,103,8,76,7,50,19,2,,16541421929,0,0,1,https://www.holdingsintel.com/stocks/SMCI
+2026-Q3,2026-09-30,issuer_level_merged,0001276187,29273V100,29273V100,ET,ENERGY TRANSFER L P,187,5,103,69,2,44,0,23,13,0,,16473286307,2,0,2,https://www.holdingsintel.com/stocks/ET
+2026-Q3,2026-09-30,issuer_level_merged,0001773383,268150109,268150109,DT,"Dynatrace, Inc.",268,32,101,123,18,92,13,28,46,11,,16439819203,0,2,1,https://www.holdingsintel.com/stocks/DT
+2026-Q3,2026-09-30,issuer_level_merged,0001114448,66987V109,66987V109,NVS,Novartis AG,239,11,114,107,12,82,3,31,42,6,,16363276218,0,0,0,https://www.holdingsintel.com/stocks/NVS
+2026-Q3,2026-09-30,issuer_level_merged,0000020286,172062101,172062101,CINF,Cincinnati Financial Corporation,299,15,137,139,14,85,11,35,37,10,,16358782797,1,0,1,https://www.holdingsintel.com/stocks/CINF
+2026-Q3,2026-09-30,issuer_level_merged,0001659166,34959J108,34959J108,FTV,Fortive Corporation,275,9,102,150,22,83,5,31,42,12,,16337959824,0,0,0,https://www.holdingsintel.com/stocks/FTV
+2026-Q3,2026-09-30,cusip,,37940X102,37940X102,GPN,Global Payments Inc.,310,20,134,142,6,96,11,41,37,1,,16244490179,0,0,1,https://www.holdingsintel.com/stocks/GPN
+2026-Q3,2026-09-30,issuer_level_merged,0000895126,165167735,165167735,EXE,Expand Energy Corporation,298,18,120,154,22,95,9,35,49,8,,15997030364,0,0,0,https://www.holdingsintel.com/stocks/EXE
+2026-Q3,2026-09-30,issuer_level_merged,0000216228,45073V108,45073V108|450912100,ITT,ITT Inc.,267,21,110,118,20,80,9,29,36,10,,15968782039,1,0,1,https://www.holdingsintel.com/stocks/ITT
+2026-Q3,2026-09-30,issuer_level_merged,0000701818,496902404,496902404,KGC,Kinross Gold Corporation,240,6,124,101,14,70,1,32,33,4,,15926179507,0,0,0,https://www.holdingsintel.com/stocks/KGC
+2026-Q3,2026-09-30,issuer_level_merged,0001579298,122017106,122017106,BURL,"Burlington Stores, Inc.",281,15,104,148,25,87,10,30,43,10,,15884839388,0,0,0,https://www.holdingsintel.com/stocks/BURL
+2026-Q3,2026-09-30,issuer_level_merged,0001402057,12514G108,12514G108,CDW,CDW Corporation,296,18,124,142,18,91,7,40,38,8,,15848239853,0,0,1,https://www.holdingsintel.com/stocks/CDW
+2026-Q3,2026-09-30,issuer_level_merged,0000855658,518415104,518415104,LSCC,Lattice Semiconductor Corporation,257,20,143,85,12,92,12,46,31,5,,15846942646,0,0,1,https://www.holdingsintel.com/stocks/LSCC
+2026-Q3,2026-09-30,issuer_level_merged,0000091440,833034101,833034101,SNA,Snap-On Incorporated,316,8,149,147,8,91,4,43,38,7,,15705440259,0,0,1,https://www.holdingsintel.com/stocks/SNA
+2026-Q3,2026-09-30,issuer_level_merged,0000017843,144285103,144285103,CRS,Carpenter Technology Corporation,306,40,126,131,18,102,22,39,36,14,,15703766332,0,0,1,https://www.holdingsintel.com/stocks/CRS
+2026-Q3,2026-09-30,issuer_level_merged,0000764478,086516101,086516101,BBY,"Best Buy Co., Inc.",312,27,154,122,12,89,13,44,28,7,,15653426352,0,0,1,https://www.holdingsintel.com/stocks/BBY
+2026-Q3,2026-09-30,issuer_level_merged,0001618732,67059N108,67059N108,NTNX,"Nutanix, Inc.",244,19,120,94,12,77,9,30,35,5,,15636749362,0,0,0,https://www.holdingsintel.com/stocks/NTNX
+2026-Q3,2026-09-30,issuer_level_merged,0001111711,65473P105,65473P105|65473P600,NI,NiSource Inc,302,13,148,133,17,103,8,45,46,9,,15587819352,0,0,0,https://www.holdingsintel.com/stocks/NI
+2026-Q3,2026-09-30,issuer_level_merged,0001711269,30034W106,30034W106,EVRG,"Evergy, Inc.",290,7,150,124,13,96,5,42,46,5,,15560194001,1,0,1,https://www.holdingsintel.com/stocks/EVRG
+2026-Q3,2026-09-30,issuer_level_merged,0001000184,803054204,803054204,SAP,SAP SE,238,29,126,74,9,79,13,39,21,3,,15504756040,0,0,1,https://www.holdingsintel.com/stocks/SAP
+2026-Q3,2026-09-30,issuer_level_merged,0000026324,231561101,231561101,CW,Curtiss-Wright Corporation,323,23,124,165,17,112,15,38,52,9,,15475471386,1,0,1,https://www.holdingsintel.com/stocks/CW
+2026-Q3,2026-09-30,issuer_level_merged,0000920522,297178105,297178105,ESS,"Essex Property Trust, Inc.",269,13,143,104,14,70,5,38,26,8,,15451666818,0,0,1,https://www.holdingsintel.com/stocks/ESS
+2026-Q3,2026-09-30,issuer_level_merged,0001713683,98980G102,98980G102,ZS,"Zscaler, Inc.",300,37,143,115,15,88,19,36,33,5,,15442375853,0,0,1,https://www.holdingsintel.com/stocks/ZS
+2026-Q3,2026-09-30,issuer_level_merged,0000051434,460146103,460146103,IP,International Paper Company,301,18,142,130,20,81,10,38,30,8,,15437485635,0,0,1,https://www.holdingsintel.com/stocks/IP
+2026-Q3,2026-09-30,issuer_level_merged,0001049502,55306N104,55306N104,MKSI,MKS Inc.,276,19,139,102,20,92,13,47,27,9,,15417655141,0,0,1,https://www.holdingsintel.com/stocks/MKSI
+2026-Q3,2026-09-30,issuer_level_merged,0001126328,74251V102,74251V102,PFG,Principal Financial Group Inc,300,9,144,133,16,88,5,42,34,6,,15381726748,0,0,1,https://www.holdingsintel.com/stocks/PFG
+2026-Q3,2026-09-30,issuer_level_merged,0000916365,892356106,892356106,TSCO,Tractor Supply Company,322,12,142,157,21,101,7,44,43,11,,15284282118,3,0,1,https://www.holdingsintel.com/stocks/TSCO
+2026-Q3,2026-09-30,issuer_level_merged,0001428439,77543R102,77543R102,ROKU,"Roku, Inc.",283,19,112,140,18,87,6,37,36,8,,15275953547,0,0,0,https://www.holdingsintel.com/stocks/ROKU
+2026-Q3,2026-09-30,issuer_level_merged,0001996862,H11356104,H11356104,BG,Bunge Limited,284,10,147,113,12,84,5,44,30,4,,15272224279,1,0,2,https://www.holdingsintel.com/stocks/BG
+2026-Q3,2026-09-30,issuer_level_merged,0001324404,125269100,125269100,CF,"CF Industries Holdings, Inc.",326,15,143,160,12,101,4,40,51,10,,15239191347,0,0,0,https://www.holdingsintel.com/stocks/CF
+2026-Q3,2026-09-30,issuer_level_merged,0000085535,780287108,780287108,RGLD,"Royal Gold, Inc.",277,27,117,117,15,83,12,25,37,7,,15223889130,0,0,0,https://www.holdingsintel.com/stocks/RGLD
+2026-Q3,2026-09-30,issuer_level_merged,0001303523,110448107,110448107,BTI,"British American Tobacco Industries, p.l.c.",209,16,115,71,17,62,7,32,18,8,,15190028006,0,0,1,https://www.holdingsintel.com/stocks/BTI
+2026-Q3,2026-09-30,issuer_level_merged,0001274494,336433107,336433107,FSLR,"First Solar, Inc.",320,14,171,125,21,91,3,49,35,7,,15187070830,0,0,1,https://www.holdingsintel.com/stocks/FSLR
+2026-Q3,2026-09-30,issuer_level_merged,0001136869,98956P102,98956P102,ZBH,"Zimmer Biomet Holdings, Inc.",316,20,126,151,6,108,14,33,50,5,,15132985511,0,0,0,https://www.holdingsintel.com/stocks/ZBH
+2026-Q3,2026-09-30,issuer_level_merged,0000031791,714046109,714046109,RVTY,"Revvity, Inc.",254,31,121,88,11,74,18,27,25,6,,15105288581,0,0,1,https://www.holdingsintel.com/stocks/RVTY
+2026-Q3,2026-09-30,issuer_level_merged,0001136893,31620M106,31620M106,FIS,"Fidelity National Information Services, Inc.",301,8,139,140,21,99,5,38,47,7,,15102963716,1,0,1,https://www.holdingsintel.com/stocks/FIS
+2026-Q3,2026-09-30,issuer_level_merged,0000929008,95082P105,95082P105,WCC,"WESCO International, Inc.",264,21,120,112,12,86,12,29,42,8,,15003164807,1,0,1,https://www.holdingsintel.com/stocks/WCC
+2026-Q3,2026-09-30,issuer_level_merged,0000877212,989207105,989207105,ZBRA,Zebra Technologies Corporation,291,39,106,138,17,88,15,31,40,8,,14980104843,0,0,0,https://www.holdingsintel.com/stocks/ZBRA
+2026-Q3,2026-09-30,issuer_level_merged,0001043277,12541W209,12541W209,CHRW,"C.H. Robinson Worldwide, Inc.",324,15,129,166,7,100,6,40,51,6,,14971418242,0,0,0,https://www.holdingsintel.com/stocks/CHRW
+2026-Q3,2026-09-30,issuer_level_merged,0001383312,11133T103,11133T103,BR,"Broadridge Financial Solutions, Inc.",326,14,157,151,12,103,6,46,50,9,,14939135730,0,0,0,https://www.holdingsintel.com/stocks/BR
+2026-Q3,2026-09-30,issuer_level_merged,0000832101,45167R104,45167R104,IEX,IDEX Corporation,309,16,159,120,5,108,9,51,41,3,,14929623839,0,0,1,https://www.holdingsintel.com/stocks/IEX
+2026-Q3,2026-09-30,issuer_level_merged,0001177394,87162W100,87162W100,SNX,TD SYNNEX Corporation,279,24,145,100,14,91,7,42,38,7,,14904060258,0,0,1,https://www.holdingsintel.com/stocks/SNX
+2026-Q3,2026-09-30,issuer_level_merged,0000079282,115236101,115236101,BRO,"Brown & Brown, Inc.",293,17,133,132,15,95,9,45,36,11,,14862368564,0,0,1,https://www.holdingsintel.com/stocks/BRO
+2026-Q3,2026-09-30,issuer_level_merged,0001585521,98980L101,98980L101,ZM,"Zoom Communications, Inc.",291,8,153,121,15,85,3,51,27,6,,14835647347,0,0,1,https://www.holdingsintel.com/stocks/ZM
+2026-Q3,2026-09-30,issuer_level_merged,0001069157,27579R104,27579R104,EWBC,"East West Bancorp, Inc.",265,11,128,107,6,87,5,42,34,2,,14768950610,0,0,1,https://www.holdingsintel.com/stocks/EWBC
+2026-Q3,2026-09-30,issuer_level_merged,0001590364,G3730V105,G3730V105,FTAI,FTAI Aviation Ltd.,245,12,111,113,42,73,7,33,29,20,,14758801857,1,0,1,https://www.holdingsintel.com/stocks/FTAI
+2026-Q3,2026-09-30,issuer_level_merged,0000033185,294429105,294429105,EFX,"Equifax, Inc.",310,12,135,153,15,98,5,45,43,11,,14700361802,0,0,0,https://www.holdingsintel.com/stocks/EFX
+2026-Q3,2026-09-30,issuer_level_merged,0000108312,980745103,980745103,WWD,"Woodward, Inc.",281,21,106,144,28,97,12,33,46,14,,14695576819,0,0,0,https://www.holdingsintel.com/stocks/WWD
+2026-Q3,2026-09-30,issuer_level_merged,0000088941,816850101,816850101,SMTC,Semtech Corporation,271,29,127,106,12,93,13,41,39,7,,14686329430,0,0,1,https://www.holdingsintel.com/stocks/SMTC
+2026-Q3,2026-09-30,issuer_level_merged,0001034054,78410G104,78388J106|78410G104,SBAC,SBA Communications Corporation,292,11,145,122,19,93,6,39,42,13,,14679776660,0,0,0,https://www.holdingsintel.com/stocks/SBAC
+2026-Q3,2026-09-30,issuer_level_merged,0002021728,15675D103,15675D103,CBRS,Cerebras Systems Inc.,214,62,106,35,19,65,20,25,16,12,,14670809380,0,0,1,https://www.holdingsintel.com/stocks/CBRS
+2026-Q3,2026-09-30,issuer_level_merged,0001957132,G8068L108,G8068L108,SN,"SharkNinja, Inc.",251,30,140,76,23,84,15,31,36,9,,14652794595,0,0,1,https://www.holdingsintel.com/stocks/SN
+2026-Q3,2026-09-30,issuer_level_merged,0001650107,G25839104,G25839104,CCEP,Coca-Cola Europacific Partners plc,266,15,134,106,12,76,5,29,36,7,,14633432459,0,0,0,https://www.holdingsintel.com/stocks/CCEP
+2026-Q3,2026-09-30,issuer_level_merged,0000861884,759509102,759509102,RS,"Reliance, Inc.",283,15,134,117,14,91,9,42,32,5,,14625623610,0,0,1,https://www.holdingsintel.com/stocks/RS
+2026-Q3,2026-09-30,issuer_level_merged,0001834584,22266T109,22266T109,CPNG,"Coupang, Inc.",218,16,89,101,23,73,7,30,28,12,,14606989493,0,0,0,https://www.holdingsintel.com/stocks/CPNG
+2026-Q3,2026-09-30,issuer_level_merged,0000352541,018802108,018802108,LNT,Alliant Energy Corporation,277,8,139,117,21,89,6,36,41,11,,14599996758,0,0,0,https://www.holdingsintel.com/stocks/LNT
+2026-Q3,2026-09-30,issuer_level_merged,0000898174,759351604,759351604|759351885,RGA,"Reinsurance Group of America, Incorporated",261,22,136,91,7,85,9,38,34,1,,14591439073,0,0,1,https://www.holdingsintel.com/stocks/RGA
+2026-Q3,2026-09-30,issuer_level_merged,0000004127,83088M102,83088M102,SWKS,"Skyworks Solutions, Inc.",273,25,105,136,17,75,12,27,35,9,,14476941935,0,0,0,https://www.holdingsintel.com/stocks/SWKS
+2026-Q3,2026-09-30,issuer_level_merged,0000016918,21036P108,21036P108,STZ,"Constellation Brands, Inc.",319,11,176,120,15,94,4,58,26,9,,14426447126,0,0,1,https://www.holdingsintel.com/stocks/STZ
+2026-Q3,2026-09-30,issuer_level_merged,0001100682,159864107,159864107,CRL,"Charles River Laboratories International, Inc.",277,31,99,136,8,91,17,31,41,4,,14415871643,1,0,2,https://www.holdingsintel.com/stocks/CRL
+2026-Q3,2026-09-30,issuer_level_merged,0001751788,260557103,260557103,DOW,Dow Inc.,339,14,146,168,8,96,7,36,46,5,,14343770431,0,0,0,https://www.holdingsintel.com/stocks/DOW
+2026-Q3,2026-09-30,issuer_level_merged,0001658566,71424F105,71424F105,PR,Permian Resources Corporation,252,20,134,86,8,82,6,40,33,6,,14313375377,0,0,1,https://www.holdingsintel.com/stocks/PR
+2026-Q3,2026-09-30,issuer_level_merged,0001943896,781154109,781154109,RBRK,"Rubrik, Inc.",254,36,121,89,20,82,19,33,28,10,,14296988222,0,0,1,https://www.holdingsintel.com/stocks/RBRK
+2026-Q3,2026-09-30,issuer_level_merged,0001086222,00971T101,00971T101,AKAM,"Akamai Technologies, Inc.",300,17,130,141,17,86,8,32,40,8,,14268527633,0,0,0,https://www.holdingsintel.com/stocks/AKAM
+2026-Q3,2026-09-30,issuer_level_merged,0001167379,H01301128,00BJT1GR5|H01301128,ALC,Alcon Inc.,229,17,86,114,10,73,8,25,30,1,,14208521133,0,0,1,https://www.holdingsintel.com/stocks/ALC
+2026-Q3,2026-09-30,issuer_level_merged,0001378789,N00985106,N00985106,AER,AerCap Holdings N.V.,271,19,135,105,21,91,10,42,32,13,,14177185562,0,0,1,https://www.holdingsintel.com/stocks/AER
+2026-Q3,2026-09-30,issuer_level_merged,0000728535,445658107,445658107,JBHT,"J.B. Hunt Transport Services, Inc.",312,18,154,129,12,105,11,50,41,4,,14111715020,0,0,1,https://www.holdingsintel.com/stocks/JBHT
+2026-Q3,2026-09-30,issuer_level_merged,0001811074,88262P102,88262P102,TPL,Texas Pacific Land Corporation,280,10,134,116,17,78,6,33,28,7,,14099181675,1,0,2,https://www.holdingsintel.com/stocks/TPL
+2026-Q3,2026-09-30,issuer_level_merged,0001745201,G93A5A101,G93A5A101,VIK,Viking Holdings Ltd,223,26,98,93,27,71,13,28,29,13,,14094528542,0,0,0,https://www.holdingsintel.com/stocks/VIK
+2026-Q3,2026-09-30,issuer_level_merged,0000049938,453038408,453038408|453038960,IMO,Imperial Oil Limited,191,19,97,64,6,51,12,18,17,4,,14094000795,0,0,1,https://www.holdingsintel.com/stocks/IMO
+2026-Q3,2026-09-30,issuer_level_merged,0000217410,904767803,904767803,UL,Unilever PLC,221,8,117,85,14,73,4,29,31,6,,14055653962,0,0,0,https://www.holdingsintel.com/stocks/UL
+2026-Q3,2026-09-30,issuer_level_merged,0001581280,90184D100,90184D100,TWST,Twist Bioscience Corporation,209,40,89,77,11,68,13,25,29,8,,14022209237,0,0,1,https://www.holdingsintel.com/stocks/TWST
+2026-Q3,2026-09-30,issuer_level_merged,0001001838,84265V105,84265V105,SCCO,Southern Copper Corporation,279,15,158,105,14,82,7,50,24,7,,13846327871,0,0,1,https://www.holdingsintel.com/stocks/SCCO
+2026-Q3,2026-09-30,issuer_level_merged,0001131399,37733W204,37733W204|G3910J179,GSK,GSK plc,208,12,114,71,13,64,7,31,19,3,,13839573577,0,0,1,https://www.holdingsintel.com/stocks/GSK
+2026-Q3,2026-09-30,issuer_level_merged,0000040987,372460105,372460105,GPC,Genuine Parts Company,315,14,132,153,9,96,9,29,49,5,,13745802467,0,0,0,https://www.holdingsintel.com/stocks/GPC
+2026-Q3,2026-09-30,issuer_level_merged,0001451809,82982T106,82982T106,SITM,SiTime Corporation,246,24,123,90,26,87,8,33,42,13,,13679490972,0,1,1,https://www.holdingsintel.com/stocks/SITM
+2026-Q3,2026-09-30,issuer_level_merged,0001748790,G0250X149,G0250X107|G0250X149,AMCR,Amcor plc,262,15,139,94,11,71,6,30,27,7,,13653184223,0,0,1,https://www.holdingsintel.com/stocks/AMCR
+2026-Q3,2026-09-30,issuer_level_merged,0001070750,44107P104,44107P104,HST,"Host Hotels & Resorts, Inc.",287,17,160,100,20,89,8,46,33,13,,13647656098,0,0,1,https://www.holdingsintel.com/stocks/HST
+2026-Q3,2026-09-30,issuer_level_merged,0001642896,79589L106,79589L106,IOT,Samsara Inc.,255,25,115,103,12,84,14,34,31,8,,13531626193,0,0,1,https://www.holdingsintel.com/stocks/IOT
+2026-Q3,2026-09-30,issuer_level_merged,0001324948,75524B104,75524B104,RBC,RBC Bearings Incorporated,261,14,104,132,17,89,8,38,40,9,,13379828028,0,0,0,https://www.holdingsintel.com/stocks/RBC
+2026-Q3,2026-09-30,issuer_level_merged,0001408710,G3323L100,G3323L100,FN,Fabrinet,288,15,129,131,35,93,6,41,41,19,,13363355951,0,0,0,https://www.holdingsintel.com/stocks/FN
+2026-Q3,2026-09-30,issuer_level_merged,0000215466,192108504,192108504,CDE,"Coeur Mining, Inc.",278,26,130,116,21,73,5,36,30,12,,13316196153,0,0,0,https://www.holdingsintel.com/stocks/CDE
+2026-Q3,2026-09-30,issuer_level_merged,0001666175,349553107,349553107,FTS,Fortis Inc.,175,11,99,53,12,50,6,19,19,6,,13281658218,0,0,0,https://www.holdingsintel.com/stocks/FTS
+2026-Q3,2026-09-30,issuer_level_merged,0001061219,293792107,293792107,EPD,Enterprise Products Partners L.P.,197,7,91,85,3,55,1,14,29,0,,13258983505,0,0,0,https://www.holdingsintel.com/stocks/EPD
+2026-Q3,2026-09-30,issuer_level_merged,0000822818,184496107,184496107,CLH,"Clean Harbors, Inc.",270,18,128,108,13,91,8,33,47,9,,13257912593,0,0,0,https://www.holdingsintel.com/stocks/CLH
+2026-Q3,2026-09-30,issuer_level_merged,0001046102,74935Q107,74935Q107|74935Q958,RBA,"RB Global, Inc.",216,11,71,123,22,68,5,21,37,6,,13203574836,2,0,1,https://www.holdingsintel.com/stocks/RBA
+2026-Q3,2026-09-30,issuer_level_merged,0000906163,62944T105,62944T105,NVR,"NVR, Inc.",290,12,121,138,18,88,7,39,32,10,,13196395801,1,0,2,https://www.holdingsintel.com/stocks/NVR
+2026-Q3,2026-09-30,issuer_level_merged,0001232524,G50871105,G50871105,JAZZ,Jazz Pharmaceuticals plc,253,19,137,87,14,80,7,37,34,5,,13045584489,0,0,1,https://www.holdingsintel.com/stocks/JAZZ
+2026-Q3,2026-09-30,issuer_level_merged,0001792580,69047Q102,69047Q102,OVV,Ovintiv Inc.,253,27,120,93,13,77,10,32,30,8,,12981667513,0,0,1,https://www.holdingsintel.com/stocks/OVV
+2026-Q3,2026-09-30,issuer_level_merged,0001489393,N53745100,N53745100,LYB,LyondellBasell Industries NV,294,15,141,130,16,81,7,32,38,8,,12954093493,0,0,0,https://www.holdingsintel.com/stocks/LYB
+2026-Q3,2026-09-30,issuer_level_merged,0001687229,46187W107,46187W107,INVH,Invitation Homes Inc.,278,12,130,121,16,93,6,48,33,7,,12930138769,0,0,1,https://www.holdingsintel.com/stocks/INVH
+2026-Q3,2026-09-30,issuer_level_merged,0000040704,370334104,370334104,GIS,"General Mills, Inc.",333,15,154,154,18,100,12,37,46,10,,12917633283,0,0,0,https://www.holdingsintel.com/stocks/GIS
+2026-Q3,2026-09-30,issuer_level_merged,0001546066,706327103,706327103|706327954,PBA,Pembina Pipeline Corp.,194,9,99,78,8,49,5,19,23,4,,12899244488,0,0,0,https://www.holdingsintel.com/stocks/PBA
+2026-Q3,2026-09-30,issuer_level_merged,0001651308,07725L102,07725L102,ONC,BeOne Medicines Ltd.,159,14,89,48,9,55,6,25,18,1,,12885198132,0,0,1,https://www.holdingsintel.com/stocks/ONC
+2026-Q3,2026-09-30,issuer_level_merged,0001402436,78467J100,78467J100,SSNC,"SS&C Technologies Holdings, Inc.",279,12,137,118,11,89,3,43,38,8,,12848508360,0,0,0,https://www.holdingsintel.com/stocks/SSNC
+2026-Q3,2026-09-30,issuer_level_merged,0001915657,403949100,403949100,DINO,HF Sinclair Corporation,272,37,127,103,10,81,15,29,34,6,,12826932085,1,0,2,https://www.holdingsintel.com/stocks/DINO
+2026-Q3,2026-09-30,issuer_level_merged,0001618673,71377A103,71377A103,PFGC,Performance Food Group Company,228,21,98,96,17,75,5,35,32,5,,12814234494,0,0,1,https://www.holdingsintel.com/stocks/PFGC
+2026-Q3,2026-09-30,issuer_level_merged,0000939767,30161Q104,30161Q104,EXEL,"Exelixis, Inc.",266,7,116,126,12,80,5,28,40,7,,12793313400,0,0,0,https://www.holdingsintel.com/stocks/EXEL
+2026-Q3,2026-09-30,issuer_level_merged,0001103838,45104G104,45104G104,IBN,ICICI Bank Limited,213,18,107,77,18,72,9,37,21,10,,12762979414,0,0,1,https://www.holdingsintel.com/stocks/IBN
+2026-Q3,2026-09-30,issuer_level_merged,0000704532,683344105,683344105,ONTO,Onto Innovation Inc.,265,15,114,123,20,92,9,38,41,5,,12635761672,0,0,1,https://www.holdingsintel.com/stocks/ONTO
+2026-Q3,2026-09-30,issuer_level_merged,0001096343,570535104,570535104,MKL,Markel Group Inc.,302,10,152,121,12,100,5,47,42,9,,12609925823,0,0,1,https://www.holdingsintel.com/stocks/MKL
+2026-Q3,2026-09-30,issuer_level_merged,0000313807,055622104,055622104,BP,BP p.l.c.,236,14,109,107,5,72,7,29,30,2,,12590080762,0,0,1,https://www.holdingsintel.com/stocks/BP
+2026-Q3,2026-09-30,issuer_level_merged,0001841666,03743Q108,03743Q108,APA,APA Corporation,288,17,122,140,13,80,6,28,41,10,,12579907053,0,0,0,https://www.holdingsintel.com/stocks/APA
+2026-Q3,2026-09-30,issuer_level_merged,0001666700,26614N201,26614N102|26614N201,DD,"DuPont de Nemours, Inc.",325,21,140,154,15,103,11,43,45,8,,12558801600,0,0,1,https://www.holdingsintel.com/stocks/DD
+2026-Q3,2026-09-30,issuer_level_merged,0000879101,49446R109,49446R109,KIM,Kimco Realty Corporation,283,14,141,116,13,85,6,36,36,5,,12549254221,0,0,1,https://www.holdingsintel.com/stocks/KIM
+2026-Q3,2026-09-30,issuer_level_merged,0001037976,48020Q107,48020Q107,JLL,Jones Lang LaSalle Incorporated,281,23,127,116,15,104,11,47,42,8,,12540081287,0,0,1,https://www.holdingsintel.com/stocks/JLL
+2026-Q3,2026-09-30,issuer_level_merged,0001612042,K08588103,K08588103,ASND,Ascendis Pharma A/S,167,28,87,47,20,59,14,25,16,7,,12497341285,1,0,2,https://www.holdingsintel.com/stocks/ASND
+2026-Q3,2026-09-30,issuer_level_merged,0000052988,46982L108,46982L108,J,Jacobs Solutions Inc.,300,15,125,148,21,91,6,38,40,13,,12493212023,0,0,0,https://www.holdingsintel.com/stocks/J
+2026-Q3,2026-09-30,issuer_level_merged,0001582961,25402D102,25402D102,DOCN,"DigitalOcean Holdings, Inc.",233,23,125,78,19,70,9,38,21,10,,12491145860,0,0,1,https://www.holdingsintel.com/stocks/DOCN
+2026-Q3,2026-09-30,issuer_level_merged,0000914475,64125C109,64125C109,NBIX,"Neurocrine Biosciences, Inc.",302,18,159,119,16,103,10,51,37,7,,12483404603,0,0,1,https://www.holdingsintel.com/stocks/NBIX
+2026-Q3,2026-09-30,issuer_level_merged,0001668397,58506Q109,58506Q109,MEDP,"Medpace Holdings, Inc.",282,33,119,117,8,94,14,35,40,5,,12481240066,0,0,1,https://www.holdingsintel.com/stocks/MEDP
+2026-Q3,2026-09-30,issuer_level_merged,0000011544,084423102,084423102,WRB,W.R. Berkley Corporation,317,14,135,153,8,100,8,41,42,5,,12416111721,0,0,1,https://www.holdingsintel.com/stocks/WRB
+2026-Q3,2026-09-30,issuer_level_merged,0000765880,42250P103,42250P103,DOC,"Healthpeak Properties, Inc.",272,17,143,102,17,78,8,36,32,9,,12396466003,0,0,1,https://www.holdingsintel.com/stocks/DOC
+2026-Q3,2026-09-30,issuer_level_merged,0001584509,03852U106,03852U106,ARMK,Aramark,241,20,120,87,12,77,7,33,34,7,,12329118839,0,0,0,https://www.holdingsintel.com/stocks/ARMK
+2026-Q3,2026-09-30,issuer_level_merged,0001037038,751212101,751212101,RL,Ralph Lauren Corporation,299,12,145,132,16,95,8,42,40,9,,12317371686,0,0,1,https://www.holdingsintel.com/stocks/RL
+2026-Q3,2026-09-30,issuer_level_merged,0001159036,40637H109,40637H109,HALO,"Halozyme Therapeutics, Inc.",274,29,122,109,12,90,14,32,40,8,,12305822320,0,0,0,https://www.holdingsintel.com/stocks/HALO
+2026-Q3,2026-09-30,issuer_level_merged,0000072331,655663102,655663102,NDSN,Nordson Corporation,302,20,120,145,8,91,8,38,35,4,,12271756144,0,0,1,https://www.holdingsintel.com/stocks/NDSN
+2026-Q3,2026-09-30,issuer_level_merged,0001632970,398182303,398182303,AHR,"American Healthcare REIT, Inc.",233,17,147,58,16,74,6,43,21,11,,12174035830,0,0,1,https://www.holdingsintel.com/stocks/AHR
+2026-Q3,2026-09-30,issuer_level_merged,0000857005,69370C100,69370C100,PTC,PTC Inc.,298,24,133,133,12,104,10,47,44,7,,12158410355,0,0,1,https://www.holdingsintel.com/stocks/PTC
+2026-Q3,2026-09-30,issuer_level_merged,0001144967,40415F101,40415F101,HDB,HDFC Bank Limited,237,11,108,105,19,88,8,36,37,6,,12077529298,0,0,1,https://www.holdingsintel.com/stocks/HDB
+2026-Q3,2026-09-30,issuer_level_merged,0000021175,126117100,126117100,CNA,CNA Financial Corporation,138,8,63,55,8,38,3,16,16,2,,11994535537,0,0,1,https://www.holdingsintel.com/stocks/CNA
+2026-Q3,2026-09-30,issuer_level_merged,0001468522,N3168P101,N3168P101,FER,Ferrovial N.V.,178,17,86,69,21,46,6,24,14,8,,11962864037,0,0,1,https://www.holdingsintel.com/stocks/FER
+2026-Q3,2026-09-30,issuer_level_merged,0000100493,902494103,902494103,TSN,"Tyson Foods, Inc.",299,10,124,153,19,90,7,34,43,10,,11951975817,1,0,1,https://www.holdingsintel.com/stocks/TSN
+2026-Q3,2026-09-30,issuer_level_merged,0000093556,854502101,854502101,SWK,"Stanley Black & Decker, Inc.",282,21,143,112,10,77,9,37,30,5,,11942305870,0,0,1,https://www.holdingsintel.com/stocks/SWK
+2026-Q3,2026-09-30,issuer_level_merged,0001650164,888787108,888787108,TOST,"Toast, Inc.",293,32,154,94,17,96,15,41,31,9,,11896447105,0,0,1,https://www.holdingsintel.com/stocks/TOST
+2026-Q3,2026-09-30,issuer_level_merged,0000009389,058498106,058498106,BALL,Ball Corporation,305,12,124,156,16,95,6,35,48,7,,11894131906,0,0,0,https://www.holdingsintel.com/stocks/BALL
+2026-Q3,2026-09-30,issuer_level_merged,0001048268,44951W106,44951W106,IESC,"IES Holdings, Inc.",192,26,148,18,24,51,8,15,5,12,,11893751164,0,0,1,https://www.holdingsintel.com/stocks/IESC
+2026-Q3,2026-09-30,issuer_level_merged,0001810806,91332U101,91332U101,U,Unity Software Inc.,254,37,123,84,8,74,16,30,27,0,,11893272585,0,0,1,https://www.holdingsintel.com/stocks/U
+2026-Q3,2026-09-30,issuer_level_merged,0000730272,759916109,759916109,RGEN,Repligen Corporation,227,28,117,67,15,80,11,43,23,8,,11882238348,0,0,1,https://www.holdingsintel.com/stocks/RGEN
+2026-Q3,2026-09-30,issuer_level_merged,0001206264,88023U101,88023U101,SGI,Somnigroup International Inc.,222,16,144,60,22,69,8,35,25,12,,11869359586,1,0,2,https://www.holdingsintel.com/stocks/SGI
+2026-Q3,2026-09-30,cusip,,31946M103,31946M103,FCNCA,"First Citizens BancShares, Inc.",255,17,108,106,11,72,3,34,25,8,,11851679485,0,0,1,https://www.holdingsintel.com/stocks/FCNCA
+2026-Q3,2026-09-30,cusip,,59522J103,59522J103,MAA,"Mid-America Apartment Communities, Inc.",301,17,114,151,9,93,12,33,40,4,,11813276996,0,0,1,https://www.holdingsintel.com/stocks/MAA
+2026-Q3,2026-09-30,issuer_level_merged,0001552033,89400J107,89400J107,TRU,TransUnion,248,21,99,115,14,80,9,33,33,9,,11783547839,0,0,0,https://www.holdingsintel.com/stocks/TRU
+2026-Q3,2026-09-30,issuer_level_merged,0000913144,G7496G103,75968N309|G7496G103,RNR,RenaissanceRe Holdings Ltd.,240,19,102,108,14,85,8,34,39,7,,11774743722,0,0,0,https://www.holdingsintel.com/stocks/RNR
+2026-Q3,2026-09-30,issuer_level_merged,0000864749,896239100,896239100,TRMB,Trimble Inc.,288,20,125,135,23,97,10,40,45,9,,11750863349,0,0,0,https://www.holdingsintel.com/stocks/TRMB
+2026-Q3,2026-09-30,issuer_level_merged,0000062996,574599106,574599106,MAS,Masco Corporation,317,12,140,152,19,97,7,40,43,12,,11735951747,0,0,0,https://www.holdingsintel.com/stocks/MAS
+2026-Q3,2026-09-30,issuer_level_merged,0001564708,65249B109,65249B109|65249B208,NWSA,News Corporation,287,20,143,115,11,95,8,42,43,6,,11726484128,0,0,1,https://www.holdingsintel.com/stocks/NWSA
+2026-Q3,2026-09-30,issuer_level_merged,0000749251,366651107,366651107,IT,"Gartner, Inc.",276,35,91,142,21,86,20,31,32,11,,11649906271,0,0,1,https://www.holdingsintel.com/stocks/IT
+2026-Q3,2026-09-30,cusip,,05550J101,05550J101,BJ,"BJ's Wholesale Club Holdings, Inc.",262,16,105,128,11,84,9,35,35,4,,11627086147,0,0,1,https://www.holdingsintel.com/stocks/BJ
+2026-Q3,2026-09-30,issuer_level_merged,0001091667,16119P108,16119P108,CHTR,"Charter Communications, Inc.",289,16,210,61,21,83,9,56,18,11,,11477182567,0,1,2,https://www.holdingsintel.com/stocks/CHTR
+2026-Q3,2026-09-30,issuer_level_merged,0001095073,G3223R108,G3223R108,EG,"Everest Group, Ltd.",286,13,115,152,5,94,9,29,55,2,,11469554974,0,0,0,https://www.holdingsintel.com/stocks/EG
+2026-Q3,2026-09-30,issuer_level_merged,0001579241,G0176J109,G0176J109,ALLE,Allegion plc,283,19,102,148,27,86,11,28,37,12,,11446622179,1,0,1,https://www.holdingsintel.com/stocks/ALLE
+2026-Q3,2026-09-30,issuer_level_merged,0000016058,127190304,127190304,CACI,"CACI International, Inc.",247,23,92,122,12,77,13,22,38,5,,11444978995,0,0,0,https://www.holdingsintel.com/stocks/CACI
+2026-Q3,2026-09-30,issuer_level_merged,0001609711,380237107,380237107,GDDY,GoDaddy Inc.,273,25,118,122,14,83,12,32,39,7,,11437712438,0,0,0,https://www.holdingsintel.com/stocks/GDDY
+2026-Q3,2026-09-30,issuer_level_merged,0000010456,071813109,071813109,BAX,Baxter International Inc.,259,26,130,92,9,74,12,31,25,5,,11434715884,0,0,1,https://www.holdingsintel.com/stocks/BAX
+2026-Q3,2026-09-30,issuer_level_merged,0001333986,29452E101,29452E101,EQH,"Equitable Holdings, Inc.",233,17,101,102,19,83,6,29,43,10,,11429270159,0,0,0,https://www.holdingsintel.com/stocks/EQH
+2026-Q3,2026-09-30,issuer_level_merged,0000910606,758849103,758849103,REG,Regency Centers Corporation,280,15,150,100,10,89,6,42,35,7,,11423504999,0,0,1,https://www.holdingsintel.com/stocks/REG
+2026-Q3,2026-09-30,issuer_level_merged,0000060086,540424108,540424108,L,Loews Corporation,296,10,130,130,4,98,6,44,37,2,,11380442244,0,0,1,https://www.holdingsintel.com/stocks/L
+2026-Q3,2026-09-30,issuer_level_merged,0001796209,00187Y100,00187Y100,APG,APi Group Corporation,238,12,103,108,15,77,4,32,34,9,,11361993486,0,0,0,https://www.holdingsintel.com/stocks/APG
+2026-Q3,2026-09-30,cusip,,866674104,866674104,SUI,"Sun Communities, Inc.",245,19,123,86,20,73,9,36,23,13,,11269461822,0,0,1,https://www.holdingsintel.com/stocks/SUI
+2026-Q3,2026-09-30,issuer_level_merged,0002030781,78781J109,78781J109,SAIL,"SailPoint, Inc.",140,22,74,36,10,41,11,17,10,7,,11217272039,0,0,1,https://www.holdingsintel.com/stocks/SAIL
+2026-Q3,2026-09-30,issuer_level_merged,0000008818,053611109,053611109,AVY,Avery Dennison Corporation,300,18,129,142,23,97,10,39,43,11,,11176021455,0,0,0,https://www.holdingsintel.com/stocks/AVY
+2026-Q3,2026-09-30,issuer_level_merged,0000915913,012653101,012653101,ALB,Albemarle Corporation,306,13,122,157,26,88,7,36,36,11,,11162792576,0,0,0,https://www.holdingsintel.com/stocks/ALB
+2026-Q3,2026-09-30,issuer_level_merged,0001267238,04621X108,04621X108,AIZ,"Assurant, Inc.",261,15,132,105,10,78,5,42,30,8,,11160188573,0,0,1,https://www.holdingsintel.com/stocks/AIZ
+2026-Q3,2026-09-30,issuer_level_merged,0001056696,562750109,562750109,MANH,"Manhattan Associates, Inc.",247,32,97,103,17,72,8,23,35,10,,11152159843,0,0,0,https://www.holdingsintel.com/stocks/MANH
+2026-Q3,2026-09-30,issuer_level_merged,0000764622,723484101,723484101,PNW,Pinnacle West Capital Corporation,260,13,130,102,17,79,6,31,35,8,,11138551457,0,0,0,https://www.holdingsintel.com/stocks/PNW
+2026-Q3,2026-09-30,issuer_level_merged,0002026053,71531U102,71531U102,PS,Pershing Square Inc.,51,27,8,11,7,12,6,0,2,2,,11100264899,0,0,1,https://www.holdingsintel.com/stocks/PS
+2026-Q3,2026-09-30,issuer_level_merged,0000908255,099724106,099724106,BWA,BorgWarner Inc.,282,13,129,122,16,97,3,39,47,8,,11083495472,1,0,1,https://www.holdingsintel.com/stocks/BWA
+2026-Q3,2026-09-30,issuer_level_merged,0000874238,859241101,859241101,STRL,"Sterling Infrastructure, Inc.",285,13,136,130,25,86,4,42,39,15,,11024001818,0,0,0,https://www.holdingsintel.com/stocks/STRL
+2026-Q3,2026-09-30,issuer_level_merged,0000106535,962166104,962166104,WY,Weyerhaeuser Company,286,13,127,130,17,92,9,45,28,8,,11018538022,0,0,1,https://www.holdingsintel.com/stocks/WY
+2026-Q3,2026-09-30,issuer_level_merged,0000063754,579780206,579780107|579780206,MKC,"McCormick & Company, Incorporated",317,11,147,144,15,96,4,48,36,9,,11011400511,1,0,2,https://www.holdingsintel.com/stocks/MKC
+2026-Q3,2026-09-30,issuer_level_merged,0000928876,M87915274,M87915274,TSEM,Tower Semiconductor Ltd.,199,22,95,73,22,66,11,30,22,9,,11010436790,0,0,1,https://www.holdingsintel.com/stocks/TSEM
+2026-Q3,2026-09-30,issuer_level_merged,0000814547,303250104,303250104,FICO,Fair Isaac Corporation,305,22,107,173,25,96,11,34,50,14,,11001429772,1,0,1,https://www.holdingsintel.com/stocks/FICO
+2026-Q3,2026-09-30,issuer_level_merged,0001177609,33829M101,33829M101,FIVE,"Five Below, Inc.",256,14,120,112,11,79,6,29,42,6,,10991213326,0,0,0,https://www.holdingsintel.com/stocks/FIVE
+2026-Q3,2026-09-30,issuer_level_merged,0001261333,256163106,256163106,DOCU,"DocuSign, Inc.",258,27,99,123,18,81,8,23,48,5,,10985322570,0,0,0,https://www.holdingsintel.com/stocks/DOCU
+2026-Q3,2026-09-30,issuer_level_merged,0000849399,668771108,668771108,GEN,Gen Digital Inc.,288,24,142,117,14,89,11,45,30,5,,10963470237,0,0,1,https://www.holdingsintel.com/stocks/GEN
+2026-Q3,2026-09-30,issuer_level_merged,0000217346,883203101,883203101,TXT,Textron Inc.,278,10,122,136,14,87,8,39,37,5,,10930639474,0,0,1,https://www.holdingsintel.com/stocks/TXT
+2026-Q3,2026-09-30,issuer_level_merged,0001770787,88025U109,88025U109,TXG,"10x Genomics, Inc.",208,40,69,93,12,62,16,17,29,6,,10908462989,0,0,0,https://www.holdingsintel.com/stocks/TXG
+2026-Q3,2026-09-30,issuer_level_merged,0000046080,418056107,418056107,HAS,"Hasbro, Inc.",277,12,155,101,21,76,6,38,30,12,,10896466821,0,0,1,https://www.holdingsintel.com/stocks/HAS
+2026-Q3,2026-09-30,issuer_level_merged,0001336920,525327102,525327102,LDOS,"Leidos Holdings, Inc.",303,22,126,148,8,89,7,37,44,2,,10866573908,0,0,0,https://www.holdingsintel.com/stocks/LDOS
+2026-Q3,2026-09-30,issuer_level_merged,0001743881,10806X102,10806X102,BBIO,"BridgeBio Pharma, Inc.",219,18,108,81,21,79,7,38,28,10,,10863795444,0,0,1,https://www.holdingsintel.com/stocks/BBIO
+2026-Q3,2026-09-30,issuer_level_merged,0001780232,36168Q104,36168Q104|36168Q955,GFL,GFL Environmental Inc.,196,38,115,34,13,59,16,26,12,9,,10820622410,0,0,1,https://www.holdingsintel.com/stocks/GFL
+2026-Q3,2026-09-30,issuer_level_merged,0000353278,670100205,670100205,NVO,Novo Nordisk A/S,250,14,112,113,21,72,7,29,28,11,,10808127234,0,0,0,https://www.holdingsintel.com/stocks/NVO
+2026-Q3,2026-09-30,issuer_level_merged,0001415404,278768106,278768106,ECHO,EchoStar CORP,278,18,115,132,24,79,7,32,31,14,,10774152797,0,0,0,https://www.holdingsintel.com/stocks/ECHO
+2026-Q3,2026-09-30,issuer_level_merged,0001852131,65290E101,65290E101,NXT,Nextpower Inc.,244,19,111,110,40,82,8,34,37,20,,10769505475,0,0,0,https://www.holdingsintel.com/stocks/NXT
+2026-Q3,2026-09-30,issuer_level_merged,0001805284,77311W101,77311W101,RKT,"Rocket Companies, Inc.",279,17,116,131,26,85,10,28,38,14,,10760646878,0,0,0,https://www.holdingsintel.com/stocks/RKT
+2026-Q3,2026-09-30,issuer_level_merged,0000105016,942622200,942622101|942622200,WSO,"Watsco, Inc.",279,23,130,110,21,88,13,32,36,11,,10703912188,0,0,0,https://www.holdingsintel.com/stocks/WSO
+2026-Q3,2026-09-30,issuer_level_merged,0001739104,28414H103,28414H103,ELAN,Elanco Animal Health Incorporated,228,18,105,93,18,87,12,41,30,7,,10692035553,5,0,2,https://www.holdingsintel.com/stocks/ELAN
+2026-Q3,2026-09-30,issuer_level_merged,0002082866,72348N109,72348N109,PNFP,"Pinnacle Financial Partners, Inc.",256,19,107,114,19,80,14,25,34,10,,10674424602,3,0,1,https://www.holdingsintel.com/stocks/PNFP
+2026-Q3,2026-09-30,issuer_level_merged,0000895417,29472R108,29472R108,ELS,"Equity Lifestyle Properties, Inc.",234,19,88,113,8,81,11,26,37,2,,10648932340,0,0,0,https://www.holdingsintel.com/stocks/ELS
+2026-Q3,2026-09-30,issuer_level_merged,0001090425,512816109,512815101|512816109,LAMR,Lamar Advertising Company,253,11,105,120,18,75,5,27,36,13,,10641286896,0,0,0,https://www.holdingsintel.com/stocks/LAMR
+2026-Q3,2026-09-30,issuer_level_merged,0001060955,G4705A100,G4705A100,ICLR,ICON plc,184,14,86,73,14,63,8,21,27,10,,10637477179,0,0,0,https://www.holdingsintel.com/stocks/ICLR
+2026-Q3,2026-09-30,issuer_level_merged,0000790051,142339100,142339100,CSL,Carlisle Companies Incorporated,278,28,98,143,40,96,18,29,47,17,,10626200686,0,0,0,https://www.holdingsintel.com/stocks/CSL
+2026-Q3,2026-09-30,issuer_level_merged,0000089439,624756102,624756102,MLI,"Mueller Industries, Inc.",264,21,225,17,13,81,11,28,5,4,,10544395356,0,0,1,https://www.holdingsintel.com/stocks/MLI
+2026-Q3,2026-09-30,cusip,,92936U109,92936U109,WPC,W. P. Carey Inc.,293,18,154,104,10,93,10,36,34,3,,10505600591,0,0,1,https://www.holdingsintel.com/stocks/WPC
+2026-Q3,2026-09-30,issuer_level_merged,0001964738,83444M101,83444M101,SOLV,Solventum Corporation,291,22,124,128,8,94,11,36,38,5,,10479446508,0,0,1,https://www.holdingsintel.com/stocks/SOLV
+2026-Q3,2026-09-30,issuer_level_merged,0001157601,558868105,558868105,MDGL,"Madrigal Pharmaceuticals, Inc.",224,25,105,81,12,73,6,31,31,6,,10455697738,0,0,0,https://www.holdingsintel.com/stocks/MDGL
+2026-Q3,2026-09-30,issuer_level_merged,0001116942,87305R109,87305R109,TTMI,"TTM Technologies, Inc.",248,24,115,99,26,87,15,38,32,14,,10408142157,2,0,2,https://www.holdingsintel.com/stocks/TTMI
+2026-Q3,2026-09-30,issuer_level_merged,0000109563,03820C105,03820C105,AIT,"Applied Industrial Technologies, Inc.",256,13,122,107,12,86,9,35,39,8,,10405914956,0,0,0,https://www.holdingsintel.com/stocks/AIT
+2026-Q3,2026-09-30,issuer_level_merged,0001973266,87256C101,87256C101,TKO,"TKO Group Holdings, Inc.",261,19,87,145,16,82,12,31,37,6,,10368609590,0,0,0,https://www.holdingsintel.com/stocks/TKO
+2026-Q3,2026-09-30,issuer_level_merged,0000863064,767204100,767204100,RIO,Rio Tinto Plc,228,18,118,80,15,71,10,28,22,7,,10350553045,0,0,1,https://www.holdingsintel.com/stocks/RIO
+2026-Q3,2026-09-30,issuer_level_merged,0000794170,889478103,889478103,TOL,"Toll Brothers, Inc.",276,28,119,110,10,80,13,27,33,5,,10257066971,0,0,1,https://www.holdingsintel.com/stocks/TOL
+2026-Q3,2026-09-30,issuer_level_merged,0000785161,29261A100,29261A100,EHC,Encompass Health Corporation,250,16,119,100,12,85,8,37,36,7,,10254854697,0,0,1,https://www.holdingsintel.com/stocks/EHC
+2026-Q3,2026-09-30,issuer_level_merged,0001889539,21871X109,21871X109,CRBG,Corebridge Financial Inc.,239,29,113,82,9,76,11,30,28,5,,10185703961,0,0,1,https://www.holdingsintel.com/stocks/CRBG
+2026-Q3,2026-09-30,cusip,,N20944109,N20944109,CNH,CNH Industrial N.V.,224,27,69,120,45,66,12,14,38,21,,10176718697,0,0,0,https://www.holdingsintel.com/stocks/CNH
+2026-Q3,2026-09-30,issuer_level_merged,0000860731,902252105,902252105,TYL,"Tyler Technologies, Inc.",280,29,108,133,24,93,15,37,35,10,,10114457323,0,0,1,https://www.holdingsintel.com/stocks/TYL
+2026-Q3,2026-09-30,issuer_level_merged,0000005513,91529Y106,91529Y106,UNM,Unum Group,259,11,121,112,15,79,7,36,32,7,,10111960881,0,0,1,https://www.holdingsintel.com/stocks/UNM
+2026-Q3,2026-09-30,issuer_level_merged,0000007536,042735100,042735100,ARW,"Arrow Electronics, Inc.",257,18,129,96,10,87,9,41,36,5,,10084639065,0,0,1,https://www.holdingsintel.com/stocks/ARW
+2026-Q3,2026-09-30,issuer_level_merged,0000067887,615394202,615394202|615394301,MOG/A,Moog Inc.,244,20,106,105,12,79,9,34,29,10,,10061762944,0,0,1,https://www.holdingsintel.com/stocks/MOG-A
+2026-Q3,2026-09-30,issuer_level_merged,0000015615,576323109,576323109,MTZ,"MasTec, Inc.",287,22,136,119,36,93,10,39,40,16,,10050603385,0,0,0,https://www.holdingsintel.com/stocks/MTZ
+2026-Q3,2026-09-30,issuer_level_merged,0001622536,87422Q109,87422Q109,TLN,Talen Energy Corporation,247,21,130,86,27,75,8,37,26,16,,10050599301,0,0,1,https://www.holdingsintel.com/stocks/TLN
+2026-Q3,2026-09-30,issuer_level_merged,0000320335,37959E102,00380E106|37959E102|37959E106|37959E300,GL,Globe Life Inc.,271,18,101,135,14,81,10,32,34,8,,10040853768,0,0,0,https://www.holdingsintel.com/stocks/GL
+2026-Q3,2026-09-30,issuer_level_merged,0002082247,314352105,314352105,FDXF,"FedEx Freight Holding Company, Inc.",305,18,130,146,28,88,12,42,27,17,,10014953882,0,0,1,https://www.holdingsintel.com/stocks/FDXF
+2026-Q3,2026-09-30,issuer_level_merged,0000042888,384109104,384109104,GGG,Graco Inc.,277,20,114,135,30,91,15,33,40,15,,9998302261,0,0,0,https://www.holdingsintel.com/stocks/GGG
+2026-Q3,2026-09-30,issuer_level_merged,0001800667,M6191J100,M6191J100,FROG,JFrog Ltd.,205,30,98,71,18,71,15,26,28,9,,9979604209,0,0,1,https://www.holdingsintel.com/stocks/FROG
+2026-Q3,2026-09-30,issuer_level_merged,0000842023,09073M104,09073M104,TECH,Bio-Techne Corp,260,23,100,126,25,88,9,39,34,16,,9971097585,0,0,0,https://www.holdingsintel.com/stocks/TECH
+2026-Q3,2026-09-30,issuer_level_merged,0000110621,749685103,749685103,RPM,RPM International Inc.,270,14,136,107,40,95,12,43,32,10,,9960445307,0,0,1,https://www.holdingsintel.com/stocks/RPM
+2026-Q3,2026-09-30,issuer_level_merged,0001616707,94419L101,94419L101,W,Wayfair Inc.,214,25,108,76,13,58,7,27,24,7,,9940482529,0,0,1,https://www.holdingsintel.com/stocks/W
+2026-Q3,2026-09-30,issuer_level_merged,0000910521,243537107,243537107,DECK,Deckers Outdoor Corporation,310,18,145,137,19,96,11,37,43,8,,9924723152,0,0,0,https://www.holdingsintel.com/stocks/DECK
+2026-Q3,2026-09-30,issuer_level_merged,0000749098,559222401,559222401|559222955,MGA,"Magna International, Inc.",211,14,101,85,6,60,10,21,26,4,,9891302864,0,0,1,https://www.holdingsintel.com/stocks/MGA
+2026-Q3,2026-09-30,issuer_level_merged,0000082811,758750103,758750103,RRX,Regal Rexnord Corporation,251,23,129,89,17,85,12,35,36,11,,9883306641,0,0,0,https://www.holdingsintel.com/stocks/RRX
+2026-Q3,2026-09-30,issuer_level_merged,0001486957,05605H100,05605H100,BWXT,"BWX Technologies, Inc.",282,22,119,128,24,91,7,34,44,13,,9838172598,0,0,0,https://www.holdingsintel.com/stocks/BWXT
+2026-Q3,2026-09-30,issuer_level_merged,0001057352,22160N109,22160N109,CSGP,"CoStar Group, Inc.",278,21,95,155,36,83,12,30,38,18,,9809025510,1,0,1,https://www.holdingsintel.com/stocks/CSGP
+2026-Q3,2026-09-30,issuer_level_merged,0000927066,23918K108,23918K108,DVA,DaVita Inc.,247,14,130,89,24,62,8,28,21,11,,9793808712,0,0,1,https://www.holdingsintel.com/stocks/DVA
+2026-Q3,2026-09-30,issuer_level_merged,0001219601,228368106,228255105|228368106,CCK,"Crown Holdings, Inc.",256,19,116,100,10,86,10,35,30,5,,9787551025,0,0,1,https://www.holdingsintel.com/stocks/CCK
+2026-Q3,2026-09-30,issuer_level_merged,0001377121,74366E102,00744E106|74366E102,PTGX,"Protagonist Therapeutics, Inc.",191,24,98,55,12,67,12,24,23,6,,9783981918,0,0,1,https://www.holdingsintel.com/stocks/PTGX
+2026-Q3,2026-09-30,issuer_level_merged,0000897723,801056102,801056102,SANM,Sanmina Corporation,237,24,106,99,24,73,8,28,35,13,,9739288468,0,0,0,https://www.holdingsintel.com/stocks/SANM
+2026-Q3,2026-09-30,issuer_level_merged,0000927003,007973100,007973100,AEIS,"Advanced Energy Industries, Inc.",269,19,142,99,25,92,6,42,40,10,,9737133460,0,0,0,https://www.holdingsintel.com/stocks/AEIS
+2026-Q3,2026-09-30,issuer_level_merged,0001039399,346375108,346375108,FORM,"FormFactor, Inc.",233,24,119,82,27,80,11,37,30,10,,9715524370,0,0,1,https://www.holdingsintel.com/stocks/FORM
+2026-Q3,2026-09-30,issuer_level_merged,0001758730,892672106,892672106,TW,Tradeweb Markets Inc.,270,14,112,133,13,93,5,39,44,8,,9715220813,0,0,0,https://www.holdingsintel.com/stocks/TW
+2026-Q3,2026-09-30,issuer_level_merged,0001038683,783513203,783513203,RYAAY,Ryanair Holdings plc,170,11,81,74,9,55,5,23,24,4,,9694609214,0,0,0,https://www.holdingsintel.com/stocks/RYAAY
+2026-Q3,2026-09-30,issuer_level_merged,0000313838,835699307,835699307|J76379106,SONY,Sony Group Corporation,200,13,105,73,18,61,7,30,18,8,,9694375114,0,0,1,https://www.holdingsintel.com/stocks/SONY
+2026-Q3,2026-09-30,issuer_level_merged,0000091419,832696405,832696405,SJM,The J.M. Smucker Company,287,17,156,101,15,85,10,42,28,5,,9637967873,0,0,1,https://www.holdingsintel.com/stocks/SJM
+2026-Q3,2026-09-30,issuer_level_merged,0000059527,533900106,533900106,LECO,"Lincoln Electric Holdings, Inc.",258,23,127,93,19,76,8,30,33,11,,9613157635,0,0,0,https://www.holdingsintel.com/stocks/LECO
+2026-Q3,2026-09-30,issuer_level_merged,0001321732,70975L107,70975L107,PEN,"Penumbra, Inc.",209,12,83,96,14,75,4,26,39,5,,9613017991,0,0,0,https://www.holdingsintel.com/stocks/PEN
+2026-Q3,2026-09-30,issuer_level_merged,0000917273,750917106,750917106,RMBS,"Rambus, Inc.",252,20,120,103,33,78,12,33,32,15,,9582592059,0,0,0,https://www.holdingsintel.com/stocks/RMBS
+2026-Q3,2026-09-30,issuer_level_merged,0001097149,016255101,016255101,ALGN,"Align Technology, Inc.",265,10,96,149,26,78,7,29,38,13,,9562274917,0,0,0,https://www.holdingsintel.com/stocks/ALGN
+2026-Q3,2026-09-30,issuer_level_merged,0000914208,G491BT108,G491BT108,IVZ,Invesco Ltd,264,14,132,105,10,75,8,30,30,4,,9545556036,0,0,1,https://www.holdingsintel.com/stocks/IVZ
+2026-Q3,2026-09-30,issuer_level_merged,0001865782,10950A106,10950A106,BTSG,"BrightSpring Health Services, Inc.",207,29,111,60,22,78,15,39,21,12,,9524452881,0,0,1,https://www.holdingsintel.com/stocks/BTSG
+2026-Q3,2026-09-30,issuer_level_merged,0000917851,91912E105,91912E105,VALE,VALE S A,199,14,91,87,16,51,2,27,18,8,,9511122010,2,0,2,https://www.holdingsintel.com/stocks/VALE
+2026-Q3,2026-09-30,issuer_level_merged,0000711404,216648501,216648402|216648501,COO,"The Cooper Companies, Inc.",295,27,103,155,21,106,18,40,42,7,,9475539938,3,0,2,https://www.holdingsintel.com/stocks/COO
+2026-Q3,2026-09-30,issuer_level_merged,0001013237,303075105,303075105,FDS,FactSet Research Systems Inc.,294,29,121,127,12,94,17,36,36,6,,9469549272,0,0,1,https://www.holdingsintel.com/stocks/FDS
+2026-Q3,2026-09-30,issuer_level_merged,0000040729,02005N100,02005N100,ALLY,Ally Financial Inc.,248,18,116,99,18,76,6,30,34,11,,9446431277,0,0,0,https://www.holdingsintel.com/stocks/ALLY
+2026-Q3,2026-09-30,issuer_level_merged,0000888491,681936100,681936100,OHI,"Omega Healthcare Investors, Inc.",248,18,129,92,19,68,9,29,28,9,,9425367287,0,0,1,https://www.holdingsintel.com/stocks/OHI
+2026-Q3,2026-09-30,issuer_level_merged,0001048477,09061G101,09061G101,BMRN,BioMarin Pharmaceutical Inc.,239,17,108,96,23,83,10,24,40,10,,9407208749,0,0,0,https://www.holdingsintel.com/stocks/BMRN
+2026-Q3,2026-09-30,issuer_level_merged,0000074208,902653104,902653104,UDR,"UDR, Inc.",255,24,108,111,7,81,12,29,37,3,,9368057651,0,0,1,https://www.holdingsintel.com/stocks/UDR
+2026-Q3,2026-09-30,issuer_level_merged,0000779152,426281101,426281101,JKHY,"Jack Henry & Associates, Inc.",288,19,128,128,18,86,8,37,37,12,,9343470160,0,0,0,https://www.holdingsintel.com/stocks/JKHY
+2026-Q3,2026-09-30,issuer_level_merged,0001818874,83406F102,83406F102,SOFI,"SoFi Technologies, Inc.",284,15,140,115,11,74,5,41,21,3,,9337749201,0,0,1,https://www.holdingsintel.com/stocks/SOFI
+2026-Q3,2026-09-30,issuer_level_merged,0000912093,925550105,925550105,VIAV,Viavi Solutions Inc.,241,21,120,95,21,80,9,43,27,10,,9335148694,0,0,1,https://www.holdingsintel.com/stocks/VIAV
+2026-Q3,2026-09-30,issuer_level_merged,0001492691,499049104,499049104,KNX,Knight-Swift Transportation Holdings Inc.,251,23,121,95,13,82,13,33,32,8,,9289822049,0,0,1,https://www.holdingsintel.com/stocks/KNX
+2026-Q3,2026-09-30,issuer_level_merged,0001289460,882681109,882681109,TXRH,"Texas Roadhouse, Inc.",259,20,127,95,16,90,9,40,33,9,,9259332783,0,0,1,https://www.holdingsintel.com/stocks/TXRH
+2026-Q3,2026-09-30,issuer_level_merged,0001404655,443573100,443573100,HUBS,"HubSpot, Inc.",269,32,129,94,24,82,12,40,23,16,,9210480501,1,0,2,https://www.holdingsintel.com/stocks/HUBS
+2026-Q3,2026-09-30,issuer_level_merged,0001528396,40171V100,40171V100,GWRE,"Guidewire Software, Inc.",248,26,84,125,17,82,10,25,42,9,,9189803091,0,0,0,https://www.holdingsintel.com/stocks/GWRE
+2026-Q3,2026-09-30,issuer_level_merged,0001575965,36467J108,36467J108,GLPI,"Gaming and Leisure Properties, Inc.",257,20,107,121,26,81,11,28,38,12,,9159282835,1,0,1,https://www.holdingsintel.com/stocks/GLPI
+2026-Q3,2026-09-30,issuer_level_merged,0000906345,133131102,133131102,CPT,Camden Property Trust,251,14,117,102,11,78,6,41,25,3,,9111286021,0,0,1,https://www.holdingsintel.com/stocks/CPT
+2026-Q3,2026-09-30,issuer_level_merged,0001876042,172573107,172573107,CRCL,"Circle Internet Group, Inc.",257,31,144,74,20,69,12,37,16,5,,9097539263,0,0,1,https://www.holdingsintel.com/stocks/CRCL
+2026-Q3,2026-09-30,issuer_level_merged,0000049600,277276101,277276101,EGP,"EastGroup Properties, Inc.",236,18,125,78,11,77,9,31,31,6,,9093981020,0,0,1,https://www.holdingsintel.com/stocks/EGP
+2026-Q3,2026-09-30,issuer_level_merged,0000071691,650111107,650111107,NYT,The New York Times Company,244,10,104,117,19,76,7,33,32,13,,9062220255,0,0,0,https://www.holdingsintel.com/stocks/NYT
+2026-Q3,2026-09-30,issuer_level_merged,0001474735,368736104,368736104,GNRC,Generac Holdlings Inc.,304,13,169,108,23,95,8,53,28,16,,9043693660,0,0,1,https://www.holdingsintel.com/stocks/GNRC
+2026-Q3,2026-09-30,issuer_level_merged,0001069202,526107107,526107107,LII,"Lennox International, Inc.",280,17,122,130,21,83,7,35,35,12,,9015350336,0,0,0,https://www.holdingsintel.com/stocks/LII
+2026-Q3,2026-09-30,issuer_level_merged,0001842022,23345M107,23345M107,DTM,"DT Midstream, Inc.",236,11,124,86,20,73,9,39,21,8,,9014502159,2,0,2,https://www.holdingsintel.com/stocks/DTM
+2026-Q3,2026-09-30,issuer_level_merged,0001286681,25754A201,25754A201,DPZ,Domino's Pizza Inc,268,18,99,148,36,67,6,23,34,20,,9011370003,0,0,0,https://www.holdingsintel.com/stocks/DPZ
+2026-Q3,2026-09-30,issuer_level_merged,0001192448,377322102,377322102,GKOS,Glaukos Corporation,213,29,90,88,11,77,15,30,31,4,,8984281481,0,0,1,https://www.holdingsintel.com/stocks/GKOS
+2026-Q3,2026-09-30,issuer_level_merged,0000851205,192422103,192422103,CGNX,Cognex Corporation,264,22,132,99,14,85,7,36,40,6,,8966645555,0,0,0,https://www.holdingsintel.com/stocks/CGNX
+2026-Q3,2026-09-30,issuer_level_merged,0000811809,088606108,088606108,BHP,BHP Group Limited,191,14,100,69,16,45,6,18,15,4,,8889616249,0,0,1,https://www.holdingsintel.com/stocks/BHP
+2026-Q3,2026-09-30,issuer_level_merged,0001501585,446413106,446413106,HII,"Huntington Ingalls Industries, Inc.",277,18,121,126,16,87,10,31,38,6,,8839657581,0,0,0,https://www.holdingsintel.com/stocks/HII
+2026-Q3,2026-09-30,issuer_level_merged,0000889331,537008104,537008104,LFUS,"Littelfuse, Inc.",255,20,122,96,20,93,10,36,39,12,,8837163978,0,0,0,https://www.holdingsintel.com/stocks/LFUS
+2026-Q3,2026-09-30,issuer_level_merged,0001722482,05352A100,05352A100,AVTR,"Avantor, Inc.",216,30,88,89,17,74,18,22,31,8,,8823470143,0,0,1,https://www.holdingsintel.com/stocks/AVTR
+2026-Q3,2026-09-30,issuer_level_merged,0001815442,501575104,501575104,KYMR,"Kymera Therapeutics, Inc.",163,19,83,49,10,60,11,21,21,4,,8789956270,0,0,1,https://www.holdingsintel.com/stocks/KYMR
+2026-Q3,2026-09-30,issuer_level_merged,0001037540,101121101,101121101,BXP,"BXP, Inc.",237,12,144,75,16,61,3,35,21,9,,8782040076,0,0,1,https://www.holdingsintel.com/stocks/BXP
+2026-Q3,2026-09-30,issuer_level_merged,0001874178,76954A103,76954A103,RIVN,"Rivian Automotive, Inc.",273,17,175,69,12,76,8,47,17,2,,8741070866,0,0,1,https://www.holdingsintel.com/stocks/RIVN
+2026-Q3,2026-09-30,issuer_level_merged,0000718940,05534B760,05534B760,BCE,"BCE, Inc.",169,15,71,73,17,44,9,14,18,5,,8679136575,0,0,0,https://www.holdingsintel.com/stocks/BCE
+2026-Q3,2026-09-30,issuer_level_merged,0000771992,697900108,697900108|697900959,PAAS,Pan American Silver Corp.,225,9,108,93,16,60,4,25,25,8,,8623366443,0,0,0,https://www.holdingsintel.com/stocks/PAAS
+2026-Q3,2026-09-30,issuer_level_merged,0000874761,00130H105,00130H105,AES,The AES Corporation,267,19,111,121,16,82,10,34,30,3,,8613812140,0,0,1,https://www.holdingsintel.com/stocks/AES
+2026-Q3,2026-09-30,cusip,,001017466,001017466,,HERSHEY COMPANY CLASS B,1,0,0,0,0,0,0,0,0,0,,8607399211,0,0,0,https://www.holdingsintel.com/stocks/001017466
+2026-Q3,2026-09-30,issuer_level_merged,0001562401,02665T306,02665T306,AMH,American Homes 4 Rent,231,17,101,95,14,80,8,35,29,6,,8562841314,0,1,2,https://www.holdingsintel.com/stocks/AMH
+2026-Q3,2026-09-30,issuer_level_merged,0001944013,224408104,224408104,CR,Crane Company,240,10,115,98,14,78,3,30,38,6,,8520243075,0,0,0,https://www.holdingsintel.com/stocks/CR
+2026-Q3,2026-09-30,issuer_level_merged,0000917251,008492100,008492100,ADC,Agree Realty Corporation,228,19,118,79,11,72,9,28,29,4,,8503797286,3,0,2,https://www.holdingsintel.com/stocks/ADC
+2026-Q3,2026-09-30,issuer_level_merged,0001689548,74006W207,74006W207,PRAX,"Praxis Precision Medicines, Inc.",177,22,88,53,15,63,7,24,24,8,,8495976141,0,0,0,https://www.holdingsintel.com/stocks/PRAX
+2026-Q3,2026-09-30,issuer_level_merged,0001506293,72352L106,72352L106,PINS,"Pinterest, Inc.",261,22,114,113,24,75,9,36,24,12,,8484095523,0,0,1,https://www.holdingsintel.com/stocks/PINS
+2026-Q3,2026-09-30,issuer_level_merged,0000030625,34354P105,34354P105,FLS,Flowserve Corporation,233,13,87,116,16,72,5,24,38,9,,8481927711,0,0,0,https://www.holdingsintel.com/stocks/FLS
+2026-Q3,2026-09-30,issuer_level_merged,0000703351,109641100,109641100,EAT,"Brinker International, Inc.",234,23,104,93,13,75,11,31,30,5,,8450067388,0,0,1,https://www.holdingsintel.com/stocks/EAT
+2026-Q3,2026-09-30,issuer_level_merged,0000720672,860630102,860630102|860630607,SF,Stifel Financial Corporation,256,12,103,129,8,80,4,25,48,4,,8437800770,0,0,0,https://www.holdingsintel.com/stocks/SF
+2026-Q3,2026-09-30,issuer_level_merged,0000078128,29670G102,29670G102,WTRG,"Essential Utilities, Inc.",248,7,110,117,13,75,4,27,40,5,,8397518484,0,0,0,https://www.holdingsintel.com/stocks/WTRG
+2026-Q3,2026-09-30,issuer_level_merged,0001711279,501147102,501147102,KRYS,"Krystal Biotech, Inc.",195,21,102,61,11,58,8,30,15,3,,8377154345,0,0,1,https://www.holdingsintel.com/stocks/KRYS
+2026-Q3,2026-09-30,issuer_level_merged,0001236275,82846H405,82846H405,QXO,"QXO, Inc.",257,45,149,57,18,81,20,33,26,10,,8375148908,0,0,1,https://www.holdingsintel.com/stocks/QXO
+2026-Q3,2026-09-30,issuer_level_merged,0001717115,88023B103,88023B103,TEM,"Tempus AI, Inc.",217,40,96,68,13,56,14,20,14,6,,8368627667,0,0,1,https://www.holdingsintel.com/stocks/TEM
+2026-Q3,2026-09-30,issuer_level_merged,0000891103,57667L107,57667L107,MTCH,"Match Group, Inc.",237,17,115,89,11,65,9,31,23,6,,8349019925,1,0,2,https://www.holdingsintel.com/stocks/MTCH
+2026-Q3,2026-09-30,issuer_level_merged,0001015328,97650W108,97650W108,WTFC,Wintrust Financial Corporation,234,12,103,106,12,82,7,34,36,6,,8305412786,0,0,0,https://www.holdingsintel.com/stocks/WTFC
+2026-Q3,2026-09-30,issuer_level_merged,0001581068,11120U105,11120U105,BRX,Brixmor Property Group Inc.,229,6,107,96,16,85,1,32,43,6,,8299740834,0,0,0,https://www.holdingsintel.com/stocks/BRX
+2026-Q3,2026-09-30,issuer_level_merged,0000034903,313745101,313745101|313747206,FRT,Federal Realty Investment Trust,254,10,138,90,10,72,5,33,29,6,,8281157647,0,0,1,https://www.holdingsintel.com/stocks/FRT
+2026-Q3,2026-09-30,issuer_level_merged,0000795403,942749102,942749102,WTS,"Watts Water Technologies, Inc.",255,20,95,124,11,85,10,24,45,5,,8280615634,0,0,0,https://www.holdingsintel.com/stocks/WTS
+2026-Q3,2026-09-30,issuer_level_merged,0001177702,78709Y105,78709Y105,SAIA,"Saia, Inc.",237,12,89,119,21,87,5,35,41,7,,8276969750,0,0,0,https://www.holdingsintel.com/stocks/SAIA
+2026-Q3,2026-09-30,issuer_level_merged,0001411207,01973R101,01973R101,ALSN,"Allison Transmission Holdings, Inc.",246,23,115,91,8,81,11,29,38,5,,8251312432,0,0,0,https://www.holdingsintel.com/stocks/ALSN
+2026-Q3,2026-09-30,issuer_level_merged,0001300514,517834107,517834107,LVS,Las Vegas Sands Corp.,290,14,93,168,19,86,4,25,50,8,,8248254942,0,0,0,https://www.holdingsintel.com/stocks/LVS
+2026-Q3,2026-09-30,issuer_level_merged,0000029644,257651109,257651109,DCI,"Donaldson Company, Inc.",250,12,108,113,7,88,9,29,43,4,,8217341883,0,0,0,https://www.holdingsintel.com/stocks/DCI
+2026-Q3,2026-09-30,issuer_level_merged,0000350894,784117103,784117103,SEIC,SEI Investments Company,225,14,101,94,11,68,6,27,29,6,,8182486402,0,0,0,https://www.holdingsintel.com/stocks/SEIC
+2026-Q3,2026-09-30,issuer_level_merged,0001179929,60855R100,60855R100,MOH,Molina Healthcare Inc,230,20,115,87,18,63,8,33,21,10,,8170484234,0,0,1,https://www.holdingsintel.com/stocks/MOH
+2026-Q3,2026-09-30,issuer_level_merged,0001061983,23282W605,23282W605,CYTK,"Cytokinetics, Incorporated",212,14,114,72,18,75,5,29,35,10,,8168097165,0,0,0,https://www.holdingsintel.com/stocks/CYTK
+2026-Q3,2026-09-30,issuer_level_merged,0000084839,775711104,775711104,ROL,"Rollins, Inc.",300,14,139,137,31,91,8,38,39,17,,8164073779,0,0,0,https://www.holdingsintel.com/stocks/ROL
+2026-Q3,2026-09-30,issuer_level_merged,0000840489,33768G107,33768G107,FCFS,"FirstCash Holdings, Inc.",217,15,111,78,16,67,8,29,29,8,,8158475947,0,0,0,https://www.holdingsintel.com/stocks/FCFS
+2026-Q3,2026-09-30,issuer_level_merged,0000089089,817565104,817565104,SCI,Service Corporation International,234,20,86,111,6,74,11,20,35,2,,8140504378,0,0,0,https://www.holdingsintel.com/stocks/SCI
+2026-Q3,2026-09-30,issuer_level_merged,0001370946,690742101,690742101,OC,Owens Corning Inc,246,18,115,99,17,76,10,28,35,8,,8129068717,0,0,0,https://www.holdingsintel.com/stocks/OC
+2026-Q3,2026-09-30,issuer_level_merged,0000352915,913903100,913903100,UHS,"Universal Health Services, Inc.",261,17,111,122,15,69,9,25,34,11,,8114449323,0,0,0,https://www.holdingsintel.com/stocks/UHS
+2026-Q3,2026-09-30,issuer_level_merged,0001360901,29977A105,29977A105,EVR,Evercore Inc.,269,18,104,128,20,93,11,39,36,10,,8110365653,0,0,1,https://www.holdingsintel.com/stocks/EVR
+2026-Q3,2026-09-30,issuer_level_merged,0000036966,320517105,320517105|320517865,FHN,First Horizon Corporation,260,16,101,124,12,82,7,31,39,5,,8092155122,0,0,0,https://www.holdingsintel.com/stocks/FHN
+2026-Q3,2026-09-30,issuer_level_merged,0001043219,035710839,035710409|035710839,NLY,Annaly Capital Management Inc.,263,15,165,73,15,71,6,44,15,6,,8075267342,0,0,1,https://www.holdingsintel.com/stocks/NLY
+2026-Q3,2026-09-30,issuer_level_merged,0001707753,N14506104,N14506104,ESTC,Elastic N.V.,195,29,91,67,17,59,13,19,26,9,,8057514650,0,0,0,https://www.holdingsintel.com/stocks/ESTC
+2026-Q3,2026-09-30,cusip,,74736K101,74736K101,QRVO,QORVO INC,225,19,90,100,22,64,9,17,31,11,,8049804951,0,0,0,https://www.holdingsintel.com/stocks/QRVO
+2026-Q3,2026-09-30,issuer_level_merged,0000916540,237266101,237266101,DAR,Darling Ingredients Inc.,266,19,125,113,8,92,10,36,41,4,,8048303216,1,0,2,https://www.holdingsintel.com/stocks/DAR
+2026-Q3,2026-09-30,issuer_level_merged,0000039263,229899109,229899109|229899307,CFR,"Cullen/Frost Bankers, Inc.",228,19,100,86,16,73,12,26,25,8,,8017789494,0,0,1,https://www.holdingsintel.com/stocks/CFR
+2026-Q3,2026-09-30,issuer_level_merged,0000719413,422704106,422704106,HL,Hecla Mining Company,235,17,120,89,18,62,5,29,27,7,,7993482438,0,0,0,https://www.holdingsintel.com/stocks/HL
+2026-Q3,2026-09-30,issuer_level_merged,0000101382,902788108,902788108,UMBF,UMB Financial Corporation,222,16,109,79,9,68,5,28,29,4,,7983586498,2,0,1,https://www.holdingsintel.com/stocks/UMBF
+2026-Q3,2026-09-30,issuer_level_merged,0000763901,733174700,733174700,BPOP,"Popular, Inc.",222,19,100,92,10,75,5,34,33,3,,7975561522,0,0,1,https://www.holdingsintel.com/stocks/BPOP
+2026-Q3,2026-09-30,issuer_level_merged,0001527166,14316J108,14316J108,CG,The Carlyle Group Inc.,245,10,114,103,13,70,6,29,25,5,,7974698323,0,0,1,https://www.holdingsintel.com/stocks/CG
+2026-Q3,2026-09-30,issuer_level_merged,0002109150,N52A8C105,N52A8C105,INIO,INNIO NV,108,41,39,25,19,46,10,16,19,12,,7964835230,0,0,0,https://www.holdingsintel.com/stocks/INIO
+2026-Q3,2026-09-30,issuer_level_merged,0001145197,45784P101,45784P101,PODD,Insulet Corporation,280,18,111,144,37,86,10,33,40,21,,7931751804,1,0,1,https://www.holdingsintel.com/stocks/PODD
+2026-Q3,2026-09-30,issuer_level_merged,0001590717,14174T107,14174T107,CTRE,"CareTrust REIT, Inc.",225,14,127,74,13,74,5,27,39,10,,7906078601,0,0,0,https://www.holdingsintel.com/stocks/CTRE
+2026-Q3,2026-09-30,issuer_level_merged,0000737758,891092108,891092108,TTC,The Toro Company,242,13,101,112,10,75,6,20,44,6,,7868211184,0,0,0,https://www.holdingsintel.com/stocks/TTC
+2026-Q3,2026-09-30,cusip,0001132597,465562106,465562106,ITUB,ITAU UNIBANCO HLDG S A,191,19,88,65,20,64,5,26,28,11,,7856975599,0,0,0,https://www.holdingsintel.com/stocks/ITUB
+2026-Q3,2026-09-30,issuer_level_merged,0001571283,76169C100,76169C100,REXR,"Rexford Industrial Realty, Inc.",220,24,99,79,22,72,10,24,32,12,,7847407582,0,0,0,https://www.holdingsintel.com/stocks/REXR
+2026-Q3,2026-09-30,cusip,,02079K404,02079K404,,ALPHABET INC,88,17,39,27,8,34,4,13,15,5,,7845497031,0,0,0,https://www.holdingsintel.com/stocks/02079K404
+2026-Q3,2026-09-30,issuer_level_merged,0001040829,78377T107,78377T107,RHP,"Ryman Hospitality Properties, Inc.",214,15,126,60,13,62,8,35,19,6,,7844287794,0,0,1,https://www.holdingsintel.com/stocks/RHP
+2026-Q3,2026-09-30,issuer_level_merged,0001125376,29358P101,29358P101,ENSG,"The Ensign Group, Inc.",245,15,121,97,10,84,3,40,39,5,,7841790783,0,0,0,https://www.holdingsintel.com/stocks/ENSG
+2026-Q3,2026-09-30,issuer_level_merged,0001433270,03674X106,03674X106,AR,Antero Resources Corporation,237,16,119,90,19,75,9,28,32,5,,7834928023,0,0,0,https://www.holdingsintel.com/stocks/AR
+2026-Q3,2026-09-30,issuer_level_merged,0001144215,00508Y102,00508Y102,AYI,Acuity Inc.,256,17,106,111,13,88,12,31,34,8,,7830752825,0,0,1,https://www.holdingsintel.com/stocks/AYI
+2026-Q3,2026-09-30,issuer_level_merged,0001535929,929089100,929089100|929089209,VOYA,"Voya Financial, Inc.",227,13,103,97,19,71,5,25,36,8,,7799102879,0,0,0,https://www.holdingsintel.com/stocks/VOYA
+2026-Q3,2026-09-30,issuer_level_merged,0001089063,253393102,253393102,DKS,Dick's Sporting Goods Inc,274,27,134,96,29,72,9,30,24,17,,7792787970,7,0,1,https://www.holdingsintel.com/stocks/DKS
+2026-Q3,2026-09-30,issuer_level_merged,0000008858,053807103,053807103,AVT,"Avnet, Inc.",244,30,117,85,12,76,7,24,42,9,,7771621674,0,0,0,https://www.holdingsintel.com/stocks/AVT
+2026-Q3,2026-09-30,cusip,,02079K602,02079K602,,ALPHABET INC,88,32,30,20,9,41,9,19,10,6,,7764165970,0,0,1,https://www.holdingsintel.com/stocks/02079K602
+2026-Q3,2026-09-30,issuer_level_merged,0001331875,31620R303,31620R303,FNF,"Fidelity National Financial, Inc.",262,11,106,128,8,75,6,33,31,3,,7752047822,0,0,1,https://www.holdingsintel.com/stocks/FNF
+2026-Q3,2026-09-30,issuer_level_merged,0001780312,00217D100,00217D100,ASTS,"AST SpaceMobile, Inc.",251,16,143,79,22,59,5,25,21,8,,7730068228,1,0,2,https://www.holdingsintel.com/stocks/ASTS
+2026-Q3,2026-09-30,issuer_level_merged,0000797721,92552V100,92552V100,VSAT,"ViaSat, Inc.",210,21,105,76,20,58,9,20,26,7,,7706017081,0,0,0,https://www.holdingsintel.com/stocks/VSAT
+2026-Q3,2026-09-30,issuer_level_merged,0001635327,G3643J108,G3643J108,FLUT,Flutter Entertainment plc,190,12,72,99,25,51,4,17,28,7,,7694215021,0,0,0,https://www.holdingsintel.com/stocks/FLUT
+2026-Q3,2026-09-30,issuer_level_merged,0002035989,H2927K103,143013422|H2927K103,AMRZ,Amrize Ltd,214,,,,,71,,,,,debut,7644832906,11,0,1,https://www.holdingsintel.com/stocks/AMRZ
+2026-Q3,2026-09-30,issuer_level_merged,0000067347,607828100,607828100,MOD,Modine Manufacturing Company,244,25,99,106,30,88,16,38,29,15,,7615478657,0,0,1,https://www.holdingsintel.com/stocks/MOD
+2026-Q3,2026-09-30,issuer_level_merged,0001089113,404280406,404280406,HSBC,"HSBC Holdings, plc.",188,23,101,58,6,49,9,22,14,3,,7601676872,0,0,1,https://www.holdingsintel.com/stocks/HSBC
+2026-Q3,2026-09-30,issuer_level_merged,0001237831,379577208,379577208,GMED,"Globus Medical, Inc.",235,21,111,93,9,72,7,36,27,8,,7597820445,0,0,1,https://www.holdingsintel.com/stocks/GMED
+2026-Q3,2026-09-30,issuer_level_merged,0001649094,92243G108,92243G108,PCVX,"Vaxcyte, Inc.",180,23,87,58,13,61,9,22,24,8,,7585572226,0,0,0,https://www.holdingsintel.com/stocks/PCVX
+2026-Q3,2026-09-30,issuer_level_merged,0001405495,45867G101,45867G101,IDCC,"InterDigital, Inc.",222,18,101,88,8,71,11,23,30,3,,7580515566,0,0,1,https://www.holdingsintel.com/stocks/IDCC
+2026-Q3,2026-09-30,issuer_level_merged,0001604028,00790R104,00790R104,WMS,"Advanced Drainage Systems, Inc.",245,14,83,131,12,89,10,26,45,7,,7571105713,0,0,0,https://www.holdingsintel.com/stocks/WMS
+2026-Q3,2026-09-30,issuer_level_merged,0000077360,G7S00T104,G7S00T104,PNR,Pentair plc.,248,15,97,128,45,76,11,30,32,18,,7521305597,0,0,0,https://www.holdingsintel.com/stocks/PNR
+2026-Q3,2026-09-30,issuer_level_merged,0000764038,84472E102,84472E102|84472E106,SSB,SouthState Bank Corporation,218,15,90,97,19,63,4,19,35,11,,7487191611,0,0,0,https://www.holdingsintel.com/stocks/SSB
+2026-Q3,2026-09-30,issuer_level_merged,0001675149,013872106,013872106,AA,Alcoa Corporation,253,17,99,125,36,62,5,24,31,18,,7471299229,0,0,0,https://www.holdingsintel.com/stocks/AA
+2026-Q3,2026-09-30,issuer_level_merged,0001004434,008252108,008252108|008252843|008252850,AMG,"Affiliated Managers Group, Inc.",231,15,95,105,15,71,4,30,30,6,,7449204837,0,0,0,https://www.holdingsintel.com/stocks/AMG
+2026-Q3,2026-09-30,issuer_level_merged,0001878848,Q4982L109,Q4982L109,IREN,IREN Limited,241,16,147,73,21,53,4,39,9,10,,7430882014,0,0,1,https://www.holdingsintel.com/stocks/IREN
+2026-Q3,2026-09-30,issuer_level_merged,0001397187,550021109,550021109,LULU,lululemon athletica inc.,277,14,106,151,44,67,7,24,32,24,,7428242212,0,0,0,https://www.holdingsintel.com/stocks/LULU
+2026-Q3,2026-09-30,issuer_level_merged,0001109354,116794108,116794108,BRKR,Bruker Corporation,202,22,87,81,19,65,12,23,25,8,,7419023962,0,0,1,https://www.holdingsintel.com/stocks/BRKR
+2026-Q3,2026-09-30,issuer_level_merged,0000085961,783549108,783549108,R,"Ryder System, Inc.",237,13,115,94,8,70,6,34,29,5,,7409117554,0,0,1,https://www.holdingsintel.com/stocks/R
+2026-Q3,2026-09-30,issuer_level_merged,0001590955,70432V102,70432V102,PAYC,"Paycom Software, Inc.",258,41,94,111,8,73,16,21,33,5,,7397013616,0,0,0,https://www.holdingsintel.com/stocks/PAYC
+2026-Q3,2026-09-30,issuer_level_merged,0001159152,G4253H101,G4253H101,JHX,James Hardie Industries plc.,176,40,84,45,19,60,15,20,22,10,,7369518025,0,0,1,https://www.holdingsintel.com/stocks/JHX
+2026-Q3,2026-09-30,issuer_level_merged,0001000228,806407102,806407102,HSIC,"Henry Schein, Inc.",256,19,116,106,8,80,9,35,30,4,,7348170047,0,0,1,https://www.holdingsintel.com/stocks/HSIC
+2026-Q3,2026-09-30,issuer_level_merged,0001824920,46222L108,46222L108,IONQ,"IonQ, Inc.",239,21,100,110,55,48,7,16,24,25,,7311482303,0,0,0,https://www.holdingsintel.com/stocks/IONQ
+2026-Q3,2026-09-30,issuer_level_merged,0000831641,88162G103,88162G103,TTEK,"Tetra Tech, Inc.",252,24,101,109,18,81,12,29,35,13,,7300400445,0,0,0,https://www.holdingsintel.com/stocks/TTEK
+2026-Q3,2026-09-30,issuer_level_merged,0001534504,69318G106,69318G106,PBF,PBF Energy Inc.,230,41,112,73,11,66,17,25,23,5,,7289272697,0,0,1,https://www.holdingsintel.com/stocks/PBF
+2026-Q3,2026-09-30,issuer_level_merged,0000315852,75281A109,75281A109,RRC,Range Resources Corporation,216,20,83,99,18,65,11,18,32,7,,7282663420,0,0,0,https://www.holdingsintel.com/stocks/RRC
+2026-Q3,2026-09-30,issuer_level_merged,0001964789,44812J104,44812J104,HUT,Hut 8 Corp.,200,28,89,72,21,53,11,16,22,13,,7280270568,0,0,0,https://www.holdingsintel.com/stocks/HUT
+2026-Q3,2026-09-30,issuer_level_merged,0001015922,M22465104,M22465104,CHKP,Check Point Software Technologies Ltd.,252,20,99,118,13,80,11,24,39,6,,7279246578,0,0,0,https://www.holdingsintel.com/stocks/CHKP
+2026-Q3,2026-09-30,cusip,,32054K103,32054K103,FR,"First Industrial Realty Trust, Inc.",229,10,121,82,13,75,3,31,35,5,,7275081755,0,0,0,https://www.holdingsintel.com/stocks/FR
+2026-Q3,2026-09-30,issuer_level_merged,0001521332,G3265R107,G3265R107|G6095L109,APTV,Aptiv PLC,253,23,96,127,40,76,16,28,28,19,,7267302844,4,0,1,https://www.holdingsintel.com/stocks/APTV
+2026-Q3,2026-09-30,cusip,,680033107,680033107,ONB,Old National Bancorp,204,15,82,92,10,62,8,16,34,4,,7198816610,0,0,0,https://www.holdingsintel.com/stocks/ONB
+2026-Q3,2026-09-30,issuer_level_merged,0001127248,290876101,290876101|290876952,EMA,Emera Incorporated,134,18,73,32,14,36,5,17,11,8,,7189557966,0,0,1,https://www.holdingsintel.com/stocks/EMA
+2026-Q3,2026-09-30,issuer_level_merged,0000751364,637417106,637417106,NNN,"NNN REIT, Inc.",240,16,123,83,18,71,12,29,23,8,,7139896988,0,0,1,https://www.holdingsintel.com/stocks/NNN
+2026-Q3,2026-09-30,issuer_level_merged,0000874015,462222100,462222100,IONS,"Ionis Pharmaceuticals, Inc.",222,16,101,93,32,77,8,30,33,14,,7132472985,1,0,1,https://www.holdingsintel.com/stocks/IONS
+2026-Q3,2026-09-30,issuer_level_merged,0001590714,28618M106,28618M106,ESI,Element Solutions Inc.,228,28,80,109,19,78,15,24,36,12,,7121528479,0,0,0,https://www.holdingsintel.com/stocks/ESI
+2026-Q3,2026-09-30,issuer_level_merged,0001042046,025932104,025932104,AFG,"American Financial Group, Inc.",230,14,108,90,14,75,7,28,35,8,,7114459533,0,0,0,https://www.holdingsintel.com/stocks/AFG
+2026-Q3,2026-09-30,issuer_level_merged,0000067088,606822104,606822104|J44497105,MUFG,"Mitsubishi UFJ Financial Group, Inc.",174,17,86,67,8,44,10,18,13,5,,7079452851,0,0,1,https://www.holdingsintel.com/stocks/MUFG
+2026-Q3,2026-09-30,issuer_level_merged,0001443646,099502106,099502106,BAH,Booz Allen Hamilton Holding Corporation,230,11,110,97,15,67,5,27,32,7,,7053504606,0,0,0,https://www.holdingsintel.com/stocks/BAH
+2026-Q3,2026-09-30,issuer_level_merged,0001298675,229663109,229663109,CUBE,CubeSmart,229,12,83,121,15,70,5,20,40,9,,7053469756,0,0,0,https://www.holdingsintel.com/stocks/CUBE
+2026-Q3,2026-09-30,issuer_level_merged,0001088856,218352102,218352102,CORT,Corcept Therapeutics Incorporated,222,30,99,82,12,61,14,30,13,4,,7052133512,0,0,1,https://www.holdingsintel.com/stocks/CORT
+2026-Q3,2026-09-30,issuer_level_merged,0000021076,189054109,189054109,CLX,The Clorox Company,287,18,110,151,37,73,10,24,36,20,,7039624046,0,0,0,https://www.holdingsintel.com/stocks/CLX
+2026-Q3,2026-09-30,issuer_level_merged,0001579091,565394103,565394103,CART,Maplebear Inc.,226,20,108,86,9,73,10,36,22,5,,7033169261,0,0,1,https://www.holdingsintel.com/stocks/CART
+2026-Q3,2026-09-30,issuer_level_merged,0000088205,78473E103,00785E107|78473E103,SPXC,"SPX Technologies, Inc.",226,17,89,107,22,69,9,25,33,12,,7031579441,0,0,0,https://www.holdingsintel.com/stocks/SPXC
+2026-Q3,2026-09-30,issuer_level_merged,0001475922,74164M108,741589105|74164M108,PRI,"Primerica, Inc.",233,18,103,97,9,74,4,35,31,5,,7010117693,0,0,1,https://www.holdingsintel.com/stocks/PRI
+2026-Q3,2026-09-30,issuer_level_merged,0001170010,143130102,143130102,KMX,CarMax Inc,227,21,89,100,15,69,11,20,26,8,,7004332333,0,0,0,https://www.holdingsintel.com/stocks/KMX
+2026-Q3,2026-09-30,issuer_level_merged,0001856525,21874C102,21874C102,CNM,"Core & Main, Inc.",197,10,83,91,27,65,3,27,31,14,,6997535251,1,0,1,https://www.holdingsintel.com/stocks/CNM
+2026-Q3,2026-09-30,issuer_level_merged,0000924613,654902204,654902204,NOK,Nokia Corporation Sponsored,205,22,96,82,23,55,10,22,19,13,,6944823596,0,0,0,https://www.holdingsintel.com/stocks/NOK
+2026-Q3,2026-09-30,issuer_level_merged,0002025410,85423L103,85423L103,SARO,"StandardAero, Inc.",180,17,92,62,19,60,10,25,22,12,,6921902441,0,0,1,https://www.holdingsintel.com/stocks/SARO
+2026-Q3,2026-09-30,issuer_level_merged,0001636282,00773J202,00773J202,SYRE,"Spyre Therapeutics, Inc.",165,33,82,46,16,64,18,22,23,7,,6897159660,0,0,1,https://www.holdingsintel.com/stocks/SYRE
+2026-Q3,2026-09-30,issuer_level_merged,0001668717,03524A108,035229103|03524A108|B639CJ108,BUD,Anheuser-Busch Inbev SA,180,14,98,62,17,42,2,21,15,9,,6897117991,0,0,0,https://www.holdingsintel.com/stocks/BUD
+2026-Q3,2026-09-30,issuer_level_merged,0001428336,42226A107,42226A107,HQY,"HealthEquity, Inc.",225,25,91,99,14,66,10,27,27,8,,6881945323,0,0,1,https://www.holdingsintel.com/stocks/HQY
+2026-Q3,2026-09-30,issuer_level_merged,0001468174,448579102,448579102,H,Hyatt Hotels Corporation,236,12,97,102,18,73,9,28,25,7,,6875813064,0,0,1,https://www.holdingsintel.com/stocks/H
+2026-Q3,2026-09-30,issuer_level_merged,0001057877,451107106,451107106,IDA,"IDACORP, Inc.",230,13,123,81,15,73,2,28,35,11,,6874101334,0,0,0,https://www.holdingsintel.com/stocks/IDA
+2026-Q3,2026-09-30,issuer_level_merged,0000733099,775109200,775109200,RCI,"Rogers Communication, Inc.",154,15,75,54,13,50,7,26,15,6,,6865143907,0,0,1,https://www.holdingsintel.com/stocks/RCI
+2026-Q3,2026-09-30,issuer_level_merged,0001061574,12532H104,12532H104|12532H955,GIB,CGI Inc.,174,24,71,65,4,50,12,20,17,2,,6843243548,0,0,1,https://www.holdingsintel.com/stocks/GIB
+2026-Q3,2026-09-30,issuer_level_merged,0001322422,443628102,443628102|443628953,HBM,Hudbay Minerals Inc.,166,21,77,60,9,54,10,22,21,3,,6796871561,0,0,1,https://www.holdingsintel.com/stocks/HBM
+2026-Q3,2026-09-30,issuer_level_merged,0000102729,920253101,920253101,VMI,"Valmont Industries, Inc.",257,18,103,115,14,86,8,28,44,6,,6790423510,1,0,1,https://www.holdingsintel.com/stocks/VMI
+2026-Q3,2026-09-30,issuer_level_merged,0000038777,354613101,354613101,BEN,"Franklin Templeton, Inc.",260,15,125,108,15,73,9,37,23,6,,6784252807,0,0,1,https://www.holdingsintel.com/stocks/BEN
+2026-Q3,2026-09-30,issuer_level_merged,0001869198,53190C102,53190C102,LTH,"Life Time Group Holdings, Inc.",188,26,101,54,16,62,10,27,21,4,,6761665892,0,0,1,https://www.holdingsintel.com/stocks/LTH
+2026-Q3,2026-09-30,issuer_level_merged,0002080126,34631F102,34631F102,FPS,"Forgent Power Solutions, Inc.",206,39,120,44,20,65,18,25,22,12,,6755573961,0,0,1,https://www.holdingsintel.com/stocks/FPS
+2026-Q3,2026-09-30,issuer_level_merged,0000879407,04280A100,04280A100,ARWR,"Arrowhead Pharmaceuticals, Inc.",226,15,101,98,25,80,7,28,40,8,,6747642341,0,0,0,https://www.holdingsintel.com/stocks/ARWR
+2026-Q3,2026-09-30,issuer_level_merged,0000317540,191098102,191098102,COKE,"Coca-Cola Consolidated, Inc.",237,13,116,87,18,60,6,26,24,8,,6738594157,0,0,0,https://www.holdingsintel.com/stocks/COKE
+2026-Q3,2026-09-30,issuer_level_merged,0000109380,989701107,989701107,ZION,Zions Bancorporation N.A.,232,14,113,91,12,72,4,33,29,3,,6732986671,0,0,1,https://www.holdingsintel.com/stocks/ZION
+2026-Q3,2026-09-30,issuer_level_merged,0001822993,46817M107,46817M107,JXN,Jackson Financial Inc.,227,18,101,89,9,72,10,33,23,3,,6729167005,0,0,1,https://www.holdingsintel.com/stocks/JXN
+2026-Q3,2026-09-30,issuer_level_merged,0000098362,887389104,887389104,TKR,The Timken Company,240,27,109,88,30,83,12,30,35,12,,6728523996,0,0,0,https://www.holdingsintel.com/stocks/TKR
+2026-Q3,2026-09-30,issuer_level_merged,0002074176,64361Q101,64361Q101,VNOM,"Viper Energy, Inc.",195,11,105,68,12,66,5,28,27,9,,6727875653,0,0,0,https://www.holdingsintel.com/stocks/VNOM
+2026-Q3,2026-09-30,issuer_level_merged,0000896622,038336103,038336103,ATR,"AptarGroup, Inc.",213,10,99,85,18,59,5,23,25,13,,6697094769,0,0,0,https://www.holdingsintel.com/stocks/ATR
+2026-Q3,2026-09-30,issuer_level_merged,0001035443,015271109,015271109,ARE,"Alexandria Real Estate Equities, Inc.",256,16,135,95,17,66,9,26,29,11,,6695799461,1,0,1,https://www.holdingsintel.com/stocks/ARE
+2026-Q3,2026-09-30,issuer_level_merged,0000880266,001084102,001084102,AGCO,AGCO Corporation,229,17,86,107,22,76,11,20,37,17,,6667769625,1,0,1,https://www.holdingsintel.com/stocks/AGCO
+2026-Q3,2026-09-30,issuer_level_merged,0001573516,626755102,626755102,MUSA,Murphy USA Inc.,243,8,123,98,16,75,3,35,33,9,,6658580781,0,0,0,https://www.holdingsintel.com/stocks/MUSA
+2026-Q3,2026-09-30,issuer_level_merged,0001476150,88146M101,88146M101,TRNO,Terreno Realty Corporation,197,13,103,68,11,58,9,24,22,6,,6648354156,0,0,1,https://www.holdingsintel.com/stocks/TRNO
+2026-Q3,2026-09-30,issuer_level_merged,0002041385,750940108,750940108,RAL,Ralliant Corporation,204,17,76,98,22,71,8,25,33,9,,6634991013,0,0,0,https://www.holdingsintel.com/stocks/RAL
+2026-Q3,2026-09-30,issuer_level_merged,0001829311,09175A206,09175A206,BMNR,"BitMine Immersion Technologies, Inc.",189,43,102,37,10,43,20,16,5,3,,6628725783,0,0,1,https://www.holdingsintel.com/stocks/BMNR
+2026-Q3,2026-09-30,issuer_level_merged,0001673358,98850P109,98850P109,YUMC,"Yum China Holdings, Inc.",240,11,99,108,15,75,6,31,29,6,,6600386365,0,0,1,https://www.holdingsintel.com/stocks/YUMC
+2026-Q3,2026-09-30,issuer_level_merged,0001021635,670837103,670837103,OGE,OGE Energy Corp,234,13,125,83,13,73,7,32,28,8,,6563805975,0,0,1,https://www.holdingsintel.com/stocks/OGE
+2026-Q3,2026-09-30,issuer_level_merged,0000912242,554382101,554382101,MAC,The Macerich Company,180,12,87,72,14,56,6,22,24,8,,6548890469,0,0,0,https://www.holdingsintel.com/stocks/MAC
+2026-Q3,2026-09-30,issuer_level_merged,0000775158,688239201,688239201,OSK,Oshkosh Corporation,237,18,107,98,14,75,12,29,26,4,,6546361039,0,0,1,https://www.holdingsintel.com/stocks/OSK
+2026-Q3,2026-09-30,issuer_level_merged,0001649904,76243J105,76243J105,RYTM,"Rhythm Pharmaceuticals, Inc.",171,15,87,57,9,64,5,27,27,8,,6537603648,0,0,0,https://www.holdingsintel.com/stocks/RYTM
+2026-Q3,2026-09-30,issuer_level_merged,0000012208,090572207,090572108|090572207,BIO,"Bio-Rad Laboratories, Inc.",205,21,81,83,8,63,9,25,22,4,,6530762249,0,0,1,https://www.holdingsintel.com/stocks/BIO
+2026-Q3,2026-09-30,issuer_level_merged,0001486159,674215207,674215207,CHRD,Chord Energy Corporation,220,14,105,87,12,71,9,22,34,5,,6516123488,0,0,0,https://www.holdingsintel.com/stocks/CHRD
+2026-Q3,2026-09-30,issuer_level_merged,0001032975,H50430232,H50430232,LOGI,Logitech International S.A.,175,15,79,71,17,42,2,17,19,7,,6494354478,0,0,0,https://www.holdingsintel.com/stocks/LOGI
+2026-Q3,2026-09-30,issuer_level_merged,0000893538,78454L100,78454L100,SM,SM Energy Company,213,22,104,76,10,62,12,18,29,6,,6478129967,0,0,0,https://www.holdingsintel.com/stocks/SM
+2026-Q3,2026-09-30,issuer_level_merged,0001178819,011532108,011532108|011532959,AGI,Alamos Gold Inc.,209,12,100,85,14,63,5,25,29,8,,6464055086,0,0,0,https://www.holdingsintel.com/stocks/AGI
+2026-Q3,2026-09-30,issuer_level_merged,0000908937,829933100,82968B103|829933100,SIRI,SiriusXM Holdings Inc.,211,16,94,86,13,56,6,25,18,5,,6449664927,0,0,1,https://www.holdingsintel.com/stocks/SIRI
+2026-Q3,2026-09-30,issuer_level_merged,0001370637,29786A106,29786A106,ETSY,"Etsy, Inc.",234,19,104,94,21,67,9,30,22,7,,6438594910,0,0,1,https://www.holdingsintel.com/stocks/ETSY
+2026-Q3,2026-09-30,issuer_level_merged,0001828108,051774107,051774107,AUR,"Aurora Innovation, Inc.",206,27,107,60,18,61,9,24,21,9,,6432844790,0,0,1,https://www.holdingsintel.com/stocks/AUR
+2026-Q3,2026-09-30,issuer_level_merged,0000006201,02376R102,02376R102,AAL,"American Airlines Group, Inc.",233,27,107,84,10,60,11,24,20,3,,6422694800,0,0,1,https://www.holdingsintel.com/stocks/AAL
+2026-Q3,2026-09-30,issuer_level_merged,0000056047,497266106,497266106,KEX,Kirby Corporation,232,22,104,88,17,84,11,30,37,10,,6414470751,0,0,0,https://www.holdingsintel.com/stocks/KEX
+2026-Q3,2026-09-30,issuer_level_merged,0001212545,957638109,957638109,WAL,Western Alliance Bancorporation,211,13,88,95,11,60,5,27,24,5,,6395772107,0,0,1,https://www.holdingsintel.com/stocks/WAL
+2026-Q3,2026-09-30,issuer_level_merged,0000915389,277432100,277432100,EMN,Eastman Chemical Company,237,17,114,89,11,67,9,31,20,6,,6300283657,0,0,1,https://www.holdingsintel.com/stocks/EMN
+2026-Q3,2026-09-30,issuer_level_merged,0001883685,26142V105,26142R104|26142V105,DKNG,DraftKings Inc.,224,14,89,109,26,59,7,25,23,11,,6294031325,0,0,0,https://www.holdingsintel.com/stocks/DKNG
+2026-Q3,2026-09-30,issuer_level_merged,0001616862,G0750C108,G0750C108,AXTA,Axalta Coating Systems Ltd.,179,10,75,77,13,61,4,23,26,8,,6277173309,0,0,0,https://www.holdingsintel.com/stocks/AXTA
+2026-Q3,2026-09-30,issuer_level_merged,0000091142,831865209,831865209,AOS,A.O. Smith Corporation,252,19,104,114,19,76,10,29,32,9,,6276356397,0,0,0,https://www.holdingsintel.com/stocks/AOS
+2026-Q3,2026-09-30,issuer_level_merged,0000887343,197236102,197236102,COLB,"Columbia Banking System, Inc.",221,19,98,88,13,67,10,27,24,6,,6261808780,0,0,1,https://www.holdingsintel.com/stocks/COLB
+2026-Q3,2026-09-30,issuer_level_merged,0000944695,410867105,410867105,THG,Hanover Insurance Group Inc,229,14,116,86,9,77,9,29,36,4,,6250025670,0,0,0,https://www.holdingsintel.com/stocks/THG
+2026-Q3,2026-09-30,cusip,,926400102,926400102,VSCO,VICTORIAS SECRET AND CO,198,17,81,91,18,64,7,25,29,4,,6246647431,0,0,0,https://www.holdingsintel.com/stocks/VSCO
+2026-Q3,2026-09-30,issuer_level_merged,0001302215,441593100,441593100,HLI,"Houlihan Lokey, Inc.",226,20,106,91,23,77,12,32,32,12,,6208048947,1,0,1,https://www.holdingsintel.com/stocks/HLI
+2026-Q3,2026-09-30,issuer_level_merged,0001288469,57776J100,57776J100,MXL,"MaxLinear, Inc",205,22,98,78,24,66,10,26,28,12,,6206861319,0,0,0,https://www.holdingsintel.com/stocks/MXL
+2026-Q3,2026-09-30,issuer_level_merged,0001021860,62955J103,62955J103,NOV,NOV Inc.,218,10,100,98,13,67,4,23,37,6,,6191513925,0,0,0,https://www.holdingsintel.com/stocks/NOV
+2026-Q3,2026-09-30,issuer_level_merged,0000886163,53220K504,53220K504,LGND,Ligand Pharmaceuticals Incorporated,196,23,78,81,13,60,12,14,28,5,,6182888378,0,0,0,https://www.holdingsintel.com/stocks/LGND
+2026-Q3,2026-09-30,issuer_level_merged,0001203464,450913108,450913108|450913959,IAG,Iamgold Corporation,165,15,69,68,9,56,8,18,26,3,,6180851438,0,0,0,https://www.holdingsintel.com/stocks/IAG
+2026-Q3,2026-09-30,issuer_level_merged,0000868857,00766T100,00766T100,ACM,AECOM,231,15,81,119,35,70,7,23,37,18,,6176358640,0,0,0,https://www.holdingsintel.com/stocks/ACM
+2026-Q3,2026-09-30,issuer_level_merged,0001169561,204166102,204166102,CVLT,"Commvault Systems, Inc.",219,24,74,113,12,69,9,26,30,5,,6175856271,0,0,0,https://www.holdingsintel.com/stocks/CVLT
+2026-Q3,2026-09-30,issuer_level_merged,0001038074,826919102,826919102,SLAB,"Silicon Laboratories, Inc.",187,14,85,65,10,64,8,25,22,5,,6163422154,0,0,1,https://www.holdingsintel.com/stocks/SLAB
+2026-Q3,2026-09-30,issuer_level_merged,0001107843,74758T303,74758T303,QLYS,"Qualys, Inc.",217,31,91,92,10,68,14,26,27,4,,6161007498,0,0,1,https://www.holdingsintel.com/stocks/QLYS
+2026-Q3,2026-09-30,issuer_level_merged,0001439288,98983L108,98983L108,ZWS,Zurn Elkay Water Solutions Corporation,209,10,101,86,17,64,5,32,26,11,,6145649921,1,0,1,https://www.holdingsintel.com/stocks/ZWS
+2026-Q3,2026-09-30,issuer_level_merged,0000891478,05964H105,05964H105,SAN,"Banco Santander, S.A.",202,34,124,42,5,54,15,26,12,3,,6132697980,0,0,1,https://www.holdingsintel.com/stocks/SAN
+2026-Q3,2026-09-30,issuer_level_merged,0001579428,05464T104,05464T104,AXSM,"Axsome Therapeutics, Inc.",216,19,108,78,26,70,9,29,27,11,,6122723322,0,0,0,https://www.holdingsintel.com/stocks/AXSM
+2026-Q3,2026-09-30,issuer_level_merged,0000007431,04247X102,04247X102,AWI,Armstrong World Industries Inc,233,16,99,98,18,80,8,31,33,7,,6116031599,0,0,0,https://www.holdingsintel.com/stocks/AWI
+2026-Q3,2026-09-30,issuer_level_merged,0001023128,536797103,536797103,LAD,"Lithia Motors, Inc.",210,22,79,92,16,62,10,19,25,9,,6095197436,0,0,0,https://www.holdingsintel.com/stocks/LAD
+2026-Q3,2026-09-30,issuer_level_merged,0000717605,428291108,428291108,HXL,Hexcel Corporation,218,16,94,94,14,76,9,30,31,4,,6093235577,0,0,1,https://www.holdingsintel.com/stocks/HXL
+2026-Q3,2026-09-30,issuer_level_merged,0001575515,85208M102,85208M102,SFM,"Sprouts Farmers Market, Inc.",252,22,108,111,21,77,7,30,34,9,,6089289641,0,0,0,https://www.holdingsintel.com/stocks/SFM
+2026-Q3,2026-09-30,issuer_level_merged,0000932787,861012102,861012102,STM,STMicroelectronics N.V.,187,16,99,69,31,45,8,21,16,17,,6058472780,0,0,0,https://www.holdingsintel.com/stocks/STM
+2026-Q3,2026-09-30,issuer_level_merged,0001121404,80105N105,80105N105|F5548N101,SNY,Sanofi,182,,,,,52,,,,,debut,6026227720,0,0,0,https://www.holdingsintel.com/stocks/SNY
+2026-Q3,2026-09-30,issuer_level_merged,0001718512,G39104107,G39104107,GTES,Gates Industrial Corporation Ltd.,187,25,80,74,20,55,13,19,19,8,,6011431249,0,0,1,https://www.holdingsintel.com/stocks/GTES
+2026-Q3,2026-09-30,issuer_level_merged,0001588823,87241L109,87241L109|87241L950,TFII,TFI International Inc.,152,5,74,63,16,50,2,21,26,6,,6007116262,0,0,0,https://www.holdingsintel.com/stocks/TFII
+2026-Q3,2026-09-30,issuer_level_merged,0001520262,G01767105,01642T108|G01767105,ALKS,Alkermes plc,196,18,92,74,18,68,11,25,27,6,,6004333830,0,0,1,https://www.holdingsintel.com/stocks/ALKS
+2026-Q3,2026-09-30,issuer_level_merged,0001583708,81730H109,81730H109,S,"SentinelOne, Inc.",214,28,92,80,18,62,15,20,22,8,,5998590895,0,0,1,https://www.holdingsintel.com/stocks/S
+2026-Q3,2026-09-30,issuer_level_merged,0001611052,74275K108,74275K108,PCOR,"Procore Technologies, Inc.",205,28,93,71,22,73,15,30,25,9,,5985039805,0,0,1,https://www.holdingsintel.com/stocks/PCOR
+2026-Q3,2026-09-30,issuer_level_merged,0000022444,201723103,201723103,CMC,Commercial Metals Company,224,17,107,84,17,71,6,28,32,11,,5976140012,2,0,1,https://www.holdingsintel.com/stocks/CMC
+2026-Q3,2026-09-30,issuer_level_merged,0001001316,88322Q108,88322Q108,TGTX,"TG Therapeutics, Inc.",204,22,100,76,17,60,11,25,22,7,,5971431031,0,0,1,https://www.holdingsintel.com/stocks/TGTX
+2026-Q3,2026-09-30,issuer_level_merged,0002064953,83443Q103,83443Q103,SOLS,Solstice Advanced Materials Inc.,291,23,109,146,34,91,12,32,42,16,,5970520926,0,0,0,https://www.holdingsintel.com/stocks/SOLS
+2026-Q3,2026-09-30,issuer_level_merged,0000040211,361448103,361448103,GATX,GATX Corporation,190,3,85,85,11,58,3,27,22,3,,5963090206,0,0,1,https://www.holdingsintel.com/stocks/GATX
+2026-Q3,2026-09-30,issuer_level_merged,0001483994,44332N106,44332N106,HTHT,H World Group Limited,158,16,64,66,16,57,8,24,23,5,,5928404643,0,0,1,https://www.holdingsintel.com/stocks/HTHT
+2026-Q3,2026-09-30,issuer_level_merged,0000024545,60871R209,60871R100|60871R209,TAP,Molson Coors Beverage Company,223,15,91,105,41,70,9,33,23,12,,5925670222,0,0,1,https://www.holdingsintel.com/stocks/TAP
+2026-Q3,2026-09-30,issuer_level_merged,0000920371,829073105,829073105,SSD,"Simpson Manufacturing Company, Inc.",225,23,104,80,12,73,15,26,26,6,,5924282527,0,0,1,https://www.holdingsintel.com/stocks/SSD
+2026-Q3,2026-09-30,issuer_level_merged,0001214816,G0692U109,05461T305|G0692U109,AXS,Axis Capital Holdings Limited,214,15,96,88,9,73,8,31,30,4,,5922629423,0,0,1,https://www.holdingsintel.com/stocks/AXS
+2026-Q3,2026-09-30,issuer_level_merged,0000785786,729132100,729132100,PLXS,Plexus Corp.,211,23,95,82,14,67,11,26,27,6,,5920046527,0,0,1,https://www.holdingsintel.com/stocks/PLXS
+2026-Q3,2026-09-30,issuer_level_merged,0001513761,G66721104,G66721104,NCLH,Norwegian Cruise Line Holdings Ltd.,242,14,117,97,19,62,8,26,21,12,,5892715127,0,0,1,https://www.holdingsintel.com/stocks/NCLH
+2026-Q3,2026-09-30,issuer_level_merged,0000277509,313855108,313855108,FSS,Federal Signal Corporation,216,12,111,78,9,65,4,31,25,7,,5890197118,0,0,1,https://www.holdingsintel.com/stocks/FSS
+2026-Q3,2026-09-30,issuer_level_merged,0000884614,902681105,902681105,UGI,UGI Corporation,231,19,110,90,15,64,8,24,27,9,,5886563387,0,0,0,https://www.holdingsintel.com/stocks/UGI
+2026-Q3,2026-09-30,issuer_level_merged,0002078416,530909308,530909100|530909308,LLYVK,"Liberty Live Holdings, Inc.",168,5,72,68,13,56,5,26,16,7,,5886453753,0,0,1,https://www.holdingsintel.com/stocks/LLYVK
+2026-Q3,2026-09-30,issuer_level_merged,0000851968,608190104,608190104,MHK,"Mohawk Industries, Inc.",211,18,93,85,12,62,12,23,22,6,,5885424000,0,0,1,https://www.holdingsintel.com/stocks/MHK
+2026-Q3,2026-09-30,issuer_level_merged,0001756607,29446Y502,29446Y502|29446Y940,EQX,Equinox Gold Corp.,182,24,96,54,29,53,11,18,21,13,,5881945389,0,0,0,https://www.holdingsintel.com/stocks/EQX
+2026-Q3,2026-09-30,issuer_level_merged,0001653482,37637K108,37637K108,GTLB,GitLab Inc.,215,41,82,85,17,64,16,21,25,8,,5835568929,1,0,2,https://www.holdingsintel.com/stocks/GTLB
+2026-Q3,2026-09-30,issuer_level_merged,0000074260,680223104,680223104,ORI,Old Republic International Corporation,217,8,107,90,14,57,5,27,23,4,,5805323614,0,0,1,https://www.holdingsintel.com/stocks/ORI
+2026-Q3,2026-09-30,issuer_level_merged,0001122411,00215W100,00215W100,ASX,"ASE Technology Holding Co., Ltd.",189,20,79,86,19,49,12,17,18,8,,5797655656,0,0,1,https://www.holdingsintel.com/stocks/ASX
+2026-Q3,2026-09-30,issuer_level_merged,0001289308,29275Y102,29275Y102,ENS,EnerSys,238,20,116,92,13,77,12,38,25,6,,5792099068,0,0,1,https://www.holdingsintel.com/stocks/ENS
+2026-Q3,2026-09-30,issuer_level_merged,0001164863,29355X107,29355X107,NPO,Enpro Inc.,201,18,85,82,11,63,9,18,30,4,,5778188864,0,0,0,https://www.holdingsintel.com/stocks/NPO
+2026-Q3,2026-09-30,issuer_level_merged,0001110646,64110W102,64110W102,NTES,"NetEase, Inc.",190,15,83,82,18,56,6,24,20,10,,5766517472,0,0,0,https://www.holdingsintel.com/stocks/NTES
+2026-Q3,2026-09-30,issuer_level_merged,0000019584,16359R103,163596109|16359R103,CHE,Chemed Corp,238,15,78,127,12,78,10,22,41,9,,5762694551,0,0,0,https://www.holdingsintel.com/stocks/CHE
+2026-Q3,2026-09-30,issuer_level_merged,0001739445,039653100,039653100,ACA,ARCOSA INC,195,17,80,83,28,60,8,26,20,13,,5732068368,0,0,1,https://www.holdingsintel.com/stocks/ACA
+2026-Q3,2026-09-30,issuer_level_merged,0001076930,67000B104,67000B104|67000B203,NOVT,Novanta Inc.,205,14,114,61,15,66,8,31,22,9,,5730988806,0,0,1,https://www.holdingsintel.com/stocks/NOVT
+2026-Q3,2026-09-30,issuer_level_merged,0000751978,925815102,925815102,VICR,Vicor Corporation,204,19,96,85,39,57,9,23,25,21,,5721408672,0,0,0,https://www.holdingsintel.com/stocks/VICR
+2026-Q3,2026-09-30,issuer_level_merged,0001477294,G8060N102,G8060N102,ST,Sensata Technologies Holding plc,207,9,105,82,19,68,5,32,27,12,,5719477381,0,0,0,https://www.holdingsintel.com/stocks/ST
+2026-Q3,2026-09-30,issuer_level_merged,0000868675,87971M103,87971M103,TU,Telus Corporation,141,15,71,51,18,38,5,18,13,8,,5710487332,0,0,1,https://www.holdingsintel.com/stocks/TU
+2026-Q3,2026-09-30,issuer_level_merged,0000842162,521865204,521865204,LEA,Lear Corporation,220,10,104,92,19,73,5,33,27,10,,5693895708,0,0,1,https://www.holdingsintel.com/stocks/LEA
+2026-Q3,2026-09-30,issuer_level_merged,0001069258,50077B207,50077B207,KTOS,"Kratos Defense & Security Solutions, Inc.",240,19,127,89,23,63,7,27,27,13,,5684163501,0,0,0,https://www.holdingsintel.com/stocks/KTOS
+2026-Q3,2026-09-30,issuer_level_merged,0001669162,49714P108,49714P108,KNSL,"Kinsale Capital Group, Inc.",233,21,101,99,11,66,9,27,27,6,,5683790494,0,0,1,https://www.holdingsintel.com/stocks/KNSL
+2026-Q3,2026-09-30,issuer_level_merged,0000866706,296315104,296315104,ESE,ESCO Technologies Inc.,210,20,85,91,14,66,10,27,24,7,,5682678491,0,0,1,https://www.holdingsintel.com/stocks/ESE
+2026-Q3,2026-09-30,issuer_level_merged,0001130464,092113109,092113109,BKH,Black Hills Corporation,210,15,97,79,7,61,6,26,22,3,,5655344505,0,0,1,https://www.holdingsintel.com/stocks/BKH
+2026-Q3,2026-09-30,issuer_level_merged,0001108426,69349H107,69349H107,TXNM,"TXNM Energy, Inc.",198,22,103,59,10,59,6,26,22,7,,5653962599,0,0,1,https://www.holdingsintel.com/stocks/TXNM
+2026-Q3,2026-09-30,issuer_level_merged,0001070081,69366J200,69366J200,PTCT,"PTC Therapeutics, Inc.",186,19,77,83,20,71,7,31,30,7,,5631989104,0,0,1,https://www.holdingsintel.com/stocks/PTCT
+2026-Q3,2026-09-30,issuer_level_merged,0001855612,G4124C109,G4124C109,GRAB,Grab Holdings Limited,244,20,125,82,19,77,9,32,27,8,,5620591718,2,0,2,https://www.holdingsintel.com/stocks/GRAB
+2026-Q3,2026-09-30,issuer_level_merged,0001061894,375916103,375916103|375916954,GIL,"Gildan Activewear, Inc.",178,12,79,76,15,48,7,19,19,8,,5618251212,0,0,0,https://www.holdingsintel.com/stocks/GIL
+2026-Q3,2026-09-30,issuer_level_merged,0001568651,687793109,687793109,OSCR,"Oscar Health, Inc.",199,19,113,58,16,58,10,29,16,8,,5617623372,0,0,1,https://www.holdingsintel.com/stocks/OSCR
+2026-Q3,2026-09-30,issuer_level_merged,0001521036,516544103,516544103,LNTH,"Lantheus Holdings, Inc.",203,16,66,107,25,65,10,20,29,11,,5612898902,0,0,0,https://www.holdingsintel.com/stocks/LNTH
+2026-Q3,2026-09-30,issuer_level_merged,0001285785,61945C103,61945C103,MOS,The Mosaic Company,251,18,116,103,15,64,6,29,23,3,,5612809200,0,0,1,https://www.holdingsintel.com/stocks/MOS
+2026-Q3,2026-09-30,issuer_level_merged,0000918608,284902509,284902509|284902913,EGO,Eldorado Gold Corporation,149,23,72,47,11,44,13,17,12,3,,5600074956,0,0,1,https://www.holdingsintel.com/stocks/EGO
+2026-Q3,2026-09-30,issuer_level_merged,0001880661,872657101,872657101,TPG,TPG Inc.,180,26,86,59,20,52,10,14,25,9,,5596613721,0,0,0,https://www.holdingsintel.com/stocks/TPG
+2026-Q3,2026-09-30,issuer_level_merged,0001698990,559663109,559663109,MGY,Magnolia Oil & Gas Corporation,209,15,143,44,13,66,8,41,16,7,,5596592867,2,0,2,https://www.holdingsintel.com/stocks/MGY
+2026-Q3,2026-09-30,issuer_level_merged,0001479094,85254J102,85254J102,STAG,"Stag Industrial, Inc.",234,12,125,81,14,77,10,32,29,11,,5593552992,0,0,1,https://www.holdingsintel.com/stocks/STAG
+2026-Q3,2026-09-30,issuer_level_merged,0001591698,70438V106,70438V106,PCTY,Paylocity Holding Corporation,224,26,86,100,9,72,13,25,31,6,,5587414972,0,0,1,https://www.holdingsintel.com/stocks/PCTY
+2026-Q3,2026-09-30,issuer_level_merged,0001900304,405552100,405552100|G4232K100,HLN,Haleon plc,181,11,95,67,12,58,8,18,28,6,,5586279840,0,0,0,https://www.holdingsintel.com/stocks/HLN
+2026-Q3,2026-09-30,cusip,,097023204,097023204,,BOEING CO,78,12,30,26,6,34,4,12,11,1,,5574705815,0,0,1,https://www.holdingsintel.com/stocks/097023204
+2026-Q3,2026-09-30,issuer_level_merged,0001174922,983134107,983134107,WYNN,"Wynn Resorts, Limited",216,16,91,101,22,55,8,14,30,7,,5560020827,0,0,0,https://www.holdingsintel.com/stocks/WYNN
+2026-Q3,2026-09-30,issuer_level_merged,0000312069,06738E204,06738E204,BCS,Barclays PLC,161,11,75,72,13,40,4,21,14,5,,5536652057,0,0,1,https://www.holdingsintel.com/stocks/BCS
+2026-Q3,2026-09-30,issuer_level_merged,0001018840,002896207,002896207,ANF,Abercrombie & Fitch Company,227,40,80,99,17,58,10,22,25,4,,5536131730,0,0,1,https://www.holdingsintel.com/stocks/ANF
+2026-Q3,2026-09-30,issuer_level_merged,0000022356,200525103,200525103,CBSH,"Commerce Bancshares, Inc.",215,15,92,87,9,63,11,17,30,4,,5535346268,0,0,0,https://www.holdingsintel.com/stocks/CBSH
+2026-Q3,2026-09-30,issuer_level_merged,0001015820,N72482156,BV6JKC906|N72482156|N72482206,QGEN,Qiagen N.V.,182,24,86,67,6,54,10,19,23,3,,5526081019,0,0,1,https://www.holdingsintel.com/stocks/QGEN
+2026-Q3,2026-09-30,issuer_level_merged,0001801368,553368101,553368101,MP,MP Materials Corp.,245,17,136,81,20,62,5,28,24,7,,5457446335,0,0,1,https://www.holdingsintel.com/stocks/MP
+2026-Q3,2026-09-30,issuer_level_merged,0000097216,880779103,880779103,TEX,Terex Corporation,208,20,90,83,25,67,12,21,28,7,,5451558963,0,0,0,https://www.holdingsintel.com/stocks/TEX
+2026-Q3,2026-09-30,issuer_level_merged,0001787425,G98239109,G98239109,XP,XP Inc.,207,33,97,61,9,69,14,27,24,3,,5421230627,0,0,1,https://www.holdingsintel.com/stocks/XP
+2026-Q3,2026-09-30,issuer_level_merged,0001068851,743606105,743606105,PB,"Prosperity Bancshares, Inc.",214,26,121,58,9,66,17,27,20,5,,5418613419,0,0,1,https://www.holdingsintel.com/stocks/PB
+2026-Q3,2026-09-30,issuer_level_merged,0000059558,534187109,534187109,LNC,Lincoln National Corporation,235,15,121,80,16,67,7,35,17,6,,5408679685,0,0,1,https://www.holdingsintel.com/stocks/LNC
+2026-Q3,2026-09-30,issuer_level_merged,0000912958,L6388F110,L6388F110,TIGO,Millicom International Cellular S.A.,219,24,106,81,12,67,9,28,26,8,,5387254112,0,0,1,https://www.holdingsintel.com/stocks/TIGO
+2026-Q3,2026-09-30,issuer_level_merged,0001278021,57060D108,57060D108,MKTX,"MarketAxess Holdings, Inc.",204,28,68,93,25,63,16,16,27,13,,5361984813,0,0,0,https://www.holdingsintel.com/stocks/MKTX
+2026-Q3,2026-09-30,issuer_level_merged,0001065696,501889208,501889208,LKQ,LKQ Corporation,219,16,101,86,26,69,10,30,24,14,,5353416781,0,0,1,https://www.holdingsintel.com/stocks/LKQ
+2026-Q3,2026-09-30,cusip,,55616P104,55616P104,M,Macy's Inc,215,17,101,82,15,71,11,30,24,4,,5352228523,0,0,1,https://www.holdingsintel.com/stocks/M
+2026-Q3,2026-09-30,issuer_level_merged,0001727196,80706P103,80706P103,SRRK,Scholar Rock Holding Corporation,163,18,92,49,15,56,7,24,23,8,,5339206050,0,0,0,https://www.holdingsintel.com/stocks/SRRK
+2026-Q3,2026-09-30,issuer_level_merged,0001124198,343412102,343412102,FLR,Fluor Corporation,223,14,87,110,18,72,5,26,35,5,,5321656929,0,0,0,https://www.holdingsintel.com/stocks/FLR
+2026-Q3,2026-09-30,issuer_level_merged,0001355444,29082A107,29082A107,EMBJ,Embraer S.A.,147,16,66,59,15,45,7,17,19,3,,5316248018,0,0,1,https://www.holdingsintel.com/stocks/EMBJ
+2026-Q3,2026-09-30,issuer_level_merged,0000853816,515098101,515098101,LSTR,"Landstar System, Inc.",221,11,94,100,30,69,7,27,32,13,,5314767450,0,0,0,https://www.holdingsintel.com/stocks/LSTR
+2026-Q3,2026-09-30,issuer_level_merged,0001759509,55087P104,55087P104,LYFT,"Lyft, Inc.",218,12,92,102,15,59,3,25,27,7,,5291175361,0,0,0,https://www.holdingsintel.com/stocks/LYFT
+2026-Q3,2026-09-30,issuer_level_merged,0000911177,147448104,147448104,CWST,"Casella Waste Systems, Inc.",185,7,78,86,14,58,5,23,25,5,,5289010387,0,0,0,https://www.holdingsintel.com/stocks/CWST
+2026-Q3,2026-09-30,issuer_level_merged,0001563190,20464U100,20464U100,COMP,"Compass, Inc.",196,24,92,68,17,60,10,26,20,11,,5277180174,0,0,1,https://www.holdingsintel.com/stocks/COMP
+2026-Q3,2026-09-30,issuer_level_merged,0000913760,861896108,861896108,SNEX,StoneX Group Inc.,212,17,170,25,11,59,8,29,9,7,,5275335239,1,0,2,https://www.holdingsintel.com/stocks/SNEX
+2026-Q3,2026-09-30,cusip,,681116109,681116109,OLLI,"Ollie's Bargain Outlet Holdings, Inc.",195,20,74,89,26,62,11,25,23,14,,5269288958,0,0,0,https://www.holdingsintel.com/stocks/OLLI
+2026-Q3,2026-09-30,issuer_level_merged,0000067215,267475101,267475101,DY,"Dycom Industries, Inc.",232,22,93,108,33,72,12,25,33,14,,5261510397,3,0,1,https://www.holdingsintel.com/stocks/DY
+2026-Q3,2026-09-30,issuer_level_merged,0000003453,57686G105,57686G105,MATX,"Matson, Inc.",206,19,87,86,9,66,12,15,35,2,,5248075932,0,0,0,https://www.holdingsintel.com/stocks/MATX
+2026-Q3,2026-09-30,issuer_level_merged,0000772406,172755100,172755100,CRUS,"Cirrus Logic, Inc.",223,19,88,107,19,70,8,22,38,8,,5238972794,0,0,0,https://www.holdingsintel.com/stocks/CRUS
+2026-Q3,2026-09-30,issuer_level_merged,0000103379,918204108,918204108,VFC,V.F. Corporation,208,17,100,81,21,48,9,15,22,14,,5231881839,2,0,1,https://www.holdingsintel.com/stocks/VFC
+2026-Q3,2026-09-30,issuer_level_merged,0001384905,76680R206,76680R206,RNG,"RingCentral, Inc.",201,42,77,76,12,64,13,20,30,7,,5212532211,0,0,0,https://www.holdingsintel.com/stocks/RNG
+2026-Q3,2026-09-30,issuer_level_merged,0001047127,031652100,031652100,AMKR,"Amkor Technology, Inc.",234,17,111,95,29,67,8,32,24,11,,5202745075,0,0,1,https://www.holdingsintel.com/stocks/AMKR
+2026-Q3,2026-09-30,issuer_level_merged,0001603923,G48833118,G48833118,WFRD,Weatherford International plc,184,15,77,82,21,57,9,19,27,13,,5192120364,0,0,0,https://www.holdingsintel.com/stocks/WFRD
+2026-Q3,2026-09-30,issuer_level_merged,0002007855,92333F101,92333F101,VG,"Venture Global, Inc.",164,24,81,47,18,45,10,14,16,7,,5190237160,0,0,1,https://www.holdingsintel.com/stocks/VG
+2026-Q3,2026-09-30,issuer_level_merged,0000812011,91879Q109,91879Q109,MTN,"Vail Resorts, Inc.",193,22,87,72,18,61,10,22,23,8,,5171837775,0,1,2,https://www.holdingsintel.com/stocks/MTN
+2026-Q3,2026-09-30,cusip,,254067101,254067101,DDS,"Dillard's, Inc.",168,28,78,55,14,48,11,17,19,8,,5165531103,0,0,1,https://www.holdingsintel.com/stocks/DDS
+2026-Q3,2026-09-30,issuer_level_merged,0000066570,553498106,553498106,MSA,MSA Safety Incorporated,216,19,96,81,18,69,5,28,27,12,,5163224565,0,0,0,https://www.holdingsintel.com/stocks/MSA
+2026-Q3,2026-09-30,issuer_level_merged,0001562088,26603R106,26603R106,DUOL,"Duolingo, Inc.",213,32,93,77,14,49,12,13,19,7,,5152287425,0,0,0,https://www.holdingsintel.com/stocks/DUOL
+2026-Q3,2026-09-30,issuer_level_merged,0001438533,89422G107,89422G107,TVTX,"Travere Therapeutics, Inc.",183,17,97,62,15,65,6,30,28,4,,5150200181,0,0,1,https://www.holdingsintel.com/stocks/TVTX
+2026-Q3,2026-09-30,issuer_level_merged,0000945841,73278L105,73278L105,POOL,Pool Corporation,220,19,86,99,31,66,11,20,29,18,,5140749740,0,0,0,https://www.holdingsintel.com/stocks/POOL
+2026-Q3,2026-09-30,issuer_level_merged,0000714310,919794107,919794107,VLY,Valley National Bancorp,214,24,92,83,16,70,14,25,25,7,,5134447088,0,0,1,https://www.holdingsintel.com/stocks/VLY
+2026-Q3,2026-09-30,issuer_level_merged,0001579878,316841105,316841105,FIG,"Figma, Inc.",178,29,87,52,13,54,14,20,14,4,,5132327174,0,0,1,https://www.holdingsintel.com/stocks/FIG
+2026-Q3,2026-09-30,issuer_level_merged,0001114995,453204109,453204109,PI,"Impinj, Inc.",176,19,82,58,12,48,5,17,21,5,,5129682871,0,0,0,https://www.holdingsintel.com/stocks/PI
+2026-Q3,2026-09-30,issuer_level_merged,0001728951,29670E107,29670E107,EPRT,"Essential Properties Realty Trust, Inc.",186,8,87,79,18,58,5,24,26,9,,5127329506,0,0,0,https://www.holdingsintel.com/stocks/EPRT
+2026-Q3,2026-09-30,issuer_level_merged,0001172724,38059T106,38059T106,GFI,Gold Fields Limited,155,6,70,71,20,51,3,17,27,6,,5126202987,0,0,0,https://www.holdingsintel.com/stocks/GFI
+2026-Q3,2026-09-30,issuer_level_merged,0001829726,89679M104,89679M104|89679M955,TFPM,Triple Flag Precious Metals Corp.,121,11,54,44,7,31,3,11,14,5,,5116127940,0,0,0,https://www.holdingsintel.com/stocks/TFPM
+2026-Q3,2026-09-30,issuer_level_merged,0001376139,12662P108,12662P108,CVI,CVR Energy Inc.,135,22,53,53,11,32,4,18,9,6,,5106761645,0,0,1,https://www.holdingsintel.com/stocks/CVI
+2026-Q3,2026-09-30,issuer_level_merged,0001109345,M7516K103,M7516K103,NVMI,Nova Ltd.,160,18,64,74,33,48,9,15,23,10,,5102343323,0,0,0,https://www.holdingsintel.com/stocks/NVMI
+2026-Q3,2026-09-30,issuer_level_merged,0001472787,31847R102,31847R102,FAF,First American Financial Corporation,205,10,101,81,10,66,5,26,30,7,,5098662273,0,0,0,https://www.holdingsintel.com/stocks/FAF
+2026-Q3,2026-09-30,issuer_level_merged,0001352010,29414B104,29414B104,EPAM,"EPAM Systems, Inc.",199,22,69,96,23,58,6,20,31,14,,5094554380,0,0,0,https://www.holdingsintel.com/stocks/EPAM
+2026-Q3,2026-09-30,issuer_level_merged,0001167419,767292105,767292105,RIOT,"Riot Platforms, Inc.",213,23,86,91,23,57,7,23,22,11,,5078528842,0,0,0,https://www.holdingsintel.com/stocks/RIOT
+2026-Q3,2026-09-30,issuer_level_merged,0001657573,98423F109,98423F109,XMTR,"Xometry, Inc.",164,18,86,51,11,55,9,21,23,4,,5070532340,0,0,1,https://www.holdingsintel.com/stocks/XMTR
+2026-Q3,2026-09-30,issuer_level_merged,0001623925,03676B102,03676B102,AM,Antero Midstream Corporation,222,13,90,104,12,67,6,20,36,3,,5057911304,0,0,0,https://www.holdingsintel.com/stocks/AM

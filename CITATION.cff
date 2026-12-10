@@ -5,13 +5,17 @@ type: dataset
 authors:
   - name: "HoldingsIntel"
     website: "https://www.holdingsintel.com"
-version: "13f-2026-Q2"
-date-released: "2026-10-23"
+version: "13f-2026-Q3-r2"
+doi: "10.5281/zenodo.23606240"
+date-released: "2026-12-10"
 license: CC-BY-4.0
 url: "https://www.holdingsintel.com"
 repository: "https://github.com/holdingsintel/holdingsintel-open-data"
 keywords:
   - "SEC"
   - "13F"
+  - "Form 4"
+  - "Schedule 13D"
   - "hedge funds"
   - "institutional ownership"
+  - "active managers"

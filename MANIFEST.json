@@ -1,0 +1,178 @@
+{
+  "schema_version": "2026-Q3-v2",
+  "latest_quarter": "2026-Q3",
+  "quarters": [
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3"
+  ],
+  "release_tag": "13f-2026-Q3-r2",
+  "filer_classification_version": "2026-Q3-v1",
+  "legacy_deletions": [
+    "data/form4",
+    "data/13dg"
+  ],
+  "bundle_sha256": "44f5d52cc7e6109625362de9eb6c3c8a1b96107bdafdcb8f3575a43d2c745c46",
+  "generated_at": "2026-12-10T20:07:45.358Z",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "sha256": "efdd1537e36121d8b149a40f4ec46531797c6ebc2610ad8b115241b206bf7f5e",
+      "bytes": 733
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "ebd656c8e920bcbe279a6bcd3adacf5875a9110143a86c7b9556a0b7263ff2ae",
+      "bytes": 556
+    },
+    {
+      "path": "data/13f/2025-Q1/fund_top_holdings.csv",
+      "sha256": "b4400a62a3bc87c336d22debd82f19d0eb9cb2a4f13559dd2d2a254631825d2a",
+      "bytes": 1650997
+    },
+    {
+      "path": "data/13f/2025-Q1/funds.csv",
+      "sha256": "f0121315b3d8a42ccf0325d9e72f01330799c88b2c08f7f33dbca04a1eecf644",
+      "bytes": 173600
+    },
+    {
+      "path": "data/13f/2025-Q1/README.md",
+      "sha256": "b4df62e3fbe20a63d3df0d17f0b2a1eefe6b201e2e6beb03373ff66fd9b4f7ee",
+      "bytes": 8156
+    },
+    {
+      "path": "data/13f/2025-Q1/stocks.csv",
+      "sha256": "cec2f1d695fd7e4f1766edede5c88d3e086f2167af66da3845176bdc1350ec8c",
+      "bytes": 188392
+    },
+    {
+      "path": "data/13f/2025-Q2/fund_top_holdings.csv",
+      "sha256": "3bd4d42eac1051addbfed2260dd6513f92cc222af111c8dd6444ab2b82ac6fe4",
+      "bytes": 1651262
+    },
+    {
+      "path": "data/13f/2025-Q2/funds.csv",
+      "sha256": "54acfe206120334a616d75d559439b487dd54b2af4ec0ce89ba483f9e9f515e8",
+      "bytes": 173891
+    },
+    {
+      "path": "data/13f/2025-Q2/README.md",
+      "sha256": "35f1bc017271161d6f811f595f443a84ace400cd7813659ac2c5eb7217b3e965",
+      "bytes": 8155
+    },
+    {
+      "path": "data/13f/2025-Q2/stocks.csv",
+      "sha256": "f38523fd3c09a3d6becf355d49583b30ac9015c05ca3ff4b61d3303faebc5ea9",
+      "bytes": 188623
+    },
+    {
+      "path": "data/13f/2025-Q3/fund_top_holdings.csv",
+      "sha256": "3cae37ea9ac5154317385d15b1bf65a37f410c809745b1d9b080e866f6c878a5",
+      "bytes": 1659188
+    },
+    {
+      "path": "data/13f/2025-Q3/funds.csv",
+      "sha256": "351d095936c66117cb8790b9bcf7a06f68adb268612906c5cae3b4ac70daebff",
+      "bytes": 174774
+    },
+    {
+      "path": "data/13f/2025-Q3/README.md",
+      "sha256": "e7ed524d0ad5452b8b4ebe03945817ec71e3fad5dd9b74e4fa20cfe69769f8df",
+      "bytes": 8160
+    },
+    {
+      "path": "data/13f/2025-Q3/stocks.csv",
+      "sha256": "5e5af2ad3d0c34386b649a76ff3ea4ca0500d080ddf70a9aecf776f32e81f5fd",
+      "bytes": 188952
+    },
+    {
+      "path": "data/13f/2025-Q4/fund_top_holdings.csv",
+      "sha256": "421f5420b6dc6310b926fba7e3c6275b4566623c6254ffe0fa285c8f830f4f2a",
+      "bytes": 1665602
+    },
+    {
+      "path": "data/13f/2025-Q4/funds.csv",
+      "sha256": "6d3226ca388f456ca2dcf06ef593576814cc66e26247e7eb9c46b94e03799670",
+      "bytes": 175402
+    },
+    {
+      "path": "data/13f/2025-Q4/README.md",
+      "sha256": "deadaff2486c4b9393b6b6e863343442b5af0d60e72f56ec0c9fdda4ed9ba2c7",
+      "bytes": 8285
+    },
+    {
+      "path": "data/13f/2025-Q4/stocks.csv",
+      "sha256": "c051a14a1670d8bfcfb95596f1a1754dbe5443a276a500e789858ea40dfa00d0",
+      "bytes": 189236
+    },
+    {
+      "path": "data/13f/2026-Q1/fund_top_holdings.csv",
+      "sha256": "1d77dcf0c2375bc3c451e58b227c46b9264519238cefad03476806e36d86ddc5",
+      "bytes": 1664847
+    },
+    {
+      "path": "data/13f/2026-Q1/funds.csv",
+      "sha256": "133f5548c15e02d519a46ceb1d47fa99907839257e2854a8515ec65a09df4349",
+      "bytes": 175120
+    },
+    {
+      "path": "data/13f/2026-Q1/README.md",
+      "sha256": "fdcb0af45cc5d67799eb14d7c01b6783a6135e6495a301be1681e78dc824d114",
+      "bytes": 8282
+    },
+    {
+      "path": "data/13f/2026-Q1/stocks.csv",
+      "sha256": "27af3ea5563cbb34e5720f235602ca09deffe2553ba09f3d7bd18912a14e1023",
+      "bytes": 189675
+    },
+    {
+      "path": "data/13f/2026-Q2/fund_top_holdings.csv",
+      "sha256": "085a62a0bfde6348ebf177b9ea1a9050137444fcd10d8da1f4008bcaf5fabeb6",
+      "bytes": 1676308
+    },
+    {
+      "path": "data/13f/2026-Q2/funds.csv",
+      "sha256": "dd45bc03ff40e8698088f19f8fa926459257520a411ef4ad4e396d5434f8a874",
+      "bytes": 176005
+    },
+    {
+      "path": "data/13f/2026-Q2/README.md",
+      "sha256": "b8cd470a731278dc159fc69dae5173f9b5136e7d6354d2a5df2791d01004c09e",
+      "bytes": 8281
+    },
+    {
+      "path": "data/13f/2026-Q2/stocks.csv",
+      "sha256": "3b0f6d051190a3ef8ba322a392215c0afd8c3b565816ed599362cb38688bb806",
+      "bytes": 189884
+    },
+    {
+      "path": "data/13f/2026-Q3/fund_top_holdings.csv",
+      "sha256": "39f6acc445328470262fd13feaef715cc7d1824af2a2573614d1dddd145d2f4a",
+      "bytes": 1662708
+    },
+    {
+      "path": "data/13f/2026-Q3/funds.csv",
+      "sha256": "062015f3aa36c5e7bfd3e2cf9231f0a5bc69c32a21c7bee724cb610c40424ffa",
+      "bytes": 174609
+    },
+    {
+      "path": "data/13f/2026-Q3/README.md",
+      "sha256": "c9c6272dcf71c907142ae87cfc38bd010cb88537c6195ddccc6c8117d94be216",
+      "bytes": 8283
+    },
+    {
+      "path": "data/13f/2026-Q3/stocks.csv",
+      "sha256": "6d76baad934f0da7650daf87ae1af61e41214d5998470a308fd96319fa0b5343",
+      "bytes": 189556
+    },
+    {
+      "path": "README.md",
+      "sha256": "5a5a1e560515d380bc8cc75c952203d8302e00bb0823194a579feef6a36f3817",
+      "bytes": 3633
+    }
+  ]
+}
